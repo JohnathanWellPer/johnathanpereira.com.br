@@ -10,7 +10,8 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://johnathanpereira.com.br/">
     <meta property="og:image" content="https://johnathanpereira.com.br/images/cover.png">
-    <link rel="icon" type="image/png" href="images/logo-default.png">
+    <link id="favicon-light" rel="icon" type="image/png" sizes="64x64" href="images/favicon_light.png" media="(prefers-color-scheme: light)">
+    <link id="favicon-dark" rel="icon" type="image/png" sizes="64x64" href="images/favicon_dark.png" media="(prefers-color-scheme: dark)">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -1344,8 +1345,13 @@
         function applyTheme(dark) {
             document.body.classList.toggle('dark-mode', dark);
             const logoSrc = dark ? 'images/logo-dark_mode.png' : 'images/logo-default.png';
+            const favSrc = dark ? 'images/favicon_dark.png' : 'images/favicon_light.png';
             document.getElementById('nav-logo').src = logoSrc;
             document.getElementById('cover-logo').src = logoSrc;
+            const favLight = document.getElementById('favicon-light');
+            const favDark = document.getElementById('favicon-dark');
+            if (favLight) favLight.href = favSrc;
+            if (favDark) favDark.href = favSrc;
             document.getElementById('theme-btn').textContent = dark ? '☀️' : '🌙';
             const color = dark ? '00ff66' : '0044ff';
             const theme = dark ? 'dark' : 'default';
