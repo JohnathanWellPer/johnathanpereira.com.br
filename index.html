@@ -692,7 +692,7 @@
 
         .exp-list {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
             gap: 16px;
         }
         .exp-card {
@@ -1368,8 +1368,8 @@
                         <div class="t-desc"><span data-lang="pt">Conceitos de LLMs e prototipação prática de prompts no Google Cloud / Agent Studio.</span><span data-lang="en">LLM fundamentals and hands-on prompt prototyping in Google Cloud / Agent Studio.</span></div>
                     </div>
                     <div class="t-item">
-                        <div class="t-head"><strong>Educathon 2026 — IA e Criação de Prompts</strong><span class="t-badge">IBM / Eldorado</span></div>
-                        <div class="t-desc"><span data-lang="pt">Desafio prático em Inteligência Artificial e engenharia de prompts.</span><span data-lang="en">Hands-on challenge in Artificial Intelligence and prompt design.</span></div>
+                        <div class="t-head"><strong>Educathon 2026 — IA e Criação de Prompts</strong><span class="t-badge">IBM / Eldorado • 20h</span></div>
+                        <div class="t-desc"><span data-lang="pt">Capacitação prática em IA generativa aplicada ao desenvolvimento de software e engenharia de prompts (Instituto Eldorado / IBM SkillsBuild).</span><span data-lang="en">Hands-on training in generative AI for software development and prompt engineering (Instituto Eldorado / IBM SkillsBuild).</span></div>
                     </div>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Python: Formação Básica</span><span data-lang="en">Python Essential Training</span></strong><span class="t-badge">LinkedIn Learning • 2h34</span></div>
@@ -1407,10 +1407,28 @@
             <div class="section-header">
                 <div>
                     <h2><span data-lang="pt">Experiências Profissionais</span><span data-lang="en">Professional Experience</span></h2>
-                    <p><span data-lang="pt">Atuação prática em suporte técnico de campo, manutenção e apoio operacional.</span><span data-lang="en">Hands-on background in field IT support, hardware maintenance, and operations.</span></p>
+                    <p><span data-lang="pt">Transição prática para desenvolvimento de software com IA e automação, apoiada por vivência real em suporte técnico sob SLA e operações digitais.</span><span data-lang="en">Hands-on transition into AI-assisted software development and automation, backed by real-world SLA technical support and digital operations.</span></p>
                 </div>
             </div>
             <div class="exp-list">
+                <article class="exp-card">
+                    <h3><span data-lang="pt">Desenvolvimento de Software &amp; Automação (Prática Contínua)</span><span data-lang="en">Software Development &amp; Automation (Continuous Practice)</span></h3>
+                    <div class="exp-meta">
+                        <span>2025 – <span data-lang="pt">Atual</span><span data-lang="en">Present</span></span>
+                        <span class="t-badge"><span data-lang="pt">Estudo Aplicado &amp; Projetos Próprios</span><span data-lang="en">Applied Study &amp; Personal Projects</span></span>
+                    </div>
+                    <ul data-lang="pt">
+                        <li>Construção diária de projetos em Python, PHP/MySQL e JavaScript voltados a problemas reais (anonimização LGPD, OOP, APIs e DDL no XAMPP).</li>
+                        <li>Fluxo assistido por IA com geração e revisão de testes automatizados (<code>unittest</code>), diagnóstico em WSL/PowerShell e histórico com Conventional Commits.</li>
+                        <li>Configuração e publicação de ambiente web próprio com DNSSEC, cache longo, HTTP/3 e DMARC na Cloudflare, além de métricas GitHub na Vercel.</li>
+                    </ul>
+                    <ul data-lang="en">
+                        <li>Daily project building in Python, PHP/MySQL, and JavaScript focused on real problems (LGPD anonymization, OOP, APIs, and local XAMPP DDL).</li>
+                        <li>AI-assisted workflow with automated <code>unittest</code> test suites, WSL/PowerShell diagnostics, and auditable Conventional Commits history.</li>
+                        <li>Self-managed static web publishing with Cloudflare DNSSEC, caching, HTTP/3, and DMARC email setup, plus GitHub stats hosted on Vercel.</li>
+                    </ul>
+                </article>
+
                 <article class="exp-card">
                     <h3>3AM IT Services — <span data-lang="pt">Técnico de Suporte em Campo</span><span data-lang="en">Field Support Technician</span></h3>
                     <div class="exp-meta">
@@ -1418,12 +1436,14 @@
                         <span class="t-badge"><span data-lang="pt">Field Service N1/N2 • Sob demanda</span><span data-lang="en">Field Service L1/L2 • On-demand</span></span>
                     </div>
                     <ul data-lang="pt">
-                        <li>Atendimento presencial em clientes corporativos sob regime de SLA para diagnóstico de hardware e software.</li>
-                        <li>Substituição de peças, troca de estações/periféricos e setup completo de sistemas operacionais.</li>
+                        <li>Atendimento presencial em clientes corporativos sob regime de SLA para diagnóstico de incidentes em hardware e software.</li>
+                        <li>Substituição de componentes, troca de estações/periféricos e setup completo de sistemas operacionais.</li>
+                        <li>Isolamento de causa raiz em ambiente de produção de clientes, base direta para depuração e análise de falhas em sistemas.</li>
                     </ul>
                     <ul data-lang="en">
                         <li>On-site corporate dispatches under SLA for hardware and software incident troubleshooting.</li>
-                        <li>Component replacement, workstation/peripheral swap, and OS setup/configuration.</li>
+                        <li>Component replacement, workstation/peripheral swap, and complete OS setup and configuration.</li>
+                        <li>Root-cause isolation in live client environments, directly transferable to software debugging and failure analysis.</li>
                     </ul>
                 </article>
 
@@ -1435,11 +1455,13 @@
                     </div>
                     <ul data-lang="pt">
                         <li>Diagnóstico físico e lógico, manutenção preventiva/corretiva, limpeza e upgrades em PCs e notebooks.</li>
-                        <li>Formatação, instalação de Windows, drivers, ferramentas de segurança e backup básico de dados.</li>
+                        <li>Formatação, instalação de Windows, drivers, ferramentas de segurança e rotinas de backup básico de dados.</li>
+                        <li>Mapeamento de gargalos de ambiente e desempenho local, reforçando leitura técnica de sistema operacional e hardware.</li>
                     </ul>
                     <ul data-lang="en">
                         <li>Hardware/software troubleshooting, preventive maintenance, cleaning, and upgrades on PCs and laptops.</li>
-                        <li>OS formatting, driver provisioning, security tools, and basic data backup.</li>
+                        <li>OS formatting, driver provisioning, security tools, and basic data backup routines.</li>
+                        <li>Local environment and performance bottleneck diagnosis, strengthening OS-level and hardware troubleshooting skills.</li>
                     </ul>
                 </article>
 
@@ -1450,12 +1472,14 @@
                         <span class="t-badge"><span data-lang="pt">Freelancer</span><span data-lang="en">Freelance</span></span>
                     </div>
                     <ul data-lang="pt">
-                        <li>Consultoria digital e análise de métricas para pequenos negócios locais.</li>
+                        <li>Consultoria digital e análise de métricas de acesso e rastreamento para negócios locais.</li>
                         <li>Contrato híbrido de 4 meses apoiando equipe comercial na organização de entregas atrasadas e criação de páginas web com IA.</li>
+                        <li>Tradução de demandas operacionais e comerciais em páginas publicadas e fluxos objetivos de entrega.</li>
                     </ul>
                     <ul data-lang="en">
-                        <li>Digital consulting and engagement metrics analysis for local businesses.</li>
+                        <li>Digital consulting and web traffic/tracking metrics analysis for local businesses.</li>
                         <li>4-month hybrid contract organizing overdue team deliveries and building web pages with AI support.</li>
+                        <li>Translating business and operational requests into published web pages and structured delivery workflows.</li>
                     </ul>
                 </article>
             </div>
