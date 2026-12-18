@@ -669,13 +669,17 @@
         }
         .t-meta { font-size: 0.8rem; color: var(--text-muted); margin: 2px 0 4px; }
         .t-desc { font-size: 0.85rem; color: var(--text-muted); }
-        .t-topics {
-            margin-top: 6px;
+        .t-sem-list {
+            list-style: none;
+            margin-top: 7px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
             font-size: 0.76rem;
             color: var(--text-muted);
-            line-height: 1.42;
+            line-height: 1.4;
         }
-        .t-topics strong { color: var(--text-main); font-weight: 600; }
+        .t-sem-list strong { color: var(--text-main); font-weight: 600; }
 
         .extra-courses {
             margin-top: 14px;
@@ -957,8 +961,8 @@
                     </div>
                     <div class="mini-stats">
                         <div class="mini-stat"><strong>19+ <span data-lang="pt">Projetos</span><span data-lang="en">Projects</span></strong><span><span data-lang="pt">Públicos + TCC (coautoria) e hub privado</span><span data-lang="en">Public + co-authored TCC &amp; private hub</span></span></div>
-                        <div class="mini-stat"><strong>UNIVESP</strong><span><span data-lang="pt">TI: 1º–3º sem. concl. • 4º fev/2027</span><span data-lang="en">IT BSc: Sem 1–3 done • 4th Feb/2027</span></span></div>
-                        <div class="mini-stat"><strong>ETEC DS</strong><span><span data-lang="pt">Mód. 1–2 concl. • 3º em fev/2027</span><span data-lang="en">Mod 1–2 done • 3rd in Feb/2027</span></span></div>
+                        <div class="mini-stat"><strong>UNIVESP</strong><span><span data-lang="pt">TI: 1º–3º sem. concl. • 4º no 1º sem. 2027</span><span data-lang="en">IT BSc: Sem 1–3 done • 4th in 1H/2027</span></span></div>
+                        <div class="mini-stat"><strong>ETEC DS</strong><span><span data-lang="pt">Mód. 1–2 concl. • 3º no 1º sem. 2027</span><span data-lang="en">Mod 1–2 done • 3rd in 1H/2027</span></span></div>
                         <div class="mini-stat"><strong>10 <span data-lang="pt">Certificados</span><span data-lang="en">Certificates</span></strong><span>TI • IA • Cloud • Web • Dados</span></div>
                     </div>
                 </div>
@@ -1302,22 +1306,46 @@
                         <div class="t-head"><strong><span data-lang="pt">Bacharelado em Tecnologia da Informação</span><span data-lang="en">Bachelor of Information Technology</span></strong><span class="t-badge"><span data-lang="pt">3º sem. concluído</span><span data-lang="en">3rd sem. completed</span></span></div>
                         <div class="t-meta">UNIVESP • 2025 – 2028</div>
                         <div class="t-desc"><span data-lang="pt">Semestres 1 a 3 concluídos; 4º semestre previsto para o 1º semestre de 2027.</span><span data-lang="en">Semesters 1–3 completed; 4th semester scheduled for the 1st half of 2027.</span></div>
-                        <div class="t-topics" data-lang="pt"><strong>Concluído:</strong> Algoritmos e Programação I–II, Estruturas de Dados, POO, Fundamentos de Internet e Web, Sistemas Computacionais, Estatística e Probabilidade.<br><strong>Na grade (Sem. 4–6):</strong> Banco de Dados, Desenvolvimento Web, Infraestrutura de Software, Engenharia de Software, Segurança da Informação, Aprendizado de Máquina, Mobile e Qualidade de Software.</div>
-                        <div class="t-topics" data-lang="en"><strong>Completed:</strong> Algorithms &amp; Programming I–II, Data Structures, OOP, Web Fundamentals, Computer Systems, Statistics &amp; Probability.<br><strong>Upcoming (Sem. 4–6):</strong> Databases, Web Development, Software Infrastructure, Software Engineering, Information Security, Machine Learning, Mobile Dev, and Software Quality.</div>
+                        <ul class="t-sem-list" data-lang="pt">
+                            <li><strong>Sem. 1 (concl.):</strong> Pensamento Computacional, Matemática Básica, Inglês Técnico e Métodos de Pesquisa — base lógica e leitura técnica.</li>
+                            <li><strong>Sem. 2 (concl.):</strong> Algoritmos e Programação I–II (Python), Internet e Web, Cálculo I e Matemática Discreta — resolução de problemas e base web.</li>
+                            <li><strong>Sem. 3 (concl.):</strong> Estruturas de Dados, POO (Python), Sistemas Computacionais e Estatística — modelagem de código e análise quantitativa.</li>
+                            <li><strong>Sem. 4–6 (na grade):</strong> Banco de Dados, Desenvolvimento Web, Infraestrutura, Engenharia de Software, Segurança da Informação, Aprendizado de Máquina, Mobile e Qualidade de Software.</li>
+                        </ul>
+                        <ul class="t-sem-list" data-lang="en">
+                            <li><strong>Sem. 1 (done):</strong> Computational Thinking, Basic Math, Technical English, and Research Methods — logic foundations and technical reading.</li>
+                            <li><strong>Sem. 2 (done):</strong> Algorithms &amp; Programming I–II (Python), Internet &amp; Web, Calculus I, and Discrete Math — problem solving and web basics.</li>
+                            <li><strong>Sem. 3 (done):</strong> Data Structures, OOP (Python), Computer Systems, and Statistics — code modeling and quantitative analysis.</li>
+                            <li><strong>Sem. 4–6 (upcoming):</strong> Databases, Web Dev, Software Infrastructure, Software Engineering, InfoSec, Machine Learning, Mobile Dev, and Software Quality.</li>
+                        </ul>
                     </div>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Técnico em Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Technician</span></strong><span class="t-badge"><span data-lang="pt">Mód. 2 concluído</span><span data-lang="en">Mod. 2 completed</span></span></div>
                         <div class="t-meta">ETEC • 2026 – 2027</div>
                         <div class="t-desc"><span data-lang="pt">Módulos 1 e 2 concluídos; Módulo 3 previsto para o 1º semestre de 2027.</span><span data-lang="en">Modules 1–2 completed; Module 3 scheduled for the 1st half of 2027.</span></div>
-                        <div class="t-topics" data-lang="pt"><strong>Concluído:</strong> Lógica de Programação, HTML/CSS/JS, PHP, Modelagem e SQL/MySQL (XAMPP), Engenharia de Requisitos e Planejamento de TCC.<br><strong>Na grade (Mód. 3):</strong> Frameworks Web, Integração de APIs, Mobile, Segurança da Informação, Testes de Software, Sistemas Embarcados e TCC.</div>
-                        <div class="t-topics" data-lang="en"><strong>Completed:</strong> Programming Logic, HTML/CSS/JS, PHP, Modeling &amp; SQL/MySQL (XAMPP), Requirements Engineering, and Capstone Planning.<br><strong>Upcoming (Mod. 3):</strong> Web Frameworks, API Integration, Mobile Dev, Information Security, Software Testing, Embedded Systems, and Capstone.</div>
+                        <ul class="t-sem-list" data-lang="pt">
+                            <li><strong>Mód. 1 (concl. • 400h):</strong> DS1, TI1 e Comunicação — lógica, HTML/CSS, modelagem de dados e base de sistemas (Auxiliar de Desenvolvimento de Sistemas).</li>
+                            <li><strong>Mód. 2 (concl. • 400h):</strong> DS2, TI2, Inglês Instrumental e PTCC — PHP, JavaScript, SQL/MySQL (XAMPP), escape XSS e planejamento de TCC (Programador de Computadores).</li>
+                            <li><strong>Mód. 3 (na grade • 400h):</strong> DS3, TI3 e DTCC — Frameworks Web, integração de APIs, Mobile, Segurança da Informação, Testes de Software, Sistemas Embarcados e TCC.</li>
+                        </ul>
+                        <ul class="t-sem-list" data-lang="en">
+                            <li><strong>Mod. 1 (done • 400h):</strong> DS1, TI1, and Communication — logic, HTML/CSS, data modeling, and systems basics (Systems Development Assistant).</li>
+                            <li><strong>Mod. 2 (done • 400h):</strong> DS2, TI2, Technical English, and PTCC — PHP, JavaScript, SQL/MySQL (XAMPP), XSS escaping, and capstone planning (Computer Programmer).</li>
+                            <li><strong>Mod. 3 (upcoming • 400h):</strong> DS3, TI3, and DTCC — Web Frameworks, API integration, Mobile Dev, InfoSec, Software Testing, Embedded Systems, and Capstone.</li>
+                        </ul>
                     </div>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Técnico em Comércio</span><span data-lang="en">Commerce Technician</span></strong><span class="t-badge"><span data-lang="pt">Concluído</span><span data-lang="en">Completed</span></span></div>
                         <div class="t-meta">ETEC • Jul/2026</div>
                         <div class="t-desc"><span data-lang="pt">Processos comerciais, qualidade em serviços e atendimento ao cliente aplicados ao suporte de TI sob SLA e organização operacional.</span><span data-lang="en">Commercial processes, service quality, and customer operations applied to SLA-driven IT support and operational organization.</span></div>
-                        <div class="t-topics" data-lang="pt"><strong>Concluído:</strong> Aplicativos Informatizados, Qualidade em Serviços, Modelagem de Negócios, Logística Empresarial e Planejamento Orçamentário.</div>
-                        <div class="t-topics" data-lang="en"><strong>Completed:</strong> Business Software, Service Quality, Business Modeling, Enterprise Logistics, and Budget Planning.</div>
+                        <ul class="t-sem-list" data-lang="pt">
+                            <li><strong>Mód. 1 (concl.):</strong> Aplicativos Informatizados, Logística Empresarial, Qualidade em Serviços e Administração — organização operacional e suporte sob SLA.</li>
+                            <li><strong>Mód. 2 (concl.):</strong> Modelagem e Geração de Negócios (componente da grade técnica), Planejamento Orçamentário, Legislação Comercial e Inglês Instrumental — leitura de negócio aplicada a escopo.</li>
+                        </ul>
+                        <ul class="t-sem-list" data-lang="en">
+                            <li><strong>Mod. 1 (done):</strong> Business Software, Enterprise Logistics, Service Quality, and Administration — operational organization and SLA-driven support.</li>
+                            <li><strong>Mod. 2 (done):</strong> Business Modeling &amp; Creation (technical curriculum component), Budget Planning, Commercial Law, and Technical English — business literacy for project scoping.</li>
+                        </ul>
                     </div>
                 </div>
 
@@ -1326,6 +1354,10 @@
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Auxiliar de Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Assistant</span></strong><span class="t-badge">ETEC • Jul/2026</span></div>
                         <div class="t-desc"><span data-lang="pt">Qualificação Profissional Técnica (Módulo I concluído em Desenvolvimento de Sistemas).</span><span data-lang="en">Modular Technical Qualification (Module I completed in Systems Development).</span></div>
+                    </div>
+                    <div class="t-item">
+                        <div class="t-head"><strong><span data-lang="pt">Programador de Computadores</span><span data-lang="en">Computer Programmer</span></strong><span class="t-badge"><span data-lang="pt">ETEC • Aguardando emissão</span><span data-lang="en">ETEC • Pending issuance</span></span></div>
+                        <div class="t-desc"><span data-lang="pt">Qualificação Profissional Técnica intermediária (Módulos I e II concluídos — 800h; emissão de certificado em andamento pela ETEC).</span><span data-lang="en">Intermediate Technical Qualification (Modules I–II completed — 800h; certificate issuance pending from ETEC).</span></div>
                     </div>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Python: Formação Básica</span><span data-lang="en">Python Essential Training</span></strong><span class="t-badge">LinkedIn Learning</span></div>
@@ -1348,8 +1380,8 @@
                 <div class="timeline-box">
                     <h3><span data-lang="pt">Cursos Complementares (Web &amp; Negócios)</span><span data-lang="en">Complementary Courses (Web &amp; Business)</span></h3>
                     <div class="t-item">
-                        <div class="t-head"><strong><span data-lang="pt">Modelagem de Negócios</span><span data-lang="en">Business Modeling</span></strong><span class="t-badge">Centro Paula Souza</span></div>
-                        <div class="t-desc"><span data-lang="pt">Tradução de demandas em escopo claro, fluxo de processos e critérios objetivos antes de começar a desenvolver.</span><span data-lang="en">Turning demands into clear scope, process flows, and objective criteria before writing code.</span></div>
+                        <div class="t-head"><strong><span data-lang="pt">Modelagem de Negócios</span><span data-lang="en">Business Modeling</span></strong><span class="t-badge"><span data-lang="pt">CPS • Curso livre</span><span data-lang="en">CPS • Free course</span></span></div>
+                        <div class="t-desc"><span data-lang="pt">Curso livre complementar do Centro Paula Souza (distinto da disciplina do Técnico em Comércio), focado em escopo, fluxo de processos e critérios objetivos antes do desenvolvimento.</span><span data-lang="en">Standalone Centro Paula Souza free course (distinct from the Commerce Technician subject), focused on scope, process flows, and objective criteria before writing code.</span></div>
                     </div>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Desenvolvimento Web &amp; No-Code</span><span data-lang="en">Web Development &amp; No-Code</span></strong><span class="t-badge"><span data-lang="pt">2 cursos</span><span data-lang="en">2 courses</span></span></div>
