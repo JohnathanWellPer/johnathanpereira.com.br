@@ -73,6 +73,6 @@
     <img src="https://img.shields.io/badge/Diario_de_Humor_(ETEC_TCC)-B20000?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Diario de Humor (ETEC TCC)" />
   </a>
   <a href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud">
-    <img src="https://img.shields.io/badge/Generative_AI_Foundations_(SENAI)-D97706?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Generative AI Foundations (SENAI)" />
+    <img src="https://img.shields.io/badge/Generative_AI_Foundations_(SENAI)-E30613?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Generative AI Foundations (SENAI)" />
   </a>
 </div>
