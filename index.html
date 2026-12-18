@@ -734,6 +734,24 @@
             color: var(--text-muted);
             line-height: 1.45;
         }
+        .ai-roles {
+            list-style: none;
+            margin-top: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.42;
+        }
+        .ai-roles strong { color: var(--text-main); }
+        .ai-closer {
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px dashed var(--border);
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
             *, *::before, *::after {
@@ -1178,10 +1196,20 @@
                     <div class="tech-chips">
                         <a class="tech-chip" style="--brand:#00B86B" href="https://antigravity.google/" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#00B86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 20l8-4 8 4Z"/></svg><span>Antigravity</span></a>
                         <a class="tech-chip" style="--brand:#8E75B2" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Google Gemini</span></a>
-                        <span class="tech-chip" style="--brand:#D97757; border-color: color-mix(in srgb, #D97757 42%, var(--border))"><svg class="tech-icon" viewBox="0 0 24 24" fill="#D97757" aria-hidden="true"><path d="M12 2 14.8 9.2 22 12 14.8 14.8 12 22 9.2 14.8 2 12 9.2 9.2Z"/></svg><span>Muse</span></span>
+                        <a class="tech-chip" style="--brand:#D97757" href="https://muse.ai" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="#D97757" aria-hidden="true"><path d="M12 2 14.8 9.2 22 12 14.8 14.8 12 22 9.2 14.8 2 12 9.2 9.2Z"/></svg><span>Muse</span></a>
                     </div>
-                    <p class="ai-note" data-lang="pt"><strong>Antigravity</strong> (executor local e DevNexus), <strong>Gemini</strong> (tutor estratégico e contexto) e <strong>Muse</strong> (assistente pessoal de operação sob aprovação prévia) — com Johnathan como ponte e palavra final.</p>
-                    <p class="ai-note" data-lang="en"><strong>Antigravity</strong> (local executor &amp; DevNexus), <strong>Gemini</strong> (strategic tutor &amp; context), and <strong>Muse</strong> (personal ops assistant under prior approval) — with Johnathan as bridge and final decision-maker.</p>
+                    <ul class="ai-roles" data-lang="pt">
+                        <li><strong>Antigravity:</strong> executor local de código, testes e validação técnica.</li>
+                        <li><strong>Google Gemini:</strong> tutor estratégico, revisão de contexto e arquitetura.</li>
+                        <li><strong>Muse:</strong> assistente pessoal de operação sob aprovação prévia.</li>
+                    </ul>
+                    <ul class="ai-roles" data-lang="en">
+                        <li><strong>Antigravity:</strong> local executor for code, tests, and technical checks.</li>
+                        <li><strong>Google Gemini:</strong> strategic tutor for context and architecture review.</li>
+                        <li><strong>Muse:</strong> personal operations assistant under prior approval.</li>
+                    </ul>
+                    <p class="ai-closer" data-lang="pt">Johnathan atua como ponte entre os agentes e detém a palavra final.</p>
+                    <p class="ai-closer" data-lang="en">Johnathan acts as the bridge across agents and holds the final say.</p>
                 </div>
             </div>
         </section>
