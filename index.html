@@ -54,6 +54,7 @@
             --pill-bg: #e8efff;
             --pill-text: #0044ff;
             --shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+            --muse-brand: #0C65E0;
         }
 
         .dark-mode {
@@ -69,6 +70,7 @@
             --pill-bg: rgba(0, 255, 102, 0.12);
             --pill-text: #00ff66;
             --shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+            --muse-brand: #0088FF;
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -734,24 +736,34 @@
             color: var(--text-muted);
             line-height: 1.45;
         }
-        .ai-roles {
-            list-style: none;
-            margin-top: 12px;
+        .stack-list {
             display: flex;
             flex-direction: column;
-            gap: 6px;
+            gap: 12px;
+        }
+        .stack-entry {
+            padding-bottom: 12px;
+            border-bottom: 1px dashed var(--border);
+        }
+        .stack-entry:last-child {
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .stack-usage {
+            margin-top: 6px;
             font-size: 0.8rem;
             color: var(--text-muted);
-            line-height: 1.42;
+            line-height: 1.45;
         }
-        .ai-roles strong { color: var(--text-main); }
-        .ai-closer {
-            margin-top: 8px;
-            padding-top: 8px;
-            border-top: 1px dashed var(--border);
+        .stack-anchor {
+            display: inline-block;
+            margin-top: 4px;
             font-size: 0.78rem;
-            color: var(--text-muted);
+            font-weight: 600;
+            color: var(--accent);
+            text-decoration: none;
         }
+        .stack-anchor:hover { text-decoration: underline; }
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
             *, *::before, *::after {
@@ -1169,47 +1181,99 @@
             <div class="stack-matrix">
                 <div class="stack-box">
                     <h3><span data-lang="pt">Linguagens, Web &amp; Banco</span><span data-lang="en">Languages, Web &amp; Database</span></h3>
-                    <div class="tech-chips">
-                        <a class="tech-chip" style="--brand:#3776AB" href="https://docs.python.org/3/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/python/3776AB" alt="" onerror="this.style.display='none'"><span>Python</span></a>
-                        <a class="tech-chip" style="--brand:#777BB4" href="https://www.php.net/docs.php" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/php/777BB4" alt="" onerror="this.style.display='none'"><span>PHP</span></a>
-                        <a class="tech-chip" style="--brand:#EAB308" href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" onerror="this.style.display='none'"><span>JavaScript</span></a>
-                        <a class="tech-chip" style="--brand:#E34F26" href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/html5/E34F26" alt="" onerror="this.style.display='none'"><span>HTML5</span></a>
-                        <a class="tech-chip" style="--brand:#1572B6" href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="#1572B6" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg><span>CSS3</span></a>
-                        <a class="tech-chip" style="--brand:#4479A1" href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/mysql/4479A1" alt="" onerror="this.style.display='none'"><span>SQL / MySQL (XAMPP)</span></a>
+                    <div class="stack-list">
+                        <div class="stack-entry">
+                            <div class="tech-chips">
+                                <a class="tech-chip" style="--brand:#3776AB" href="https://docs.python.org/3/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Python</span></a>
+                            </div>
+                            <p class="stack-usage" data-lang="pt">Automação CLI, OOP com @property, pipelines CSV e testes unittest.</p>
+                            <p class="stack-usage" data-lang="en">CLI automation, @property OOP, CSV pipelines, and unittest suites.</p>
+                            <a class="stack-anchor" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_3/programacao_orientada_a_objetos/semana_1/lab_equipment_borrower" target="_blank" rel="noopener noreferrer">Lab Equipment Borrower &#8599;</a>
+                        </div>
+                        <div class="stack-entry">
+                            <div class="tech-chips">
+                                <a class="tech-chip" style="--brand:#E34F26" href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/html5/E34F26" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>HTML5</span></a>
+                                <a class="tech-chip" style="--brand:#1572B6" href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="#1572B6" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg><span>CSS3</span></a>
+                                <a class="tech-chip" style="--brand:#EAB308" href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>JavaScript</span></a>
+                            </div>
+                            <p class="stack-usage" data-lang="pt">Interfaces responsivas, consumo assíncrono fetch() e validação no cliente.</p>
+                            <p class="stack-usage" data-lang="en">Responsive interfaces, async fetch() API calls, and client-side validation.</p>
+                            <a class="stack-anchor" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_1/ingles_-equivalente_ao_sia001_ingles_academico-/semana_1/lexicore_dictionary" target="_blank" rel="noopener noreferrer">LexiCore Dictionary &#8599;</a>
+                        </div>
+                        <div class="stack-entry">
+                            <div class="tech-chips">
+                                <a class="tech-chip" style="--brand:#777BB4" href="https://www.php.net/docs.php" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/php/777BB4" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>PHP</span></a>
+                                <a class="tech-chip" style="--brand:#4479A1" href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/mysql/4479A1" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>SQL / MySQL (XAMPP)</span></a>
+                            </div>
+                            <p class="stack-usage" data-lang="pt">Formulários server-side, escape XSS (htmlspecialchars) e DDL local no XAMPP.</p>
+                            <p class="stack-usage" data-lang="en">Server-side forms, htmlspecialchars XSS escaping, and local XAMPP DDL.</p>
+                            <a class="stack-anchor" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_2/tecnologia_da_informacao_2/agenda_1/db_setup_wizard" target="_blank" rel="noopener noreferrer">DB Setup Wizard &#8599;</a>
+                        </div>
                     </div>
                 </div>
                 <div class="stack-box">
                     <h3><span data-lang="pt">Versionamento, Sistemas &amp; Cloud</span><span data-lang="en">Version Control, Systems &amp; Cloud</span></h3>
-                    <div class="tech-chips">
-                        <a class="tech-chip" style="--brand:#F05032" href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/git/F05032" alt="" onerror="this.style.display='none'"><span>Git</span></a>
-                        <a class="tech-chip" style="--brand:#64748B" data-dark-invert="true" href="https://docs.github.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/github/181717" alt="" onerror="this.style.display='none'"><span>GitHub</span></a>
-                        <a class="tech-chip" style="--brand:#D97706" href="https://learn.microsoft.com/windows/wsl/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/linux/FCC624" alt="" onerror="this.style.display='none'"><span>Linux / WSL</span></a>
-                        <a class="tech-chip" style="--brand:#5391FE" href="https://learn.microsoft.com/powershell/" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="#5391FE" aria-hidden="true"><path d="M2.5 3.5h19a1.5 1.5 0 0 1 1.46 1.85l-3.1 13.3A1.5 1.5 0 0 1 18.4 19.8H2.5A1.5 1.5 0 0 1 1.04 17.95l3.1-13.3A1.5 1.5 0 0 1 2.5 3.5zm5.2 4.6a1 1 0 0 0-.65 1.76l4.05 3.44-4.78 2.86a1 1 0 1 0 1.02 1.72l6.1-3.65a1 1 0 0 0 .12-1.64l-5.2-4.4a1 1 0 0 0-.66-.09zm5.9 8.7h4.2a1 1 0 1 0 0-2h-4.2a1 1 0 1 0 0 2z"/></svg><span>PowerShell</span></a>
-                        <a class="tech-chip" style="--brand:#4EAA25" href="https://www.gnu.org/software/bash/manual/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="" onerror="this.style.display='none'"><span>Bash</span></a>
-                        <a class="tech-chip" style="--brand:#F38020" href="https://developers.cloudflare.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/cloudflare/F38020" alt="" onerror="this.style.display='none'"><span>Cloudflare</span></a>
-                        <a class="tech-chip" style="--brand:#64748B" data-dark-invert="true" href="https://vercel.com/docs" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/vercel/000000" alt="" onerror="this.style.display='none'"><span>Vercel</span></a>
-                        <a class="tech-chip" style="--brand:#4285F4" href="https://cloud.google.com/docs" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="" onerror="this.style.display='none'"><span>Google Cloud</span></a>
+                    <div class="stack-list">
+                        <div class="stack-entry">
+                            <div class="tech-chips">
+                                <a class="tech-chip" style="--brand:#F05032" href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/git/F05032" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Git</span></a>
+                                <a class="tech-chip" style="--brand:#64748B" data-dark-invert="true" href="https://docs.github.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/github/181717" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>GitHub</span></a>
+                            </div>
+                            <p class="stack-usage" data-lang="pt">Conventional Commits, branches, histórico limpo e documentação bilíngue.</p>
+                            <p class="stack-usage" data-lang="en">Conventional Commits, branching, clean history, and bilingual docs.</p>
+                        </div>
+                        <div class="stack-entry">
+                            <div class="tech-chips">
+                                <a class="tech-chip" style="--brand:#D97706" href="https://learn.microsoft.com/windows/wsl/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/linux/FCC624" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Linux / WSL</span></a>
+                                <a class="tech-chip" style="--brand:#5391FE" href="https://learn.microsoft.com/powershell/" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="#5391FE" aria-hidden="true"><path d="M2.5 3.5h19a1.5 1.5 0 0 1 1.46 1.85l-3.1 13.3A1.5 1.5 0 0 1 18.4 19.8H2.5A1.5 1.5 0 0 1 1.04 17.95l3.1-13.3A1.5 1.5 0 0 1 2.5 3.5zm5.2 4.6a1 1 0 0 0-.65 1.76l4.05 3.44-4.78 2.86a1 1 0 1 0 1.02 1.72l6.1-3.65a1 1 0 0 0 .12-1.64l-5.2-4.4a1 1 0 0 0-.66-.09zm5.9 8.7h4.2a1 1 0 1 0 0-2h-4.2a1 1 0 1 0 0 2z"/></svg><span>PowerShell</span></a>
+                                <a class="tech-chip" style="--brand:#4EAA25" href="https://www.gnu.org/software/bash/manual/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Bash</span></a>
+                            </div>
+                            <p class="stack-usage" data-lang="pt">Rotinas de terminal, diagnóstico de sistema e automação local.</p>
+                            <p class="stack-usage" data-lang="en">Terminal workflows, system diagnostics, and local automation.</p>
+                        </div>
+                        <div class="stack-entry">
+                            <div class="tech-chips">
+                                <a class="tech-chip" style="--brand:#F38020" href="https://developers.cloudflare.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/cloudflare/F38020" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Cloudflare</span></a>
+                                <a class="tech-chip" style="--brand:#64748B" data-dark-invert="true" href="https://vercel.com/docs" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/vercel/000000" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Vercel</span></a>
+                            </div>
+                            <p class="stack-usage" data-lang="pt">Hospedagem estática, DNS/edge e instância própria de estatísticas.</p>
+                            <p class="stack-usage" data-lang="en">Static edge hosting, DNS routing, and self-hosted stats instance.</p>
+                        </div>
+                        <div class="stack-entry">
+                            <div class="tech-chips">
+                                <a class="tech-chip" style="--brand:#4285F4" href="https://cloud.google.com/docs" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Google Cloud / Agent Studio</span></a>
+                            </div>
+                            <p class="stack-usage" data-lang="pt">Fundamentos de IA generativa e prototipação no Agent Studio (antigo Vertex AI Studio).</p>
+                            <p class="stack-usage" data-lang="en">Generative AI fundamentals and prototyping in Agent Studio (formerly Vertex AI Studio).</p>
+                            <a class="stack-anchor" href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud/tree/main/prompt_craft" target="_blank" rel="noopener noreferrer">PromptCraft Pro &#8599;</a>
+                        </div>
                     </div>
                 </div>
                 <div class="stack-box">
                     <h3><span data-lang="pt">Desenvolvimento Assistido por IA</span><span data-lang="en">AI-Assisted Development</span></h3>
-                    <div class="tech-chips">
-                        <a class="tech-chip" style="--brand:#00B86B" href="https://antigravity.google/" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#00B86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 20l8-4 8 4Z"/></svg><span>Antigravity</span></a>
-                        <a class="tech-chip" style="--brand:#8E75B2" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Google Gemini</span></a>
-                        <a class="tech-chip" style="--brand:#D97757" href="https://muse.ai" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="#D97757" aria-hidden="true"><path d="M12 2 14.8 9.2 22 12 14.8 14.8 12 22 9.2 14.8 2 12 9.2 9.2Z"/></svg><span>Muse</span></a>
+                    <div class="stack-list">
+                        <div class="stack-entry">
+                            <div class="tech-chips">
+                                <a class="tech-chip" style="--brand:#00B86B" href="https://antigravity.google/" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#00B86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 20l8-4 8 4Z"/></svg><span>Antigravity</span></a>
+                            </div>
+                            <p class="stack-usage" data-lang="pt">Execução local de código, testes automatizados e validação técnica.</p>
+                            <p class="stack-usage" data-lang="en">Local code execution, automated tests, and technical validation.</p>
+                        </div>
+                        <div class="stack-entry">
+                            <div class="tech-chips">
+                                <a class="tech-chip" style="--brand:#8E75B2" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Google Gemini</span></a>
+                            </div>
+                            <p class="stack-usage" data-lang="pt">Tutoria técnica, revisão arquitetural e síntese de contexto.</p>
+                            <p class="stack-usage" data-lang="en">Technical tutoring, architecture review, and context synthesis.</p>
+                        </div>
+                        <div class="stack-entry">
+                            <div class="tech-chips">
+                                <a class="tech-chip" style="--brand:var(--muse-brand)" href="https://muse.ai" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="var(--muse-brand)" aria-hidden="true"><path d="M12 2 14.8 9.2 22 12 14.8 14.8 12 22 9.2 14.8 2 12 9.2 9.2Z"/></svg><span>Muse</span></a>
+                            </div>
+                            <p class="stack-usage" data-lang="pt">Assistente pessoal para organização operacional, briefings e revisão crítica.</p>
+                            <p class="stack-usage" data-lang="en">Personal assistant for operational organization, briefings, and critical review.</p>
+                        </div>
                     </div>
-                    <ul class="ai-roles" data-lang="pt">
-                        <li><strong>Antigravity:</strong> executor local de código, testes e validação técnica.</li>
-                        <li><strong>Google Gemini:</strong> tutor estratégico, revisão de contexto e arquitetura.</li>
-                        <li><strong>Muse:</strong> assistente pessoal de operação sob aprovação prévia.</li>
-                    </ul>
-                    <ul class="ai-roles" data-lang="en">
-                        <li><strong>Antigravity:</strong> local executor for code, tests, and technical checks.</li>
-                        <li><strong>Google Gemini:</strong> strategic tutor for context and architecture review.</li>
-                        <li><strong>Muse:</strong> personal operations assistant under prior approval.</li>
-                    </ul>
-                    <p class="ai-closer" data-lang="pt">Johnathan atua como ponte entre os agentes e detém a palavra final.</p>
-                    <p class="ai-closer" data-lang="en">Johnathan acts as the bridge across agents and holds the final say.</p>
                 </div>
             </div>
         </section>
