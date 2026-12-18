@@ -455,8 +455,19 @@
             text-transform: uppercase;
             letter-spacing: 0.05em;
             color: var(--text-muted);
-            margin-bottom: 10px;
+            margin-bottom: 4px;
         }
+        .other-projects-note {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+        .other-projects-note a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .other-projects-note a:hover { text-decoration: underline; }
         .other-projects-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -1093,6 +1104,8 @@
 
             <div class="other-projects">
                 <div class="other-projects-title"><span data-lang="pt">Outros projetos no GitHub</span><span data-lang="en">Other GitHub projects</span></div>
+                <p class="other-projects-note" data-lang="pt">Seleção curada por relevância técnica. O acervo completo indexado por disciplina está nos repositórios da <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao" target="_blank" rel="noopener noreferrer">UNIVESP</a> e da <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas" target="_blank" rel="noopener noreferrer">ETEC</a>.</p>
+                <p class="other-projects-note" data-lang="en">Curated selection by technical relevance. The complete repository catalog indexed by course is available in <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao" target="_blank" rel="noopener noreferrer">UNIVESP</a> and <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas" target="_blank" rel="noopener noreferrer">ETEC</a>.</p>
                 <div class="other-projects-grid">
                     <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/algoritmos_e_programacao_de_computadores_2/semana_1/aliasing_guard" target="_blank" rel="noopener noreferrer">
                         <span class="mini-proj-head"><span class="brand-dot"></span><span>Aliasing Guard</span></span>
