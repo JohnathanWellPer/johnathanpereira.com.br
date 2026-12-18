@@ -60,7 +60,19 @@
 <br/>
 
 <div align="center">
-  <a href="https://johnathanpereira.com.br/">
-    <img src="https://img.shields.io/badge/Open_johnathanpereira.com.br-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Portfolio" />
+  <a href="https://github.com/JohnathanWellPer">
+    <img src="https://img.shields.io/badge/GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  </a>
+  <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao">
+    <img src="https://img.shields.io/badge/Bachelor_of_Information_Technology_(UNIVESP)-D13239?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Bachelor of Information Technology (UNIVESP)" />
+  </a>
+  <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
+    <img src="https://img.shields.io/badge/Systems_Development_(ETEC)-B20000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Systems Development (ETEC)" />
+  </a>
+  <a href="https://github.com/ARTHURGOP3/DIARIO-DE-HUMOR">
+    <img src="https://img.shields.io/badge/Diario_de_Humor_(ETEC_TCC)-B20000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Diario de Humor (ETEC TCC)" />
+  </a>
+  <a href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud">
+    <img src="https://img.shields.io/badge/Generative_AI_Foundations_(SENAI)-E84910?style=for-the-badge&logo=github&logoColor=white" alt="Generative AI Foundations (SENAI)" />
   </a>
 </div>
