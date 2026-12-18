@@ -448,6 +448,50 @@
         }
         .project-card:hover { transform: translateY(-3px); border-color: var(--accent); }
         .project-card.hidden { display: none; }
+        .other-projects { margin-top: 22px; }
+        .other-projects-title {
+            font-size: 0.84rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+        }
+        .other-projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 10px;
+        }
+        .mini-proj {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 4px;
+            padding: 10px 12px;
+            border-radius: 10px;
+            background: var(--bg-card);
+            border: 1px solid color-mix(in srgb, var(--brand, var(--accent)) 36%, var(--border));
+            text-decoration: none;
+            color: var(--text-main);
+            transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+        }
+        .mini-proj:hover {
+            transform: translateY(-2px);
+            border-color: var(--brand, var(--accent));
+            background: color-mix(in srgb, var(--brand, var(--accent)) 10%, var(--bg-card));
+        }
+        .mini-proj-head {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.84rem;
+            font-weight: 700;
+        }
+        .mini-proj-desc {
+            font-size: 0.77rem;
+            color: var(--text-muted);
+            line-height: 1.38;
+        }
 
         .tag-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
         .domain-tag {
@@ -1045,6 +1089,42 @@
                         <a class="code-link" href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud/tree/main/prompt_craft" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Código no GitHub ↗</span><span data-lang="en">GitHub Code ↗</span></a>
                     </div>
                 </article>
+            </div>
+
+            <div class="other-projects">
+                <div class="other-projects-title"><span data-lang="pt">Outros projetos no GitHub</span><span data-lang="en">Other GitHub projects</span></div>
+                <div class="other-projects-grid">
+                    <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/algoritmos_e_programacao_de_computadores_2/semana_1/aliasing_guard" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-proj-head"><span class="brand-dot"></span><span>Aliasing Guard</span></span>
+                        <span class="mini-proj-desc" data-lang="pt">Python • Travas de mutabilidade com 4 testes unittest.</span>
+                        <span class="mini-proj-desc" data-lang="en">Python • Mutability guardrails with 4 unittest cases.</span>
+                    </a>
+                    <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/fundamentos_matematicos_para_computacao/semana_1/truth_table_classifier" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-proj-head"><span class="brand-dot"></span><span>Truth Table Classifier</span></span>
+                        <span class="mini-proj-desc" data-lang="pt">Python • Classificador lógico (tautologia, contradição, contingência).</span>
+                        <span class="mini-proj-desc" data-lang="en">Python • Propositional logic table classifier CLI.</span>
+                    </a>
+                    <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_1/leitura_e_producao_de_textos/semana_1/text_democratizer_nlp_readability_analyzer" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-proj-head"><span class="brand-dot"></span><span>Text Democratizer NLP</span></span>
+                        <span class="mini-proj-desc" data-lang="pt">Python • Análise de legibilidade Flesch em português.</span>
+                        <span class="mini-proj-desc" data-lang="en">Python • Portuguese Flesch readability analyzer CLI.</span>
+                    </a>
+                    <a class="mini-proj" style="--brand:#777BB4" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_2/ingles_instrumental/agenda_1/corporate_mailer" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-proj-head"><span class="brand-dot"></span><span>Corporate Mailer</span></span>
+                        <span class="mini-proj-desc" data-lang="pt">PHP • Gerador bilíngue de e-mails com escape seguro.</span>
+                        <span class="mini-proj-desc" data-lang="en">PHP • Bilingual email composer with safe escaping.</span>
+                    </a>
+                    <a class="mini-proj" style="--brand:#EAB308" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_1/desenvolvimento_de_sistemas_1/agenda_1/logical_inventory_control_system" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-proj-head"><span class="brand-dot"></span><span>Logical Inventory Control</span></span>
+                        <span class="mini-proj-desc" data-lang="pt">JavaScript • Travas de saldo negativo em estoque.</span>
+                        <span class="mini-proj-desc" data-lang="en">JavaScript • Real-time negative stock guardrails.</span>
+                    </a>
+                    <a class="mini-proj" style="--brand:#64748B" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_2/planejamento_do_trabalho_de_conclusao_de_curso/agenda_1/techrecycle_vision" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-proj-head"><span class="brand-dot"></span><span>TechRecycle Vision</span></span>
+                        <span class="mini-proj-desc" data-lang="pt">Documento de Visão • Especificação de MVP de logística reversa.</span>
+                        <span class="mini-proj-desc" data-lang="en">Vision Spec • Reverse-logistics MVP specification.</span>
+                    </a>
+                </div>
             </div>
         </section>
 
