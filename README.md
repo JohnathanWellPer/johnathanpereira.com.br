@@ -32,9 +32,9 @@
 | File | Role |
 | :--- | :--- |
 | `index.html` | Main bilingual portfolio page, interactive Tech X-Ray modal, and theme/language controller |
-| `images/cover.png` | Technical portfolio banner cover |
-| `images/profile_web.png` | Optimized web profile portrait |
-| `images/logo-default.png` / `logo-dark_mode.png` | Brand marks dynamically switched by theme |
+| `images/cover.webp` | Technical portfolio banner cover (WebP, with PNG fallback) |
+| `images/profile_web.webp` | Optimized web profile portrait (WebP, with PNG fallback) |
+| `images/logo-default.webp` / `logo-dark_mode.webp` | Brand marks dynamically switched by theme (WebP, with PNG fallback) |
 | `images/favicon_light.png` / `favicon_dark.png` | 64×64 anti-aliased circular favicons adapting to OS &amp; page theme |
 
 <br/><hr/><br/>
@@ -52,9 +52,9 @@
 | Arquivo | Papel |
 | :--- | :--- |
 | `index.html` | Página principal bilíngue, modal Raio-X Técnico e controlador de tema/idioma |
-| `images/cover.png` | Capa técnica do portfólio |
-| `images/profile_web.png` | Retrato de perfil otimizado para web |
-| `images/logo-default.png` / `logo-dark_mode.png` | Marcas alternadas dinamicamente conforme o tema |
+| `images/cover.webp` | Capa técnica do portfólio (WebP, com fallback PNG) |
+| `images/profile_web.webp` | Retrato de perfil otimizado para web (WebP, com fallback PNG) |
+| `images/logo-default.webp` / `logo-dark_mode.webp` | Marcas alternadas dinamicamente conforme o tema (WebP, com fallback PNG) |
 | `images/favicon_light.png` / `favicon_dark.png` | Favicons circulares 64×64 com anti-aliasing adaptados ao tema do sistema e da página |
 
 <br/>
