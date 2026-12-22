@@ -642,12 +642,22 @@
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
             gap: 18px;
+            align-items: start;
             margin-bottom: 18px;
         }
         .edu-secondary-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
             gap: 18px;
+            align-items: start;
+        }
+        .edu-side-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+        @media (max-width: 860px) {
+            .edu-secondary-grid { grid-template-columns: 1fr; }
         }
         .timeline-box {
             background: var(--bg-card);
@@ -656,7 +666,14 @@
             padding: 22px;
             box-shadow: var(--shadow);
         }
-        .timeline-box h3 { font-size: 1.04rem; margin-bottom: 14px; }
+        .edu-compact-box { padding: 18px; }
+        .timeline-box h3 { font-size: 1rem; margin-bottom: 12px; }
+        .edu-degree-title {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--text-main);
+            line-height: 1.3;
+        }
         .t-item {
             padding-bottom: 12px;
             margin-bottom: 12px;
@@ -664,28 +681,44 @@
         }
         .t-item:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: none; }
         .t-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-        .t-head strong { font-size: 0.92rem; }
+        .t-head strong { font-size: 0.94rem; }
         .t-badge {
-            font-size: 0.72rem;
+            font-size: 0.75rem;
             font-weight: 600;
-            padding: 2px 8px;
+            padding: 3px 10px;
             border-radius: 999px;
             background: var(--pill-bg);
             color: var(--pill-text);
+            white-space: nowrap;
+            line-height: 1.35;
         }
-        .t-meta { font-size: 0.8rem; color: var(--text-muted); margin: 2px 0 4px; }
-        .t-desc { font-size: 0.85rem; color: var(--text-muted); }
-        .t-sem-list {
+        .t-meta { font-size: 0.82rem; color: var(--text-muted); margin: 3px 0 6px; }
+        .t-desc { font-size: 0.875rem; color: var(--text-muted); line-height: 1.5; }
+        .edu-pillar-label {
+            font-size: 0.875rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin: 14px 0 7px;
+        }
+        .edu-tags {
             list-style: none;
-            margin-top: 6px;
             display: flex;
-            flex-direction: column;
-            gap: 3px;
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            line-height: 1.38;
+            flex-wrap: wrap;
+            gap: 7px;
         }
-        .t-sem-list strong { color: var(--text-main); font-weight: 600; }
+        .edu-tag {
+            font-size: 0.875rem;
+            line-height: 1.35;
+            padding: 4px 10px;
+            border-radius: 8px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+        }
+        .edu-tag-upcoming {
+            border-style: dashed;
+            color: var(--text-muted);
+        }
 
         .extra-courses {
             margin-top: 14px;
@@ -1333,50 +1366,103 @@
             </div>
             <div class="edu-primary-grid">
                 <div class="timeline-box">
-                    <div class="t-head"><strong><span data-lang="pt">Bacharelado em Tecnologia da Informação</span><span data-lang="en">Bachelor of Information Technology</span></strong><span class="t-badge"><span data-lang="pt">Em andamento</span><span data-lang="en">In progress</span></span></div>
+                    <div class="t-head"><span class="edu-degree-title"><span data-lang="pt">Bacharelado em Tecnologia da Informação</span><span data-lang="en">Bachelor of Information Technology</span></span><span class="t-badge"><span data-lang="pt">Em andamento</span><span data-lang="en">In progress</span></span></div>
                     <div class="t-meta">UNIVESP • 2025–2028 • 2400h</div>
                     <div class="t-desc"><span data-lang="pt">Base universitária em algoritmos, estruturas de dados, orientação a objetos, sistemas computacionais e estatística aplicada à engenharia de software, automação e resolução de problemas técnicos.</span><span data-lang="en">University foundation in algorithms, data structures, OOP, computer systems, and statistics applied to software engineering, automation, and technical problem solving.</span></div>
-                    <ul class="t-sem-list" data-lang="pt">
-                        <li><strong>Base já cursada:</strong> Pensamento Computacional (Scratch); Algoritmos e Programação I e II (Python); Fundamentos de Internet e Web (HTML, CSS, JavaScript, DNS, HTTP/TCP-IP); Estruturas de Dados (C++); Programação Orientada a Objetos (Java/UML e Python); Sistemas Computacionais (CPU/Cache, SO, Assembly MIPS/x86); Estatística e Probabilidade (R); Cálculo I; Matemática Discreta; Inovação.</li>
-                        <li><strong>Na grade do curso:</strong> Banco de Dados (SGBDs, modelo Entidade-Relacionamento); Infraestrutura para Sistemas de Software (TCP/IP, nuvem, Docker); Desenvolvimento Web (MVC, REST); Interface Humano-Computador (IHC); Engenharia de Software; Segurança da Informação (CID, privacidade, políticas, backups, POSIX); Aplicações em Aprendizado de Máquina; Dispositivos Móveis; Gerência e Qualidade de Software (Git avançado, métricas); Computação Escalável (profiling); Projetos Integradores I a III.</li>
+                    <div class="edu-pillar-label" data-lang="pt">Base já cursada</div>
+                    <div class="edu-pillar-label" data-lang="en">Completed foundation</div>
+                    <ul class="edu-tags" data-lang="pt">
+                        <li class="edu-tag">Pensamento Computacional (Scratch)</li>
+                        <li class="edu-tag">Algoritmos e Programação I e II (Python)</li>
+                        <li class="edu-tag">Internet e Web (HTML, CSS, JS, DNS, HTTP/TCP-IP)</li>
+                        <li class="edu-tag">Estruturas de Dados (C++)</li>
+                        <li class="edu-tag">POO (Java, UML e Python)</li>
+                        <li class="edu-tag">Sistemas Computacionais (CPU, SO, MIPS/x86)</li>
+                        <li class="edu-tag">Estatística e Probabilidade (R)</li>
+                        <li class="edu-tag">Cálculo I e Matemática Discreta</li>
                     </ul>
-                    <ul class="t-sem-list" data-lang="en">
-                        <li><strong>Completed foundation:</strong> Computational Thinking (Scratch); Algorithms &amp; Programming I and II (Python); Internet &amp; Web Fundamentals (HTML, CSS, JavaScript, DNS, HTTP/TCP-IP); Data Structures (C++); Object-Oriented Programming (Java/UML and Python); Computer Systems (CPU/Cache, OS, MIPS/x86 Assembly); Statistics &amp; Probability (R); Calculus I; Discrete Math; Innovation.</li>
-                        <li><strong>Upcoming curriculum:</strong> Databases (DBMS, Entity-Relationship modeling); Software Systems Infrastructure (TCP/IP, cloud, Docker); Web Development (MVC, REST); Human-Computer Interaction (HCI); Software Engineering; Information Security (CIA, privacy, policies, backups, POSIX); Machine Learning Applications; Mobile Development; Software Quality &amp; Management (advanced Git, metrics); Scalable Computing (profiling); Capstone Projects I to III.</li>
+                    <ul class="edu-tags" data-lang="en">
+                        <li class="edu-tag">Computational Thinking (Scratch)</li>
+                        <li class="edu-tag">Algorithms &amp; Programming I–II (Python)</li>
+                        <li class="edu-tag">Internet &amp; Web (HTML, CSS, JS, DNS, HTTP/TCP-IP)</li>
+                        <li class="edu-tag">Data Structures (C++)</li>
+                        <li class="edu-tag">OOP (Java, UML &amp; Python)</li>
+                        <li class="edu-tag">Computer Systems (CPU, OS, MIPS/x86)</li>
+                        <li class="edu-tag">Statistics &amp; Probability (R)</li>
+                        <li class="edu-tag">Calculus I &amp; Discrete Math</li>
+                    </ul>
+                    <div class="edu-pillar-label" data-lang="pt">Na grade do curso</div>
+                    <div class="edu-pillar-label" data-lang="en">Upcoming curriculum</div>
+                    <ul class="edu-tags" data-lang="pt">
+                        <li class="edu-tag edu-tag-upcoming">Banco de Dados (SGBDs, ER)</li>
+                        <li class="edu-tag edu-tag-upcoming">Infraestrutura (TCP/IP, nuvem, Docker)</li>
+                        <li class="edu-tag edu-tag-upcoming">Desenvolvimento Web (MVC, REST)</li>
+                        <li class="edu-tag edu-tag-upcoming">IHC e Engenharia de Software</li>
+                        <li class="edu-tag edu-tag-upcoming">Segurança da Informação (CID, POSIX)</li>
+                        <li class="edu-tag edu-tag-upcoming">Aprendizado de Máquina e Mobile</li>
+                        <li class="edu-tag edu-tag-upcoming">Qualidade de Software (Git avançado)</li>
+                        <li class="edu-tag edu-tag-upcoming">Computação Escalável (profiling)</li>
+                    </ul>
+                    <ul class="edu-tags" data-lang="en">
+                        <li class="edu-tag edu-tag-upcoming">Databases (DBMS, ER modeling)</li>
+                        <li class="edu-tag edu-tag-upcoming">Infrastructure (TCP/IP, cloud, Docker)</li>
+                        <li class="edu-tag edu-tag-upcoming">Web Dev (MVC, REST)</li>
+                        <li class="edu-tag edu-tag-upcoming">HCI &amp; Software Engineering</li>
+                        <li class="edu-tag edu-tag-upcoming">Information Security (CIA, POSIX)</li>
+                        <li class="edu-tag edu-tag-upcoming">Machine Learning &amp; Mobile</li>
+                        <li class="edu-tag edu-tag-upcoming">Software Quality (advanced Git)</li>
+                        <li class="edu-tag edu-tag-upcoming">Scalable Computing (profiling)</li>
                     </ul>
                 </div>
 
                 <div class="timeline-box">
-                    <div class="t-head"><strong><span data-lang="pt">Técnico em Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Technician</span></strong><span class="t-badge"><span data-lang="pt">Em andamento</span><span data-lang="en">In progress</span></span></div>
+                    <div class="t-head"><span class="edu-degree-title"><span data-lang="pt">Técnico em Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Technician</span></span><span class="t-badge"><span data-lang="pt">Em andamento</span><span data-lang="en">In progress</span></span></div>
                     <div class="t-meta">ETEC • 2026–2027 • 1200h</div>
                     <div class="t-desc"><span data-lang="pt">Formação técnica prática em front-end, back-end PHP/MySQL, modelagem de dados, mobile e documentação aplicada a entregas reais, testes locais e versionamento.</span><span data-lang="en">Hands-on technical training in front-end, PHP/MySQL back-end, data modeling, mobile, and documentation applied to real builds, local testing, and version control.</span></div>
-                    <ul class="t-sem-list" data-lang="pt">
-                        <li><strong>Base já cursada:</strong> Comunicação; Desenvolvimento de Sistemas I e II (DS1, DS2); Tecnologia da Informação I e II (TI1, TI2); Inglês Instrumental; Planejamento do Trabalho de Conclusão de Curso (PTCC). Prática com HTML, CSS, W3.CSS, Bootstrap, JavaScript, PHP, SQL/MySQL no XAMPP, Python, Java, C#/.NET MAUI (Visual Studio/Android), modelagem de dados, Git e escape XSS.</li>
-                        <li><strong>Na grade do curso:</strong> Ética e Cidadania Organizacional; Desenvolvimento de Sistemas III (DS3); Tecnologia da Informação III (TI3); Desenvolvimento do Trabalho de Conclusão de Curso (DTCC). Ementa com frameworks web, integração de APIs, mobile, segurança da informação, testes de software e sistemas embarcados (Arduino).</li>
+                    <div class="edu-pillar-label" data-lang="pt">Base já cursada</div>
+                    <div class="edu-pillar-label" data-lang="en">Completed foundation</div>
+                    <ul class="edu-tags" data-lang="pt">
+                        <li class="edu-tag">Comunicação e Inglês Instrumental</li>
+                        <li class="edu-tag">Desenvolvimento de Sistemas I e II (DS1, DS2)</li>
+                        <li class="edu-tag">Tecnologia da Informação I e II (TI1, TI2)</li>
+                        <li class="edu-tag">Planejamento de TCC (PTCC)</li>
+                        <li class="edu-tag">HTML, CSS, W3.CSS, Bootstrap e JS</li>
+                        <li class="edu-tag">PHP, SQL/MySQL (XAMPP) e escape XSS</li>
+                        <li class="edu-tag">Python, Java e Git</li>
+                        <li class="edu-tag">C# / .NET MAUI (Visual Studio, Android)</li>
                     </ul>
-                    <ul class="t-sem-list" data-lang="en">
-                        <li><strong>Completed foundation:</strong> Communication; Systems Development I and II (DS1, DS2); Information Technology I and II (TI1, TI2); Technical English; Capstone Planning (PTCC). Hands-on with HTML, CSS, W3.CSS, Bootstrap, JavaScript, PHP, SQL/MySQL in XAMPP, Python, Java, C#/.NET MAUI (Visual Studio/Android), data modeling, Git, and XSS escaping.</li>
-                        <li><strong>Upcoming curriculum:</strong> Ethics &amp; Organizational Citizenship; Systems Development III (DS3); Information Technology III (TI3); Capstone Development (DTCC). Syllabus covering web frameworks, API integration, mobile, information security, software testing, and embedded systems (Arduino).</li>
+                    <ul class="edu-tags" data-lang="en">
+                        <li class="edu-tag">Communication &amp; Technical English</li>
+                        <li class="edu-tag">Systems Development I–II (DS1, DS2)</li>
+                        <li class="edu-tag">Information Technology I–II (TI1, TI2)</li>
+                        <li class="edu-tag">Capstone Planning (PTCC)</li>
+                        <li class="edu-tag">HTML, CSS, W3.CSS, Bootstrap &amp; JS</li>
+                        <li class="edu-tag">PHP, SQL/MySQL (XAMPP) &amp; XSS escaping</li>
+                        <li class="edu-tag">Python, Java &amp; Git</li>
+                        <li class="edu-tag">C# / .NET MAUI (Visual Studio, Android)</li>
+                    </ul>
+                    <div class="edu-pillar-label" data-lang="pt">Na grade do curso</div>
+                    <div class="edu-pillar-label" data-lang="en">Upcoming curriculum</div>
+                    <ul class="edu-tags" data-lang="pt">
+                        <li class="edu-tag edu-tag-upcoming">Desenvolvimento de Sistemas III (DS3)</li>
+                        <li class="edu-tag edu-tag-upcoming">Tecnologia da Informação III (TI3)</li>
+                        <li class="edu-tag edu-tag-upcoming">Desenvolvimento de TCC (DTCC)</li>
+                        <li class="edu-tag edu-tag-upcoming">Frameworks Web e APIs</li>
+                        <li class="edu-tag edu-tag-upcoming">Segurança da Informação e Testes</li>
+                        <li class="edu-tag edu-tag-upcoming">Sistemas Embarcados (Arduino)</li>
+                    </ul>
+                    <ul class="edu-tags" data-lang="en">
+                        <li class="edu-tag edu-tag-upcoming">Systems Development III (DS3)</li>
+                        <li class="edu-tag edu-tag-upcoming">Information Technology III (TI3)</li>
+                        <li class="edu-tag edu-tag-upcoming">Capstone Development (DTCC)</li>
+                        <li class="edu-tag edu-tag-upcoming">Web Frameworks &amp; APIs</li>
+                        <li class="edu-tag edu-tag-upcoming">Information Security &amp; Testing</li>
+                        <li class="edu-tag edu-tag-upcoming">Embedded Systems (Arduino)</li>
                     </ul>
                 </div>
             </div>
 
             <div class="edu-secondary-grid">
-                <div class="timeline-box">
-                    <h3><span data-lang="pt">Formação Complementar</span><span data-lang="en">Complementary Degree</span></h3>
-                    <div class="t-item">
-                        <div class="t-head"><strong><span data-lang="pt">Técnico em Comércio</span><span data-lang="en">Commerce Technician</span></strong><span class="t-badge"><span data-lang="pt">Concluído</span><span data-lang="en">Completed</span></span></div>
-                        <div class="t-meta">ETEC • Jul/2026 • 1000 h/a + 80h TCC</div>
-                        <div class="t-desc"><span data-lang="pt">Formação concluída em processos comerciais, qualidade em serviços e atendimento ao cliente aplicada diretamente ao suporte técnico em TI, leitura de escopo e organização operacional.</span><span data-lang="en">Completed degree in commercial processes, service quality, and customer operations directly applied to IT technical support, project scoping, and operational organization.</span></div>
-                        <ul class="t-sem-list" data-lang="pt">
-                            <li><strong>Componentes principais:</strong> Aplicativos Informatizados; Logística Empresarial e Qualidade em Serviços; Processos Comerciais e Atendimento ao Cliente; Planejamento Orçamentário; Modelagem e Geração de Negócios (componente da grade técnica); Marketing Digital e E-commerce; Legislações Comercial e Tributária; TCC em Comércio.</li>
-                        </ul>
-                        <ul class="t-sem-list" data-lang="en">
-                            <li><strong>Core subjects:</strong> Business Software; Enterprise Logistics &amp; Service Quality; Commercial Processes &amp; Customer Service; Budgeting; Business Modeling &amp; Creation (technical curriculum component); Digital Marketing &amp; E-commerce; Commercial &amp; Tax Law; Commerce Capstone.</li>
-                        </ul>
-                    </div>
-                </div>
-
                 <div class="timeline-box">
                     <h3><span data-lang="pt">Certificados Verificados (TI &amp; Dados)</span><span data-lang="en">Verified Certificates (IT &amp; Data)</span></h3>
                     <p class="t-meta" data-lang="pt">Contagem do topo: 10 certificados emitidos (5 verificados abaixo + 5 cursos complementares); Programador de Computadores listado como aguardando emissão.</p>
@@ -1407,23 +1493,46 @@
                     </div>
                 </div>
 
-                <div class="timeline-box">
-                    <h3><span data-lang="pt">Cursos Complementares (Web &amp; Negócios)</span><span data-lang="en">Complementary Courses (Web &amp; Business)</span></h3>
-                    <div class="t-item">
-                        <div class="t-head"><strong><span data-lang="pt">Modelagem de Negócios</span><span data-lang="en">Business Modeling</span></strong><span class="t-badge"><span data-lang="pt">CPS MOOC • 10h</span><span data-lang="en">CPS MOOC • 10h</span></span></div>
-                        <div class="t-desc"><span data-lang="pt">Curso livre complementar do Centro Paula Souza (distinto da disciplina do Técnico em Comércio), focado em escopo, fluxo de processos e critérios objetivos antes do desenvolvimento.</span><span data-lang="en">Standalone Centro Paula Souza free course (distinct from the Commerce Technician subject), focused on scope, process flows, and objective criteria before writing code.</span></div>
+                <div class="edu-side-stack">
+                    <div class="timeline-box">
+                        <h3><span data-lang="pt">Cursos Complementares (Web &amp; Negócios)</span><span data-lang="en">Complementary Courses (Web &amp; Business)</span></h3>
+                        <div class="t-item">
+                            <div class="t-head"><strong><span data-lang="pt">Modelagem de Negócios</span><span data-lang="en">Business Modeling</span></strong><span class="t-badge">CPS MOOC • 10h</span></div>
+                            <div class="t-desc"><span data-lang="pt">Curso livre complementar do Centro Paula Souza (distinto da disciplina do Técnico em Comércio), focado em escopo, fluxo de processos e critérios objetivos antes do desenvolvimento.</span><span data-lang="en">Standalone Centro Paula Souza free course (distinct from the Commerce Technician subject), focused on scope, process flows, and objective criteria before writing code.</span></div>
+                        </div>
+                        <div class="t-item">
+                            <div class="t-head"><strong><span data-lang="pt">Desenvolvimento Web &amp; No-Code</span><span data-lang="en">Web Development &amp; No-Code</span></strong><span class="t-badge"><span data-lang="pt">2 cursos • 6h</span><span data-lang="en">2 courses • 6h</span></span></div>
+                            <div class="t-desc"><span data-lang="pt">Base prática para tirar páginas do papel com agilidade, prototipar interfaces e publicar projetos web (Profissão Web Developer e Programador sem Código).</span><span data-lang="en">Practical foundation to ship pages quickly, prototype interfaces, and publish web projects (Web Developer Track &amp; No-Code Web Dev).</span></div>
+                        </div>
+                        <div class="t-item">
+                            <div class="t-head"><strong><span data-lang="pt">Pixel &amp; Rastreamento Web</span><span data-lang="en">Pixel &amp; Web Tracking</span></strong><span class="t-badge"><span data-lang="pt">Métricas Web • 2h</span><span data-lang="en">Web Metrics • 2h</span></span></div>
+                            <div class="t-desc"><span data-lang="pt">Configuração de eventos no front-end e diagnóstico de disparos para medir acessos e conversões sem dados quebrados.</span><span data-lang="en">Front-end event setup and trigger diagnostics to measure traffic and conversions without broken tracking.</span></div>
+                        </div>
+                        <div class="t-item">
+                            <div class="t-head"><strong><span data-lang="pt">Planejamento Estratégico</span><span data-lang="en">Strategic Planning</span></strong><span class="t-badge"><span data-lang="pt">Negócios • 2h</span><span data-lang="en">Business • 2h</span></span></div>
+                            <div class="t-desc"><span data-lang="pt">Definição de prioridades, quebra de metas em entregas executáveis e apoio à tomada de decisão no dia a dia.</span><span data-lang="en">Setting priorities, breaking goals into actionable deliverables, and supporting day-to-day decision-making.</span></div>
+                        </div>
                     </div>
-                    <div class="t-item">
-                        <div class="t-head"><strong><span data-lang="pt">Desenvolvimento Web &amp; No-Code</span><span data-lang="en">Web Development &amp; No-Code</span></strong><span class="t-badge"><span data-lang="pt">2 cursos • 6h</span><span data-lang="en">2 courses • 6h</span></span></div>
-                        <div class="t-desc"><span data-lang="pt">Base prática para tirar páginas do papel com agilidade, prototipar interfaces e publicar projetos web (Profissão Web Developer e Programador sem Código).</span><span data-lang="en">Practical foundation to ship pages quickly, prototype interfaces, and publish web projects (Web Developer Track &amp; No-Code Web Dev).</span></div>
-                    </div>
-                    <div class="t-item">
-                        <div class="t-head"><strong><span data-lang="pt">Pixel &amp; Rastreamento Web</span><span data-lang="en">Pixel &amp; Web Tracking</span></strong><span class="t-badge"><span data-lang="pt">Métricas Web • 2h</span><span data-lang="en">Web Metrics • 2h</span></span></div>
-                        <div class="t-desc"><span data-lang="pt">Configuração de eventos no front-end e diagnóstico de disparos para medir acessos e conversões sem dados quebrados.</span><span data-lang="en">Front-end event setup and trigger diagnostics to measure traffic and conversions without broken tracking.</span></div>
-                    </div>
-                    <div class="t-item">
-                        <div class="t-head"><strong><span data-lang="pt">Planejamento Estratégico</span><span data-lang="en">Strategic Planning</span></strong><span class="t-badge"><span data-lang="pt">Negócios • 2h</span><span data-lang="en">Business • 2h</span></span></div>
-                        <div class="t-desc"><span data-lang="pt">Definição de prioridades, quebra de metas em entregas executáveis e apoio à tomada de decisão no dia a dia.</span><span data-lang="en">Setting priorities, breaking goals into actionable deliverables, and supporting day-to-day decision-making.</span></div>
+
+                    <div class="timeline-box edu-compact-box">
+                        <h3><span data-lang="pt">Formação Complementar</span><span data-lang="en">Complementary Degree</span></h3>
+                        <div class="t-head"><strong><span data-lang="pt">Técnico em Comércio</span><span data-lang="en">Commerce Technician</span></strong><span class="t-badge"><span data-lang="pt">Concluído</span><span data-lang="en">Completed</span></span></div>
+                        <div class="t-meta">ETEC • Jul/2026 • 1000 h/a + 80h TCC</div>
+                        <div class="t-desc"><span data-lang="pt">Processos comerciais, qualidade em serviços e atendimento aplicados ao suporte técnico em TI, leitura de escopo e organização operacional.</span><span data-lang="en">Commercial processes, service quality, and customer operations applied to IT technical support, scoping, and operational organization.</span></div>
+                        <ul class="edu-tags" style="margin-top:10px" data-lang="pt">
+                            <li class="edu-tag">Aplicativos Informatizados</li>
+                            <li class="edu-tag">Qualidade em Serviços</li>
+                            <li class="edu-tag">Processos Comerciais</li>
+                            <li class="edu-tag">Modelagem e Geração de Negócios (grade)</li>
+                            <li class="edu-tag">Marketing Digital e E-commerce</li>
+                        </ul>
+                        <ul class="edu-tags" style="margin-top:10px" data-lang="en">
+                            <li class="edu-tag">Business Software</li>
+                            <li class="edu-tag">Service Quality</li>
+                            <li class="edu-tag">Commercial Processes</li>
+                            <li class="edu-tag">Business Modeling &amp; Creation (grade)</li>
+                            <li class="edu-tag">Digital Marketing &amp; E-commerce</li>
+                        </ul>
                     </div>
                 </div>
             </div>
