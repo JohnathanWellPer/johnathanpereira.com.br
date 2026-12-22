@@ -383,15 +383,23 @@
             border: 1px solid var(--border);
             border-radius: 10px;
             padding: 10px 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
         }
         .mini-stat strong { display: block; font-size: 0.94rem; color: var(--accent); }
         .mini-stat span { font-size: 0.76rem; color: var(--text-muted); }
 
         .bento-3 {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: var(--grid-gap);
+            align-items: stretch;
             margin-bottom: 40px;
+        }
+        @media (max-width: 760px) {
+            .bento-3 { grid-template-columns: 1fr; }
         }
         .bento-card {
             background: var(--bg-card);
@@ -399,6 +407,9 @@
             border-radius: var(--card-radius);
             padding: var(--card-pad);
             box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
         }
         .bento-card .step-num {
             font-family: 'JetBrains Mono', monospace;
@@ -504,6 +515,7 @@
             border: 1px solid color-mix(in srgb, var(--brand, var(--accent)) 36%, var(--border));
             text-decoration: none;
             color: var(--text-main);
+            height: 100%;
             transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
         }
         .mini-proj:hover {
@@ -651,9 +663,12 @@
 
         .stack-matrix {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: var(--grid-gap);
-            align-items: start;
+            align-items: stretch;
+        }
+        @media (max-width: 860px) {
+            .stack-matrix { grid-template-columns: 1fr; }
         }
         .stack-ai-strip {
             margin-top: var(--grid-gap);
@@ -689,6 +704,9 @@
             border-radius: var(--card-radius);
             padding: var(--card-pad);
             box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
         }
         .stack-box h3 {
             font-size: var(--text-kicker);
@@ -724,23 +742,38 @@
 
         .edu-primary-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-            gap: 18px;
-            align-items: start;
-            margin-bottom: 18px;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: var(--grid-gap);
+            align-items: stretch;
+            margin-bottom: var(--grid-gap);
+        }
+        .edu-primary-grid > .timeline-box {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
         }
         .edu-secondary-grid {
             display: grid;
             grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-            gap: 18px;
-            align-items: start;
+            gap: var(--grid-gap);
+            align-items: stretch;
+        }
+        .edu-secondary-grid > .timeline-box {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
         }
         .edu-side-stack {
             display: flex;
             flex-direction: column;
-            gap: 18px;
+            gap: var(--grid-gap);
+            height: 100%;
+        }
+        .edu-side-stack > .timeline-box:last-child {
+            flex: 1;
         }
         @media (max-width: 860px) {
+            .edu-primary-grid { grid-template-columns: 1fr; }
             .edu-secondary-grid { grid-template-columns: 1fr; }
         }
         .timeline-box {
@@ -827,8 +860,12 @@
 
         .exp-list {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: var(--grid-gap);
+            align-items: stretch;
+        }
+        @media (max-width: 760px) {
+            .exp-list { grid-template-columns: 1fr; }
         }
         .exp-card {
             background: var(--bg-card);
@@ -836,6 +873,9 @@
             border-radius: var(--card-radius);
             padding: var(--card-pad);
             box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
         }
         .exp-card h3 { font-size: var(--text-card-title); margin-bottom: 4px; }
         .exp-card .exp-meta {
@@ -1650,9 +1690,27 @@
             </div>
             <div class="exp-list">
                 <article class="exp-card">
+                    <h3><span data-lang="pt">Desenvolvimento de Software &amp; Automação (Prática Contínua)</span><span data-lang="en">Software Development &amp; Automation (Continuous Practice)</span></h3>
+                    <div class="exp-meta">
+                        <span><span data-lang="pt">Set/2026 – Atual</span><span data-lang="en">Sep/2026 – Present</span></span>
+                        <span class="t-badge"><span data-lang="pt">Estudo Aplicado &amp; Projetos Próprios</span><span data-lang="en">Applied Study &amp; Personal Projects</span></span>
+                    </div>
+                    <ul data-lang="pt">
+                        <li>Construção diária de projetos em Python, PHP/MySQL e JavaScript voltados a problemas reais (anonimização LGPD, OOP, APIs e DDL no XAMPP).</li>
+                        <li>Fluxo assistido por IA com geração e revisão de testes automatizados (<code>unittest</code>), diagnóstico em WSL/PowerShell e histórico com Conventional Commits.</li>
+                        <li>Configuração e publicação de ambiente web próprio com DNSSEC, cache longo, HTTP/3 e DMARC na Cloudflare, além de métricas GitHub na Vercel.</li>
+                    </ul>
+                    <ul data-lang="en">
+                        <li>Daily project building in Python, PHP/MySQL, and JavaScript focused on real problems (LGPD anonymization, OOP, APIs, and local XAMPP DDL).</li>
+                        <li>AI-assisted workflow with automated <code>unittest</code> test suites, WSL/PowerShell diagnostics, and auditable Conventional Commits history.</li>
+                        <li>Self-managed static web publishing with Cloudflare DNSSEC, caching, HTTP/3, and DMARC email setup, plus GitHub stats hosted on Vercel.</li>
+                    </ul>
+                </article>
+
+                <article class="exp-card">
                     <h3>3AM IT Services: <span data-lang="pt">Prestador Autônomo Credenciado (Field Service)</span><span data-lang="en">Accredited Independent Contractor (Field Service)</span></h3>
                     <div class="exp-meta">
-                        <span>Abr/2026 – <span data-lang="pt">Atual</span><span data-lang="en">Present</span></span>
+                        <span><span data-lang="pt">Abr/2026 – Atual</span><span data-lang="en">Apr/2026 – Present</span></span>
                         <span class="t-badge"><span data-lang="pt">Sob demanda • Ordem de Serviço</span><span data-lang="en">On-demand • Work Order</span></span>
                     </div>
                     <ul data-lang="pt">
@@ -1700,24 +1758,6 @@
                         <li>Digital consulting and web traffic/tracking metrics analysis for local businesses.</li>
                         <li>4-month hybrid contract organizing overdue team deliveries and building web pages with AI support.</li>
                         <li>Translating business and operational requests into published web pages and structured delivery workflows.</li>
-                    </ul>
-                </article>
-
-                <article class="exp-card">
-                    <h3><span data-lang="pt">Desenvolvimento de Software &amp; Automação (Prática Contínua)</span><span data-lang="en">Software Development &amp; Automation (Continuous Practice)</span></h3>
-                    <div class="exp-meta">
-                        <span>2025 – <span data-lang="pt">Atual</span><span data-lang="en">Present</span></span>
-                        <span class="t-badge"><span data-lang="pt">Estudo Aplicado &amp; Projetos Próprios</span><span data-lang="en">Applied Study &amp; Personal Projects</span></span>
-                    </div>
-                    <ul data-lang="pt">
-                        <li>Construção diária de projetos em Python, PHP/MySQL e JavaScript voltados a problemas reais (anonimização LGPD, OOP, APIs e DDL no XAMPP).</li>
-                        <li>Fluxo assistido por IA com geração e revisão de testes automatizados (<code>unittest</code>), diagnóstico em WSL/PowerShell e histórico com Conventional Commits.</li>
-                        <li>Configuração e publicação de ambiente web próprio com DNSSEC, cache longo, HTTP/3 e DMARC na Cloudflare, além de métricas GitHub na Vercel.</li>
-                    </ul>
-                    <ul data-lang="en">
-                        <li>Daily project building in Python, PHP/MySQL, and JavaScript focused on real problems (LGPD anonymization, OOP, APIs, and local XAMPP DDL).</li>
-                        <li>AI-assisted workflow with automated <code>unittest</code> test suites, WSL/PowerShell diagnostics, and auditable Conventional Commits history.</li>
-                        <li>Self-managed static web publishing with Cloudflare DNSSEC, caching, HTTP/3, and DMARC email setup, plus GitHub stats hosted on Vercel.</li>
                     </ul>
                 </article>
             </div>
