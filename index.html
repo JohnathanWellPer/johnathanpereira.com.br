@@ -638,7 +638,13 @@
             background: color-mix(in srgb, var(--brand) 14%, var(--bg-subtle));
         }
 
-        .edu-grid-3 {
+        .edu-primary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+            gap: 18px;
+            margin-bottom: 18px;
+        }
+        .edu-secondary-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
             gap: 18px;
@@ -960,9 +966,9 @@
                         </a>
                     </div>
                     <div class="mini-stats">
-                        <div class="mini-stat"><strong>20 <span data-lang="pt">Projetos</span><span data-lang="en">Projects</span></strong><span><span data-lang="pt">Curados no GitHub/LinkedIn + TCC (coautoria)</span><span data-lang="en">Curated on GitHub/LinkedIn + co-authored TCC</span></span></div>
-                        <div class="mini-stat"><strong>UNIVESP</strong><span><span data-lang="pt">TI: 1º–3º sem. concl. • 4º no 1º sem. 2027</span><span data-lang="en">IT BSc: Sem 1–3 done • 4th in 1H/2027</span></span></div>
-                        <div class="mini-stat"><strong>ETEC DS</strong><span><span data-lang="pt">Mód. 1–2 concl. • 3º no 1º sem. 2027</span><span data-lang="en">Mod 1–2 done • 3rd in 1H/2027</span></span></div>
+                        <div class="mini-stat"><strong>20+ <span data-lang="pt">Projetos</span><span data-lang="en">Projects</span></strong><span><span data-lang="pt">Curados no GitHub/LinkedIn + TCC (coautoria)</span><span data-lang="en">Curated on GitHub/LinkedIn + co-authored TCC</span></span></div>
+                        <div class="mini-stat"><strong>UNIVESP</strong><span><span data-lang="pt">Bacharelado em TI • 2025–2028</span><span data-lang="en">B.S. in IT • 2025–2028</span></span></div>
+                        <div class="mini-stat"><strong>ETEC DS</strong><span><span data-lang="pt">Desenv. de Sistemas • 2026–2027</span><span data-lang="en">Systems Dev • 2026–2027</span></span></div>
                         <div class="mini-stat"><strong>10 <span data-lang="pt">Certificados</span><span data-lang="en">Certificates</span></strong><span><span data-lang="pt">10 emitidos (1 ETEC aguardando)</span><span data-lang="en">10 issued (1 ETEC pending)</span></span></div>
                     </div>
                 </div>
@@ -1325,56 +1331,48 @@
                     <h2><span data-lang="pt">Formações &amp; Certificados</span><span data-lang="en">Education &amp; Certificates</span></h2>
                 </div>
             </div>
-            <div class="edu-grid-3">
+            <div class="edu-primary-grid">
                 <div class="timeline-box">
-                    <h3><span data-lang="pt">Formação Acadêmica</span><span data-lang="en">Academic Education</span></h3>
-                    <div class="t-item">
-                        <div class="t-head"><strong><span data-lang="pt">Bacharelado em Tecnologia da Informação</span><span data-lang="en">Bachelor of Information Technology</span></strong><span class="t-badge"><span data-lang="pt">3º sem. concluído</span><span data-lang="en">3rd sem. completed</span></span></div>
-                        <div class="t-meta">UNIVESP • 2025 – 2028 • 2400h</div>
-                        <div class="t-desc"><span data-lang="pt">Base universitária em algoritmos, estruturas de dados, orientação a objetos, sistemas computacionais e estatística aplicada à engenharia de software, automação e resolução de problemas técnicos; 4º semestre previsto para o 1º semestre de 2027.</span><span data-lang="en">University foundation in algorithms, data structures, OOP, computer systems, and statistics applied to software engineering, automation, and technical problem solving; 4th semester scheduled for the 1st half of 2027.</span></div>
-                        <ul class="t-sem-list" data-lang="pt">
-                            <li><strong>Sem. 1 (400h • concl.):</strong> Pensamento Computacional; Ética, Cidadania e Sociedade; Leitura e Produção de Textos; Matemática Básica; Inglês; Projetos e Métodos para a Produção do Conhecimento — prática com Scratch.</li>
-                            <li><strong>Sem. 2 (400h • concl.):</strong> Algoritmos e Programação de Computadores I e II; Fundamentos de Internet e Web; Cálculo I; Introdução a Conceitos de Computação; Fundamentos Matemáticos para Computação — prática com Python, HTML, CSS, JavaScript, DNS e HTTP/TCP-IP.</li>
-                            <li><strong>Sem. 3 (400h • concl.):</strong> Estruturas de Dados; Programação Orientada a Objetos (POO); Sistemas Computacionais; Estatística e Probabilidade; Formação Profissional em Computação; Gestão da Inovação e Desenvolvimento de Produtos — prática com C++, Java, UML, Python, Assembly MIPS/x86, Sistemas Operacionais e R.</li>
-                            <li><strong>Sem. 4 (400h • na grade):</strong> Banco de Dados; Infraestrutura para Sistemas de Software; Desenvolvimento Web; Interface Humano-Computador (IHC); Projeto Integrador em Computação I — ementa: Sistemas Gerenciadores de Banco de Dados (SGBDs), modelo Entidade-Relacionamento (ER), redes TCP/IP, nuvem, Docker, MVC e REST.</li>
-                            <li><strong>Sem. 5 (400h • na grade):</strong> Engenharia de Software; Segurança da Informação; Aplicações em Aprendizado de Máquina; Desenvolvimento para Dispositivos Móveis; Projeto Integrador em Computação II — ementa de Segurança: Confidencialidade, Integridade e Disponibilidade (CID), privacidade, políticas, backups e permissões no padrão POSIX (Portable Operating System Interface).</li>
-                            <li><strong>Sem. 6 (400h • na grade):</strong> Gerência e Qualidade de Software; Sistemas de Informação; Computação Escalável; Planejamento Estratégico de Negócios; Projeto Integrador em Computação III — ementa: Git avançado, métricas de qualidade e avaliação de desempenho (profiling).</li>
-                        </ul>
-                        <ul class="t-sem-list" data-lang="en">
-                            <li><strong>Sem. 1 (400h • done):</strong> Computational Thinking; Ethics, Citizenship &amp; Society; Reading &amp; Writing; Basic Math; Technical English; Research Methods — hands-on with Scratch.</li>
-                            <li><strong>Sem. 2 (400h • done):</strong> Algorithms &amp; Programming I–II; Internet &amp; Web Fundamentals; Calculus I; Intro to Computing Concepts; Mathematical Foundations — hands-on with Python, HTML, CSS, JavaScript, DNS, and HTTP/TCP-IP.</li>
-                            <li><strong>Sem. 3 (400h • done):</strong> Data Structures; Object-Oriented Programming (OOP); Computer Systems; Statistics &amp; Probability; Professional Foundations; Innovation &amp; Product Management — hands-on with C++, Java, UML, Python, MIPS/x86 Assembly, Operating Systems, and R.</li>
-                            <li><strong>Sem. 4 (400h • upcoming):</strong> Databases; Software Systems Infrastructure; Web Development; Human-Computer Interaction (HCI); Capstone Project I — syllabus: Database Management Systems (DBMS), Entity-Relationship (ER) modeling, TCP/IP, cloud, Docker, MVC, and REST.</li>
-                            <li><strong>Sem. 5 (400h • upcoming):</strong> Software Engineering; Information Security; Machine Learning Applications; Mobile Development; Capstone Project II — Security syllabus: Confidentiality, Integrity, and Availability (CIA), privacy, policies, backups, and POSIX (Portable Operating System Interface) permissions.</li>
-                            <li><strong>Sem. 6 (400h • upcoming):</strong> Software Quality &amp; Management; Information Systems; Scalable Computing; Strategic Business Planning; Capstone Project III — syllabus: advanced Git, quality metrics, and performance profiling.</li>
-                        </ul>
-                    </div>
-                    <div class="t-item">
-                        <div class="t-head"><strong><span data-lang="pt">Técnico em Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Technician</span></strong><span class="t-badge"><span data-lang="pt">Mód. 2 concluído</span><span data-lang="en">Mod. 2 completed</span></span></div>
-                        <div class="t-meta">ETEC • 2026 – 2027 • 1200h</div>
-                        <div class="t-desc"><span data-lang="pt">Formação técnica prática em front-end, back-end PHP/MySQL, modelagem de dados, mobile e documentação aplicada a entregas reais, testes locais e versionamento; Módulo 3 previsto para o 1º semestre de 2027.</span><span data-lang="en">Hands-on technical training in front-end, PHP/MySQL back-end, data modeling, mobile, and documentation applied to real builds, local testing, and version control; Module 3 scheduled for the 1st half of 2027.</span></div>
-                        <ul class="t-sem-list" data-lang="pt">
-                            <li><strong>Mód. 1 (400h • concl.):</strong> Comunicação; Desenvolvimento de Sistemas I (DS1); Tecnologia da Informação I (TI1) — prática com lógica, HTML, CSS, W3.CSS, Bootstrap, Python, Java, modelagem de dados e Git.</li>
-                            <li><strong>Mód. 2 (400h • concl.):</strong> Inglês Instrumental; Desenvolvimento de Sistemas II (DS2); Tecnologia da Informação II (TI2); Planejamento do Trabalho de Conclusão de Curso (PTCC) — prática com PHP, JavaScript, SQL/MySQL no XAMPP, C#/.NET MAUI (Visual Studio/Android) e escape XSS.</li>
-                            <li><strong>Mód. 3 (400h • na grade):</strong> Ética e Cidadania Organizacional; Desenvolvimento de Sistemas III (DS3); Tecnologia da Informação III (TI3); Desenvolvimento do Trabalho de Conclusão de Curso (DTCC) — ementa: frameworks web, integração de APIs, mobile, segurança da informação, testes de software e sistemas embarcados (Arduino).</li>
-                        </ul>
-                        <ul class="t-sem-list" data-lang="en">
-                            <li><strong>Mod. 1 (400h • done):</strong> Communication; Systems Development I (DS1); Information Technology I (TI1) — hands-on with logic, HTML, CSS, W3.CSS, Bootstrap, Python, Java, data modeling, and Git.</li>
-                            <li><strong>Mod. 2 (400h • done):</strong> Technical English; Systems Development II (DS2); Information Technology II (TI2); Capstone Planning (PTCC) — hands-on with PHP, JavaScript, SQL/MySQL in XAMPP, C#/.NET MAUI (Visual Studio/Android), and XSS escaping.</li>
-                            <li><strong>Mod. 3 (400h • upcoming):</strong> Ethics &amp; Organizational Citizenship; Systems Development III (DS3); Information Technology III (TI3); Capstone Development (DTCC) — syllabus: web frameworks, API integration, mobile, information security, software testing, and embedded systems (Arduino).</li>
-                        </ul>
-                    </div>
+                    <div class="t-head"><strong><span data-lang="pt">Bacharelado em Tecnologia da Informação</span><span data-lang="en">Bachelor of Information Technology</span></strong><span class="t-badge"><span data-lang="pt">Em andamento</span><span data-lang="en">In progress</span></span></div>
+                    <div class="t-meta">UNIVESP • 2025–2028 • 2400h</div>
+                    <div class="t-desc"><span data-lang="pt">Base universitária em algoritmos, estruturas de dados, orientação a objetos, sistemas computacionais e estatística aplicada à engenharia de software, automação e resolução de problemas técnicos.</span><span data-lang="en">University foundation in algorithms, data structures, OOP, computer systems, and statistics applied to software engineering, automation, and technical problem solving.</span></div>
+                    <ul class="t-sem-list" data-lang="pt">
+                        <li><strong>Base já cursada:</strong> Pensamento Computacional (Scratch); Algoritmos e Programação I e II (Python); Fundamentos de Internet e Web (HTML, CSS, JavaScript, DNS, HTTP/TCP-IP); Estruturas de Dados (C++); Programação Orientada a Objetos (Java/UML e Python); Sistemas Computacionais (CPU/Cache, SO, Assembly MIPS/x86); Estatística e Probabilidade (R); Cálculo I; Matemática Discreta; Inovação.</li>
+                        <li><strong>Na grade do curso:</strong> Banco de Dados (SGBDs, modelo Entidade-Relacionamento); Infraestrutura para Sistemas de Software (TCP/IP, nuvem, Docker); Desenvolvimento Web (MVC, REST); Interface Humano-Computador (IHC); Engenharia de Software; Segurança da Informação (CID, privacidade, políticas, backups, POSIX); Aplicações em Aprendizado de Máquina; Dispositivos Móveis; Gerência e Qualidade de Software (Git avançado, métricas); Computação Escalável (profiling); Projetos Integradores I a III.</li>
+                    </ul>
+                    <ul class="t-sem-list" data-lang="en">
+                        <li><strong>Completed foundation:</strong> Computational Thinking (Scratch); Algorithms &amp; Programming I and II (Python); Internet &amp; Web Fundamentals (HTML, CSS, JavaScript, DNS, HTTP/TCP-IP); Data Structures (C++); Object-Oriented Programming (Java/UML and Python); Computer Systems (CPU/Cache, OS, MIPS/x86 Assembly); Statistics &amp; Probability (R); Calculus I; Discrete Math; Innovation.</li>
+                        <li><strong>Upcoming curriculum:</strong> Databases (DBMS, Entity-Relationship modeling); Software Systems Infrastructure (TCP/IP, cloud, Docker); Web Development (MVC, REST); Human-Computer Interaction (HCI); Software Engineering; Information Security (CIA, privacy, policies, backups, POSIX); Machine Learning Applications; Mobile Development; Software Quality &amp; Management (advanced Git, metrics); Scalable Computing (profiling); Capstone Projects I to III.</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-box">
+                    <div class="t-head"><strong><span data-lang="pt">Técnico em Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Technician</span></strong><span class="t-badge"><span data-lang="pt">Em andamento</span><span data-lang="en">In progress</span></span></div>
+                    <div class="t-meta">ETEC • 2026–2027 • 1200h</div>
+                    <div class="t-desc"><span data-lang="pt">Formação técnica prática em front-end, back-end PHP/MySQL, modelagem de dados, mobile e documentação aplicada a entregas reais, testes locais e versionamento.</span><span data-lang="en">Hands-on technical training in front-end, PHP/MySQL back-end, data modeling, mobile, and documentation applied to real builds, local testing, and version control.</span></div>
+                    <ul class="t-sem-list" data-lang="pt">
+                        <li><strong>Base já cursada:</strong> Comunicação; Desenvolvimento de Sistemas I e II (DS1, DS2); Tecnologia da Informação I e II (TI1, TI2); Inglês Instrumental; Planejamento do Trabalho de Conclusão de Curso (PTCC). Prática com HTML, CSS, W3.CSS, Bootstrap, JavaScript, PHP, SQL/MySQL no XAMPP, Python, Java, C#/.NET MAUI (Visual Studio/Android), modelagem de dados, Git e escape XSS.</li>
+                        <li><strong>Na grade do curso:</strong> Ética e Cidadania Organizacional; Desenvolvimento de Sistemas III (DS3); Tecnologia da Informação III (TI3); Desenvolvimento do Trabalho de Conclusão de Curso (DTCC). Ementa com frameworks web, integração de APIs, mobile, segurança da informação, testes de software e sistemas embarcados (Arduino).</li>
+                    </ul>
+                    <ul class="t-sem-list" data-lang="en">
+                        <li><strong>Completed foundation:</strong> Communication; Systems Development I and II (DS1, DS2); Information Technology I and II (TI1, TI2); Technical English; Capstone Planning (PTCC). Hands-on with HTML, CSS, W3.CSS, Bootstrap, JavaScript, PHP, SQL/MySQL in XAMPP, Python, Java, C#/.NET MAUI (Visual Studio/Android), data modeling, Git, and XSS escaping.</li>
+                        <li><strong>Upcoming curriculum:</strong> Ethics &amp; Organizational Citizenship; Systems Development III (DS3); Information Technology III (TI3); Capstone Development (DTCC). Syllabus covering web frameworks, API integration, mobile, information security, software testing, and embedded systems (Arduino).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="edu-secondary-grid">
+                <div class="timeline-box">
+                    <h3><span data-lang="pt">Formação Complementar</span><span data-lang="en">Complementary Degree</span></h3>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Técnico em Comércio</span><span data-lang="en">Commerce Technician</span></strong><span class="t-badge"><span data-lang="pt">Concluído</span><span data-lang="en">Completed</span></span></div>
                         <div class="t-meta">ETEC • Jul/2026 • 1000 h/a + 80h TCC</div>
                         <div class="t-desc"><span data-lang="pt">Formação concluída em processos comerciais, qualidade em serviços e atendimento ao cliente aplicada diretamente ao suporte técnico em TI, leitura de escopo e organização operacional.</span><span data-lang="en">Completed degree in commercial processes, service quality, and customer operations directly applied to IT technical support, project scoping, and operational organization.</span></div>
                         <ul class="t-sem-list" data-lang="pt">
-                            <li><strong>Mód. 1 (500 h/a • concl.):</strong> Linguagem, Trabalho e Tecnologia; Aplicativos Informatizados; Estudos de Administração; Recursos Humanos; Marketing aplicado ao Comércio; Logística Empresarial e Princípios da Qualidade em Serviços; Processos Comerciais e Atendimento ao Cliente; Planejamento do Trabalho de Conclusão de Curso (TCC) em Comércio.</li>
-                            <li><strong>Mód. 2 (500 h/a • concl.):</strong> Planejamento Orçamentário e Formação de Preço; Legislações Comercial e Tributária e Comércio Internacional; Inglês Instrumental; Ética e Cidadania Organizacional; Modelagem e Geração de Negócios (componente da grade técnica); Marketing Digital e Comércio Eletrônico; Desenvolvimento do Trabalho de Conclusão de Curso (TCC) em Comércio.</li>
+                            <li><strong>Componentes principais:</strong> Aplicativos Informatizados; Logística Empresarial e Qualidade em Serviços; Processos Comerciais e Atendimento ao Cliente; Planejamento Orçamentário; Modelagem e Geração de Negócios (componente da grade técnica); Marketing Digital e E-commerce; Legislações Comercial e Tributária; TCC em Comércio.</li>
                         </ul>
                         <ul class="t-sem-list" data-lang="en">
-                            <li><strong>Mod. 1 (500 class hrs • done):</strong> Language, Work &amp; Tech; Business Software; Administration; HR; Commercial Marketing; Enterprise Logistics &amp; Service Quality; Commercial Processes &amp; Customer Service; Commerce Capstone Planning.</li>
-                            <li><strong>Mod. 2 (500 class hrs • done):</strong> Budgeting &amp; Pricing; Commercial &amp; Tax Law; Technical English; Ethics &amp; Organizational Citizenship; Business Modeling &amp; Creation (technical curriculum component); Digital Marketing &amp; E-commerce; Commerce Capstone Development.</li>
+                            <li><strong>Core subjects:</strong> Business Software; Enterprise Logistics &amp; Service Quality; Commercial Processes &amp; Customer Service; Budgeting; Business Modeling &amp; Creation (technical curriculum component); Digital Marketing &amp; E-commerce; Commercial &amp; Tax Law; Commerce Capstone.</li>
                         </ul>
                     </div>
                 </div>
@@ -1385,18 +1383,18 @@
                     <p class="t-meta" data-lang="en">Header count: 10 issued certificates (5 verified below + 5 complementary courses); Computer Programmer listed as pending issuance.</p>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Programador de Computadores</span><span data-lang="en">Computer Programmer</span></strong><span class="t-badge"><span data-lang="pt">ETEC • 800h • Aguardando emissão</span><span data-lang="en">ETEC • 800h • Pending issuance</span></span></div>
-                        <div class="t-desc"><span data-lang="pt">Qualificação Profissional Técnica intermediária (Módulos I–II concluídos): habilita a projetar, codificar e depurar sistemas, implementar bancos de dados e planejar aplicações web/mobile.</span><span data-lang="en">Intermediate Technical Qualification (Modules I–II completed): qualifies to design, code, and debug systems, implement databases, and plan web/mobile apps.</span></div>
+                        <div class="t-desc"><span data-lang="pt">Qualificação Profissional Técnica intermediária: habilita a projetar, codificar e depurar sistemas, implementar bancos de dados e planejar aplicações web/mobile.</span><span data-lang="en">Intermediate Technical Qualification: qualifies to design, code, and debug systems, implement databases, and plan web/mobile apps.</span></div>
                     </div>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Auxiliar de Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Assistant</span></strong><span class="t-badge">ETEC • 400h • Jul/2026</span></div>
-                        <div class="t-desc"><span data-lang="pt">Qualificação Profissional Técnica emitida (Módulo I): habilita a elaborar projetos lógicos/físicos de software, interfaces gráficas, modelagem de banco de dados e documentação técnica.</span><span data-lang="en">Issued Technical Qualification (Module I): qualifies to create logical/physical software designs, graphical interfaces, database models, and technical documentation.</span></div>
+                        <div class="t-desc"><span data-lang="pt">Qualificação Profissional Técnica emitida: habilita a elaborar projetos lógicos/físicos de software, interfaces gráficas, modelagem de banco de dados e documentação técnica.</span><span data-lang="en">Issued Technical Qualification: qualifies to create logical/physical software designs, graphical interfaces, database models, and technical documentation.</span></div>
                     </div>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Fundamentos de IA Generativa (Google Cloud)</span><span data-lang="en">Generative AI Fundamentals (Google Cloud)</span></strong><span class="t-badge">SENAI • 20h</span></div>
                         <div class="t-desc"><span data-lang="pt">Conceitos de LLMs e prototipação prática de prompts no Google Cloud / Agent Studio.</span><span data-lang="en">LLM fundamentals and hands-on prompt prototyping in Google Cloud / Agent Studio.</span></div>
                     </div>
                     <div class="t-item">
-                        <div class="t-head"><strong>Educathon 2026 — IA e Criação de Prompts</strong><span class="t-badge">IBM / Eldorado • 20h</span></div>
+                        <div class="t-head"><strong>Educathon 2026: IA e Criação de Prompts</strong><span class="t-badge">IBM / Eldorado • 20h</span></div>
                         <div class="t-desc"><span data-lang="pt">Capacitação prática em IA generativa aplicada ao desenvolvimento de software e engenharia de prompts (Instituto Eldorado / IBM SkillsBuild).</span><span data-lang="en">Hands-on training in generative AI for software development and prompt engineering (Instituto Eldorado / IBM SkillsBuild).</span></div>
                     </div>
                     <div class="t-item">
