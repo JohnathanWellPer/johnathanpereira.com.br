@@ -683,20 +683,30 @@
             text-transform: uppercase;
             letter-spacing: 0.05em;
             color: var(--text-muted);
-            margin-bottom: 6px;
+            margin-bottom: 12px;
         }
-        .stack-ai-row {
+        .stack-ai-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0;
+        }
+        .stack-ai-item {
+            padding: 0 18px;
+            border-right: 1px dashed var(--border);
             display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px 16px;
+            flex-direction: column;
         }
-        .stack-ai-note {
-            font-size: var(--text-body);
-            color: var(--text-muted);
-            line-height: 1.5;
-            flex: 1 1 360px;
+        .stack-ai-item:first-child { padding-left: 0; }
+        .stack-ai-item:last-child { padding-right: 0; border-right: none; }
+        @media (max-width: 860px) {
+            .stack-ai-grid { grid-template-columns: 1fr; }
+            .stack-ai-item {
+                padding: 12px 0;
+                border-right: none;
+                border-bottom: 1px dashed var(--border);
+            }
+            .stack-ai-item:first-child { padding-top: 0; }
+            .stack-ai-item:last-child { padding-bottom: 0; border-bottom: none; }
         }
         .stack-box {
             background: var(--bg-card);
@@ -1487,13 +1497,27 @@
             </div>
             <div class="stack-ai-strip">
                 <h3><span data-lang="pt">Desenvolvimento Assistido por IA</span><span data-lang="en">AI-Assisted Development</span></h3>
-                <div class="stack-ai-row">
-                    <p class="stack-ai-note" data-lang="pt">Desenho, revisão, testes e versionamento são conduzidos manualmente; agentes aceleram o fluxo em papéis definidos: Antigravity (execução local, testes e git), Google Gemini (arquitetura e revisão técnica) e Muse (apoio em navegador, contas e leitura de contexto).</p>
-                    <p class="stack-ai-note" data-lang="en">Design, review, testing, and version control are manually driven; agents accelerate the workflow in defined roles: Antigravity (local execution, tests, and git), Google Gemini (architecture and technical review), and Muse (browser/account support and context reading).</p>
-                    <div class="tech-chips">
-                        <a class="tech-chip" style="--brand:#00B86B" href="https://antigravity.google/" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#00B86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 20l8-4 8 4Z"/></svg><span>Antigravity</span></a>
-                        <a class="tech-chip" style="--brand:#8E75B2" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Google Gemini</span></a>
-                        <a class="tech-chip" style="--brand:var(--muse-brand)" href="https://muse.ai" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="var(--muse-brand)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 18.5V6.5c0-1.2 1.4-1.8 2.3-1L12 12l6.2-6.5c.9-.8 2.3-.2 2.3 1v12"/></svg><span>Muse</span></a>
+                <div class="stack-ai-grid">
+                    <div class="stack-ai-item">
+                        <div class="tech-chips">
+                            <a class="tech-chip" style="--brand:#00B86B" href="https://antigravity.google/" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#00B86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 20l8-4 8 4Z"/></svg><span>Antigravity</span></a>
+                        </div>
+                        <p class="stack-usage" data-lang="pt">Execução local de código, testes unitários, validação de arquivos e fluxo Git.</p>
+                        <p class="stack-usage" data-lang="en">Local code execution, unit testing, file validation, and Git workflows.</p>
+                    </div>
+                    <div class="stack-ai-item">
+                        <div class="tech-chips">
+                            <a class="tech-chip" style="--brand:#8E75B2" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Google Gemini</span></a>
+                        </div>
+                        <p class="stack-usage" data-lang="pt">Arquitetura, organização de escopo, revisão técnica e leitura de documentação.</p>
+                        <p class="stack-usage" data-lang="en">Architecture, scope structuring, technical review, and documentation analysis.</p>
+                    </div>
+                    <div class="stack-ai-item">
+                        <div class="tech-chips">
+                            <a class="tech-chip" style="--brand:var(--muse-brand)" href="https://muse.ai" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="var(--muse-brand)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 18.5V6.5c0-1.2 1.4-1.8 2.3-1L12 12l6.2-6.5c.9-.8 2.3-.2 2.3 1v12"/></svg><span>Muse</span></a>
+                        </div>
+                        <p class="stack-usage" data-lang="pt">Apoio em navegador, contas, painéis externos e leitura contínua de contexto.</p>
+                        <p class="stack-usage" data-lang="en">Support across browser tasks, accounts, external panels, and context reading.</p>
                     </div>
                 </div>
             </div>
