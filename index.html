@@ -55,6 +55,15 @@
             --pill-text: #0044ff;
             --shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
             --muse-brand: #0C65E0;
+            --container-max: 1120px;
+            --grid-gap: 18px;
+            --card-radius: 14px;
+            --card-pad: 20px;
+            --text-section: 1.5rem;
+            --text-card-title: 1.05rem;
+            --text-kicker: 0.82rem;
+            --text-body: 0.875rem;
+            --text-badge: 0.75rem;
         }
 
         .dark-mode {
@@ -99,7 +108,7 @@
         }
 
         .nav-inner {
-            max-width: 1120px;
+            max-width: var(--container-max);
             margin: 0 auto;
             padding: 12px 24px;
             display: flex;
@@ -167,7 +176,7 @@
         }
 
         .container {
-            max-width: 1120px;
+            max-width: var(--container-max);
             margin: 0 auto;
             padding: 32px 24px 64px;
         }
@@ -255,7 +264,7 @@
         .profile-showcase {
             background: var(--bg-card);
             border: 1px solid var(--border);
-            border-radius: 16px;
+            border-radius: var(--card-radius);
             overflow: hidden;
             box-shadow: var(--shadow);
         }
@@ -381,25 +390,25 @@
         .bento-3 {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 16px;
+            gap: var(--grid-gap);
             margin-bottom: 40px;
         }
         .bento-card {
             background: var(--bg-card);
             border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 20px;
+            border-radius: var(--card-radius);
+            padding: var(--card-pad);
             box-shadow: var(--shadow);
         }
         .bento-card .step-num {
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.78rem;
+            font-size: var(--text-badge);
             font-weight: 600;
             color: var(--accent);
             margin-bottom: 6px;
         }
-        .bento-card h3 { font-size: 1rem; margin-bottom: 6px; }
-        .bento-card p { font-size: 0.86rem; color: var(--text-muted); }
+        .bento-card h3 { font-size: var(--text-card-title); margin-bottom: 6px; }
+        .bento-card p { font-size: var(--text-body); line-height: 1.5; color: var(--text-muted); }
 
         .section-block { margin-bottom: 42px; }
         .section-header {
@@ -410,7 +419,7 @@
             flex-wrap: wrap;
             margin-bottom: 18px;
         }
-        .section-header h2 { font-size: 1.5rem; font-weight: 700; }
+        .section-header h2 { font-size: var(--text-section); font-weight: 700; }
         .section-header p { font-size: 0.88rem; color: var(--text-muted); }
 
         .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -433,14 +442,17 @@
 
         .projects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-            gap: 18px;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: var(--grid-gap);
+        }
+        @media (max-width: 760px) {
+            .projects-grid { grid-template-columns: 1fr; }
         }
         .project-card {
             background: var(--bg-card);
             border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 20px;
+            border-radius: var(--card-radius);
+            padding: var(--card-pad);
             box-shadow: var(--shadow);
             display: flex;
             flex-direction: column;
@@ -452,7 +464,7 @@
         .project-card.hidden { display: none; }
         .other-projects { margin-top: 22px; }
         .other-projects-title {
-            font-size: 0.84rem;
+            font-size: var(--text-kicker);
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.05em;
@@ -472,8 +484,14 @@
         .other-projects-note a:hover { text-decoration: underline; }
         .other-projects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 10px;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+        }
+        @media (max-width: 900px) {
+            .other-projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 520px) {
+            .other-projects-grid { grid-template-columns: 1fr; }
         }
         .mini-proj {
             display: flex;
@@ -510,8 +528,8 @@
             background: var(--bg-card);
             border: 1px solid color-mix(in srgb, #B20000 32%, var(--border));
             border-left: 4px solid #B20000;
-            border-radius: 14px;
-            padding: 18px 20px;
+            border-radius: var(--card-radius);
+            padding: var(--card-pad);
             box-shadow: var(--shadow);
             display: flex;
             flex-wrap: wrap;
@@ -531,13 +549,13 @@
             margin-bottom: 6px;
         }
         .tcc-spotlight-head h3 {
-            font-size: 1.04rem;
+            font-size: var(--text-card-title);
             color: var(--text-main);
         }
         .tcc-spotlight-desc {
-            font-size: 0.87rem;
+            font-size: var(--text-body);
             color: var(--text-muted);
-            line-height: 1.48;
+            line-height: 1.5;
         }
         .tcc-spotlight-action {
             flex-shrink: 0;
@@ -545,7 +563,7 @@
 
         .tag-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
         .domain-tag {
-            font-size: 0.72rem;
+            font-size: var(--text-badge);
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.04em;
@@ -555,8 +573,8 @@
             border-radius: 999px;
         }
         .origin-tag { font-size: 0.74rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace; }
-        .project-card h3 { font-size: 1.06rem; margin-bottom: 6px; }
-        .project-card p { font-size: 0.86rem; color: var(--text-muted); }
+        .project-card h3 { font-size: var(--text-card-title); margin-bottom: 6px; }
+        .project-card p { font-size: var(--text-body); line-height: 1.5; color: var(--text-muted); }
 
         .stack-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
         .stack-pill {
@@ -634,19 +652,19 @@
         .stack-matrix {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-            gap: 16px;
+            gap: var(--grid-gap);
             align-items: start;
         }
         .stack-ai-strip {
-            margin-top: 16px;
+            margin-top: var(--grid-gap);
             background: var(--bg-card);
             border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 16px 20px;
+            border-radius: var(--card-radius);
+            padding: var(--card-pad);
             box-shadow: var(--shadow);
         }
         .stack-ai-strip h3 {
-            font-size: 0.82rem;
+            font-size: var(--text-kicker);
             text-transform: uppercase;
             letter-spacing: 0.05em;
             color: var(--text-muted);
@@ -660,20 +678,20 @@
             gap: 12px 16px;
         }
         .stack-ai-note {
-            font-size: 0.84rem;
+            font-size: var(--text-body);
             color: var(--text-muted);
-            line-height: 1.45;
+            line-height: 1.5;
             flex: 1 1 360px;
         }
         .stack-box {
             background: var(--bg-card);
             border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 20px;
+            border-radius: var(--card-radius);
+            padding: var(--card-pad);
             box-shadow: var(--shadow);
         }
         .stack-box h3 {
-            font-size: 0.84rem;
+            font-size: var(--text-kicker);
             text-transform: uppercase;
             letter-spacing: 0.05em;
             color: var(--text-muted);
@@ -728,12 +746,12 @@
         .timeline-box {
             background: var(--bg-card);
             border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 22px;
+            border-radius: var(--card-radius);
+            padding: var(--card-pad);
             box-shadow: var(--shadow);
         }
-        .edu-compact-box { padding: 18px; }
-        .timeline-box h3 { font-size: 1rem; margin-bottom: 12px; }
+        .edu-compact-box { padding: var(--card-pad); }
+        .timeline-box h3 { font-size: var(--text-card-title); margin-bottom: 12px; }
         .edu-degree-title {
             font-size: 1.12rem;
             font-weight: 700;
@@ -761,7 +779,7 @@
         .t-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
         .t-head strong { font-size: 0.94rem; }
         .t-badge {
-            font-size: 0.75rem;
+            font-size: var(--text-badge);
             font-weight: 600;
             padding: 3px 10px;
             border-radius: 999px;
@@ -771,7 +789,7 @@
             line-height: 1.35;
         }
         .t-meta { font-size: 0.82rem; color: var(--text-muted); margin: 3px 0 6px; }
-        .t-desc { font-size: 0.875rem; color: var(--text-muted); line-height: 1.5; }
+        .t-desc { font-size: var(--text-body); color: var(--text-muted); line-height: 1.5; }
         .edu-pillar-label {
             font-size: 0.875rem;
             font-weight: 700;
@@ -810,16 +828,16 @@
         .exp-list {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-            gap: 16px;
+            gap: var(--grid-gap);
         }
         .exp-card {
             background: var(--bg-card);
             border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 20px;
+            border-radius: var(--card-radius);
+            padding: var(--card-pad);
             box-shadow: var(--shadow);
         }
-        .exp-card h3 { font-size: 1rem; margin-bottom: 4px; }
+        .exp-card h3 { font-size: var(--text-card-title); margin-bottom: 4px; }
         .exp-card .exp-meta {
             display: flex;
             justify-content: space-between;
@@ -832,7 +850,8 @@
         }
         .exp-card ul {
             padding-left: 18px;
-            font-size: 0.85rem;
+            font-size: var(--text-body);
+            line-height: 1.5;
             color: var(--text-muted);
         }
         .exp-card li { margin-bottom: 6px; }
@@ -840,18 +859,20 @@
         .stats-wrap {
             background: var(--bg-card);
             border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 24px;
+            border-radius: var(--card-radius);
+            padding: var(--card-pad);
             box-shadow: var(--shadow);
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 20px;
+            gap: 14px;
         }
         .stats-wrap img { max-width: 100%; height: auto; border-radius: 8px; }
         .stats-heading {
-            font-size: 0.86rem;
-            font-weight: 600;
+            font-size: var(--text-kicker);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
             color: var(--text-muted);
             width: 100%;
             text-align: center;
@@ -886,9 +907,9 @@
         }
         .stack-usage {
             margin-top: 6px;
-            font-size: 0.8rem;
+            font-size: var(--text-body);
             color: var(--text-muted);
-            line-height: 1.45;
+            line-height: 1.5;
         }
         .stack-anchor-row {
             margin-top: 5px;
@@ -914,14 +935,14 @@
         .contact-panel {
             background: var(--bg-card);
             border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 28px;
+            border-radius: var(--card-radius);
+            padding: var(--card-pad);
             box-shadow: var(--shadow);
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
-            gap: 18px;
+            gap: var(--grid-gap);
         }
 
         footer {
@@ -1087,7 +1108,7 @@
                         <div class="mini-stat"><strong>20+ <span data-lang="pt">Projetos</span><span data-lang="en">Projects</span></strong><span><span data-lang="pt">Curados no GitHub/LinkedIn + TCC (coautoria)</span><span data-lang="en">Curated on GitHub/LinkedIn + co-authored TCC</span></span></div>
                         <div class="mini-stat"><strong>UNIVESP</strong><span><span data-lang="pt">Bacharelado em TI • 2025–2028</span><span data-lang="en">B.S. in IT • 2025–2028</span></span></div>
                         <div class="mini-stat"><strong>ETEC DS</strong><span><span data-lang="pt">Desenv. de Sistemas • 2026–2027</span><span data-lang="en">Systems Dev • 2026–2027</span></span></div>
-                        <div class="mini-stat"><strong>10 <span data-lang="pt">Certificados</span><span data-lang="en">Certificates</span></strong><span><span data-lang="pt">Emitidos em TI, IA, Web e Negócios</span><span data-lang="en">Issued across IT, AI, Web &amp; Business</span></span></div>
+                        <div class="mini-stat"><strong>10 <span data-lang="pt">Certificados</span><span data-lang="en">Certificates</span></strong><span><span data-lang="pt">Emitidos + 1 qualificação ETEC (800h) em emissão</span><span data-lang="en">Issued + 1 ETEC qualification (800h) pending</span></span></div>
                     </div>
                 </div>
             </aside>
