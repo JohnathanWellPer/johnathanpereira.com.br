@@ -1351,7 +1351,7 @@
                         </a>
                     </div>
                     <div class="mini-stats">
-                        <a class="mini-stat" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao" target="_blank" rel="noopener noreferrer" aria-label="Bacharelado em Tecnologia da Informação, UNIVESP (abrir repositório)">
+                        <a class="mini-stat" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao" target="_blank" rel="noopener noreferrer" aria-label="Bacharelado em Tecnologia da Informação, UNIVESP (abrir repositório)" data-aria-pt="Bacharelado em Tecnologia da Informação, UNIVESP (abrir repositório)" data-aria-en="B.S. in Information Technology, UNIVESP (open repository)">
                             <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Abrir repositório UNIVESP</span><span data-lang="en">Open UNIVESP repository</span></span>
                             <span class="mini-stat-top">
                                 <strong><span data-lang="pt">Bacharelado em Tecnologia da Informação</span><span data-lang="en">B.S. in Information Technology</span></strong>
@@ -1359,7 +1359,7 @@
                             </span>
                             <span class="mini-stat-meta">UNIVESP • 2025–2028</span>
                         </a>
-                        <a class="mini-stat" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas" target="_blank" rel="noopener noreferrer" aria-label="Técnico em Desenvolvimento de Sistemas, ETEC (abrir repositório)">
+                        <a class="mini-stat" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas" target="_blank" rel="noopener noreferrer" aria-label="Técnico em Desenvolvimento de Sistemas, ETEC (abrir repositório)" data-aria-pt="Técnico em Desenvolvimento de Sistemas, ETEC (abrir repositório)" data-aria-en="Systems Development Technician, ETEC (open repository)">
                             <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Abrir repositório ETEC</span><span data-lang="en">Open ETEC repository</span></span>
                             <span class="mini-stat-top">
                                 <strong><span data-lang="pt">Técnico em Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Technician</span></strong>
@@ -1367,7 +1367,7 @@
                             </span>
                             <span class="mini-stat-meta">ETEC • 2026–2027</span>
                         </a>
-                        <a class="mini-stat" href="https://github.com/JohnathanWellPer" target="_blank" rel="noopener noreferrer" aria-label="20+ Projetos no GitHub (abrir perfil)">
+                        <a class="mini-stat" href="https://github.com/JohnathanWellPer" target="_blank" rel="noopener noreferrer" aria-label="20+ Projetos no GitHub (abrir perfil)" data-aria-pt="20+ Projetos no GitHub (abrir perfil)" data-aria-en="20+ Projects on GitHub (open profile)">
                             <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Abrir perfil GitHub</span><span data-lang="en">Open GitHub profile</span></span>
                             <span class="mini-stat-top">
                                 <strong><span data-lang="pt">20+ Projetos</span><span data-lang="en">20+ Projects</span></strong>
@@ -1375,7 +1375,7 @@
                             </span>
                             <span class="mini-stat-meta"><span data-lang="pt">GitHub • Portfólio e TCC</span><span data-lang="en">GitHub • Portfolio &amp; Capstone</span></span>
                         </a>
-                        <a class="mini-stat" href="#education" aria-label="10+ Certificações (ir para formações e certificados)">
+                        <a class="mini-stat" href="#education" aria-label="10+ Certificações (ir para formações e certificados)" data-aria-pt="10+ Certificações (ir para formações e certificados)" data-aria-en="10+ Certificates (jump to education and certificates)">
                             <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Ir para formações e certificados</span><span data-lang="en">Jump to education &amp; certificates</span></span>
                             <span class="mini-stat-top">
                                 <strong><span data-lang="pt">10+ Certificações</span><span data-lang="en">10+ Certificates</span></strong>
@@ -2264,9 +2264,13 @@
 
         function setLanguage(lang) {
             currentLang = lang;
+            document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
             document.body.className = document.body.className.replace(/lang-\w+/, 'lang-' + lang);
             document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
             document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.querySelectorAll('[data-aria-pt][data-aria-en]').forEach(el => {
+                el.setAttribute('aria-label', el.getAttribute(lang === 'en' ? 'data-aria-en' : 'data-aria-pt'));
+            });
         }
 
         function filterProjects(stack, btn) {
