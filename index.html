@@ -56,6 +56,8 @@
             --pill-text: #0044ff;
             --shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
             --muse-brand: #0C65E0;
+            --hero-stat-accent: #008248;
+            --hero-stat-meta: #334155;
             --container-max: 1120px;
             --grid-gap: 18px;
             --card-radius: 14px;
@@ -81,6 +83,8 @@
             --pill-text: #00ff66;
             --shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
             --muse-brand: #0088FF;
+            --hero-stat-accent: var(--accent);
+            --hero-stat-meta: #cbd5e1;
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -239,20 +243,6 @@
             flex-wrap: wrap;
             gap: 10px;
         }
-        .hero-proofs {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px 14px;
-            margin-top: 14px;
-            font-size: 0.82rem;
-            color: var(--text-muted);
-        }
-        .hero-proof-link {
-            color: var(--accent);
-            font-weight: 600;
-            text-decoration: none;
-        }
-        .hero-proof-link:hover { text-decoration: underline; }
         .btn {
             display: inline-flex;
             align-items: center;
@@ -267,26 +257,37 @@
             border: 1px solid var(--border);
             background: var(--bg-card);
             color: var(--text-main);
-            transition: transform 0.2s, border-color 0.2s;
+            transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
         }
         .btn.primary {
             background: var(--accent-gradient);
             color: #ffffff;
             border-color: transparent;
         }
-        .btn:hover { transform: translateY(-2px); border-color: var(--accent); }
+        @media (hover: hover) {
+            .btn:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08); }
+            .btn.primary:hover { border-color: transparent; box-shadow: 0 8px 20px rgba(0, 68, 255, 0.25); }
+        }
+        .btn:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+            border-color: var(--accent);
+        }
+        .btn:active { transform: translateY(0) scale(0.985); }
 
         .profile-showcase {
             background: var(--bg-card);
             border: 1px solid var(--border);
             border-radius: var(--card-radius);
-            overflow: hidden;
+            overflow: visible;
             box-shadow: var(--shadow);
         }
 
         .profile-cover {
             position: relative;
             height: 128px;
+            border-radius: var(--card-radius) var(--card-radius) 0 0;
+            overflow: hidden;
             background-image: url('images/cover.webp');
             background-size: cover;
             background-position: center;
@@ -368,6 +369,13 @@
             transform: translateY(-1px);
             background: rgba(37, 211, 102, 0.2);
         }
+        .profile-wa:focus-visible, .profile-mail:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+        .profile-wa:active, .profile-mail:active {
+            transform: translateY(0) scale(0.985);
+        }
         .profile-mail {
             display: inline-flex;
             align-items: center;
@@ -390,21 +398,120 @@
 
         .mini-stats {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 10px;
+            align-items: stretch;
+        }
+        @media (max-width: 520px) {
+            .mini-stats { grid-template-columns: 1fr; }
         }
         .mini-stat {
+            position: relative;
+            min-width: 0;
             background: var(--bg-subtle);
             border: 1px solid var(--border);
             border-radius: 10px;
-            padding: 10px 12px;
+            padding: 12px 13px;
             display: flex;
             flex-direction: column;
-            justify-content: center;
+            justify-content: space-between;
+            gap: 6px;
             height: 100%;
+            text-decoration: none;
+            color: inherit;
+            cursor: pointer;
+            transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
         }
-        .mini-stat strong { display: block; font-size: 0.94rem; color: var(--accent); }
-        .mini-stat span { font-size: 0.76rem; color: var(--text-muted); }
+        .mini-stat-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 8px;
+            min-width: 0;
+        }
+        .mini-stat strong {
+            display: block;
+            font-size: 0.9rem;
+            line-height: 1.3;
+            font-weight: 700;
+            color: var(--hero-stat-accent);
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+        .mini-stat-arrow {
+            flex-shrink: 0;
+            font-size: 0.88rem;
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--hero-stat-accent);
+            transition: transform 0.16s ease;
+        }
+        .mini-stat-meta {
+            display: block;
+            font-size: 0.76rem;
+            line-height: 1.35;
+            color: var(--hero-stat-meta);
+        }
+        .mini-stat-tip {
+            position: absolute;
+            bottom: calc(100% + 8px);
+            left: 50%;
+            transform: translateX(-50%) translateY(4px);
+            background: var(--text-main);
+            color: var(--bg-card);
+            font-size: 0.72rem;
+            font-weight: 600;
+            line-height: 1.2;
+            padding: 5px 9px;
+            border-radius: 7px;
+            white-space: nowrap;
+            pointer-events: none;
+            opacity: 0;
+            z-index: 25;
+            box-shadow: 0 6px 16px rgba(2, 5, 33, 0.24);
+            transition: opacity 0.14s ease, transform 0.14s ease;
+        }
+        @media (hover: hover) {
+            .mini-stat:hover {
+                transform: translateY(-2px);
+                border-color: var(--hero-stat-accent);
+                box-shadow: 0 8px 18px rgba(0, 130, 72, 0.14);
+            }
+            .dark-mode .mini-stat:hover {
+                box-shadow: 0 8px 18px rgba(0, 255, 102, 0.12);
+            }
+            .mini-stat:hover .mini-stat-arrow {
+                transform: translate(2px, -2px);
+            }
+            .mini-stat:hover .mini-stat-arrow.is-down {
+                transform: translateY(2px);
+            }
+            .mini-stat:hover .mini-stat-tip {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0);
+            }
+        }
+        .mini-stat:focus-visible {
+            outline: 2px solid var(--hero-stat-accent);
+            outline-offset: 2px;
+            border-color: var(--hero-stat-accent);
+            box-shadow: 0 8px 18px rgba(0, 130, 72, 0.16);
+        }
+        .dark-mode .mini-stat:focus-visible {
+            box-shadow: 0 8px 18px rgba(0, 255, 102, 0.14);
+        }
+        .mini-stat:focus-visible .mini-stat-tip {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+        .mini-stat:active {
+            transform: translateY(0) scale(0.985);
+            border-color: var(--hero-stat-accent);
+            background: rgba(0, 130, 72, 0.08);
+        }
+        .dark-mode .mini-stat:active {
+            background: rgba(0, 255, 102, 0.1);
+        }
 
         .bento-3 {
             display: grid;
@@ -1209,11 +1316,6 @@
                     <a class="btn" href="https://www.linkedin.com/in/johnathanwellper/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     <button class="btn" onclick="copyEmail()"><span data-lang="pt">Copiar E-mail</span><span data-lang="en">Copy Email</span></button>
                 </div>
-                <div class="hero-proofs">
-                    <a class="hero-proof-link" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_3/programacao_orientada_a_objetos/semana_1/lab_equipment_borrower" target="_blank" rel="noopener noreferrer">Lab Equipment Borrower (Python + 6 unittest) ↗</a>
-                    <a class="hero-proof-link" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_1/etica_cidadania_e_sociedade/semana_1/lgpd_data_anonymizer" target="_blank" rel="noopener noreferrer">LGPD Data Anonymizer (CSV PII) ↗</a>
-                    <a class="hero-proof-link" href="https://github.com/JohnathanWellPer/johnathanpereira.com.br" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Código deste portfólio (Cloudflare) ↗</span><span data-lang="en">This portfolio repo (Cloudflare) ↗</span></a>
-                </div>
             </div>
 
             <aside class="profile-showcase">
@@ -1249,10 +1351,38 @@
                         </a>
                     </div>
                     <div class="mini-stats">
-                        <div class="mini-stat"><strong>20+ <span data-lang="pt">Projetos</span><span data-lang="en">Projects</span></strong><span><span data-lang="pt">Curados no GitHub/LinkedIn + TCC (coautoria)</span><span data-lang="en">Curated on GitHub/LinkedIn + co-authored TCC</span></span></div>
-                        <div class="mini-stat"><strong>UNIVESP</strong><span><span data-lang="pt">Bacharelado em TI • 2025–2028</span><span data-lang="en">B.S. in IT • 2025–2028</span></span></div>
-                        <div class="mini-stat"><strong>ETEC DS</strong><span><span data-lang="pt">Desenv. de Sistemas • 2026–2027</span><span data-lang="en">Systems Dev • 2026–2027</span></span></div>
-                        <div class="mini-stat"><strong><span data-lang="pt">Certificações</span><span data-lang="en">Credentials</span></strong><span><span data-lang="pt">Qualificações técnicas ETEC, Cloud e IA Generativa</span><span data-lang="en">ETEC technical qualifications, Cloud &amp; Generative AI</span></span></div>
+                        <a class="mini-stat" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao" target="_blank" rel="noopener noreferrer" aria-label="Bacharelado em Tecnologia da Informação, UNIVESP (abrir repositório)">
+                            <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Abrir repositório UNIVESP</span><span data-lang="en">Open UNIVESP repository</span></span>
+                            <span class="mini-stat-top">
+                                <strong><span data-lang="pt">Bacharelado em Tecnologia da Informação</span><span data-lang="en">B.S. in Information Technology</span></strong>
+                                <span class="mini-stat-arrow" aria-hidden="true">↗</span>
+                            </span>
+                            <span class="mini-stat-meta">UNIVESP • 2025–2028</span>
+                        </a>
+                        <a class="mini-stat" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas" target="_blank" rel="noopener noreferrer" aria-label="Técnico em Desenvolvimento de Sistemas, ETEC (abrir repositório)">
+                            <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Abrir repositório ETEC</span><span data-lang="en">Open ETEC repository</span></span>
+                            <span class="mini-stat-top">
+                                <strong><span data-lang="pt">Técnico em Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Technician</span></strong>
+                                <span class="mini-stat-arrow" aria-hidden="true">↗</span>
+                            </span>
+                            <span class="mini-stat-meta">ETEC • 2026–2027</span>
+                        </a>
+                        <a class="mini-stat" href="https://github.com/JohnathanWellPer" target="_blank" rel="noopener noreferrer" aria-label="20+ Projetos no GitHub (abrir perfil)">
+                            <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Abrir perfil GitHub</span><span data-lang="en">Open GitHub profile</span></span>
+                            <span class="mini-stat-top">
+                                <strong><span data-lang="pt">20+ Projetos</span><span data-lang="en">20+ Projects</span></strong>
+                                <span class="mini-stat-arrow" aria-hidden="true">↗</span>
+                            </span>
+                            <span class="mini-stat-meta"><span data-lang="pt">GitHub • Portfólio e TCC</span><span data-lang="en">GitHub • Portfolio &amp; Capstone</span></span>
+                        </a>
+                        <a class="mini-stat" href="#education" aria-label="10+ Certificações (ir para formações e certificados)">
+                            <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Ir para formações e certificados</span><span data-lang="en">Jump to education &amp; certificates</span></span>
+                            <span class="mini-stat-top">
+                                <strong><span data-lang="pt">10+ Certificações</span><span data-lang="en">10+ Certificates</span></strong>
+                                <span class="mini-stat-arrow is-down" aria-hidden="true">↓</span>
+                            </span>
+                            <span class="mini-stat-meta"><span data-lang="pt">ETEC, Cloud e IA Generativa</span><span data-lang="en">ETEC, Cloud &amp; Generative AI</span></span>
+                        </a>
                     </div>
                 </div>
             </aside>
