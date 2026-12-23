@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacidade | Johnathan Pereira</title>
+    <meta name="description" content="Política de privacidade do portfólio estático johnathanpereira.com.br.">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon_light.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon_dark.png" media="(prefers-color-scheme: dark)">
+    <style>
+        :root {
+            --bg: #f3f6fc;
+            --card: #ffffff;
+            --text: #0f172a;
+            --muted: #475569;
+            --accent: #0044ff;
+            --border: #dfe6f2;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #020521;
+                --card: #070d26;
+                --text: #f8fafc;
+                --muted: #9aa7bd;
+                --accent: #00ff66;
+                --border: #192550;
+            }
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            padding: 36px 20px;
+        }
+        .wrap { max-width: 780px; margin: 0 auto; }
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .btn {
+            background: var(--card);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 7px 14px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        article {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 28px;
+        }
+        h1 { font-size: 1.6rem; margin-bottom: 6px; }
+        .updated { font-size: 0.85rem; color: var(--muted); margin-bottom: 20px; }
+        h2 { font-size: 1.05rem; margin: 20px 0 8px; }
+        p, li { font-size: 0.94rem; color: var(--muted); margin-bottom: 8px; }
+        ul { padding-left: 20px; }
+        body.lang-en [data-lang="pt"] { display: none !important; }
+        body.lang-pt [data-lang="en"] { display: none !important; }
+        footer {
+            margin-top: 24px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body class="lang-pt">
+    <main class="wrap">
+        <div class="top">
+            <a href="index.html"><span data-lang="pt">← Voltar ao portfólio</span><span data-lang="en">← Back to portfolio</span></a>
+            <button class="btn" onclick="toggleLang()" id="lang-btn">EN</button>
+        </div>
+        <article>
+            <h1><span data-lang="pt">Política de Privacidade</span><span data-lang="en">Privacy Policy</span></h1>
+            <p class="updated"><span data-lang="pt">Vigência: dezembro de 2026 • johnathanpereira.com.br</span><span data-lang="en">Effective: December 2026 • johnathanpereira.com.br</span></p>
+
+            <h2><span data-lang="pt">1. Natureza do site</span><span data-lang="en">1. Site scope</span></h2>
+            <p data-lang="pt">Este é um portfólio técnico estático e informativo de Johnathan Wellington Pereira. Não exige cadastro, não processa pagamentos e não utiliza formulários que armazenem dados em banco próprio.</p>
+            <p data-lang="en">This is a static, informational technical portfolio for Johnathan Wellington Pereira. It requires no registration, processes no payments, and does not store form submissions in a database.</p>
+
+            <h2><span data-lang="pt">2. Cookies e rastreamento</span><span data-lang="en">2. Cookies and tracking</span></h2>
+            <p data-lang="pt">O site não utiliza cookies de publicidade, pixels de remarketing ou ferramentas de análise comportamental invasivas. Eventuais preferências locais de idioma ou tema ficam restritas ao navegador do visitante.</p>
+            <p data-lang="en">This site does not use advertising cookies, remarketing pixels, or intrusive behavioral tracking. Any language or theme preference stays strictly inside the visitor's browser.</p>
+
+            <h2><span data-lang="pt">3. Hospedagem e registros técnicos</span><span data-lang="en">3. Hosting and technical logs</span></h2>
+            <p data-lang="pt">A entrega do site é feita via Cloudflare Pages. Como qualquer infraestrutura web padrão, o provedor pode processar dados técnicos mínimos de conexão (como endereço IP e cabeçalhos HTTP) para segurança, disponibilidade e entrega de rede, conforme a política de privacidade da Cloudflare.</p>
+            <p data-lang="en">This site is delivered via Cloudflare Pages. As with standard web infrastructure, the provider may process minimal connection metadata (such as IP address and HTTP headers) for security, availability, and network delivery under Cloudflare's privacy policy.</p>
+
+            <h2><span data-lang="pt">4. Links externos</span><span data-lang="en">4. External links</span></h2>
+            <p data-lang="pt">Ao acessar links externos (como GitHub, LinkedIn, WhatsApp ou e-mail), aplicam-se as políticas de privacidade dos respectivos serviços.</p>
+            <p data-lang="en">External links (such as GitHub, LinkedIn, WhatsApp, or email) are governed by the privacy policies of their respective services.</p>
+
+            <h2><span data-lang="pt">5. Contato e direitos (LGPD)</span><span data-lang="en">5. Contact and rights (LGPD)</span></h2>
+            <p data-lang="pt">Para dúvidas sobre privacidade ou solicitações relacionadas à Lei Geral de Proteção de Dados (LGPD), entre em contato pelo e-mail <a href="mailto:contato@johnathanpereira.com.br">contato@johnathanpereira.com.br</a>.</p>
+            <p data-lang="en">For privacy questions or requests under Brazil's General Data Protection Law (LGPD), reach out at <a href="mailto:contato@johnathanpereira.com.br">contato@johnathanpereira.com.br</a>.</p>
+        </article>
+        <footer>
+            <a href="termos.html"><span data-lang="pt">Termos de Uso</span><span data-lang="en">Terms of Use</span></a> • © 2026 Johnathan Wellington Pereira
+        </footer>
+    </main>
+    <script>
+        function toggleLang() {
+            const en = document.body.classList.toggle('lang-en');
+            document.body.classList.toggle('lang-pt', !en);
+            document.documentElement.lang = en ? 'en' : 'pt-BR';
+            document.getElementById('lang-btn').textContent = en ? 'PT' : 'EN';
+        }
+    </script>
+</body>
+</html>

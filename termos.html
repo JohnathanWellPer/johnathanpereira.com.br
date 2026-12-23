@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termos de Uso | Johnathan Pereira</title>
+    <meta name="description" content="Termos de uso do portfólio estático johnathanpereira.com.br.">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon_light.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon_dark.png" media="(prefers-color-scheme: dark)">
+    <style>
+        :root {
+            --bg: #f3f6fc;
+            --card: #ffffff;
+            --text: #0f172a;
+            --muted: #475569;
+            --accent: #0044ff;
+            --border: #dfe6f2;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #020521;
+                --card: #070d26;
+                --text: #f8fafc;
+                --muted: #9aa7bd;
+                --accent: #00ff66;
+                --border: #192550;
+            }
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            padding: 36px 20px;
+        }
+        .wrap { max-width: 780px; margin: 0 auto; }
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .btn {
+            background: var(--card);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 7px 14px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        article {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 28px;
+        }
+        h1 { font-size: 1.6rem; margin-bottom: 6px; }
+        .updated { font-size: 0.85rem; color: var(--muted); margin-bottom: 20px; }
+        h2 { font-size: 1.05rem; margin: 20px 0 8px; }
+        p { font-size: 0.94rem; color: var(--muted); margin-bottom: 8px; }
+        body.lang-en [data-lang="pt"] { display: none !important; }
+        body.lang-pt [data-lang="en"] { display: none !important; }
+        footer {
+            margin-top: 24px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body class="lang-pt">
+    <main class="wrap">
+        <div class="top">
+            <a href="index.html"><span data-lang="pt">← Voltar ao portfólio</span><span data-lang="en">← Back to portfolio</span></a>
+            <button class="btn" onclick="toggleLang()" id="lang-btn">EN</button>
+        </div>
+        <article>
+            <h1><span data-lang="pt">Termos de Uso</span><span data-lang="en">Terms of Use</span></h1>
+            <p class="updated"><span data-lang="pt">Vigência: dezembro de 2026 • johnathanpereira.com.br</span><span data-lang="en">Effective: December 2026 • johnathanpereira.com.br</span></p>
+
+            <h2><span data-lang="pt">1. Finalidade</span><span data-lang="en">1. Purpose</span></h2>
+            <p data-lang="pt">Este site apresenta projetos, formação, experiência e formas de contato profissional de Johnathan Wellington Pereira, com caráter exclusivamente informativo.</p>
+            <p data-lang="en">This site presents the projects, education, experience, and professional contact channels of Johnathan Wellington Pereira for informational purposes only.</p>
+
+            <h2><span data-lang="pt">2. Propriedade intelectual</span><span data-lang="en">2. Intellectual property</span></h2>
+            <p data-lang="pt">Textos, identidade visual e código deste portfólio pertencem ao autor, salvo marcas, ícones e projetos de terceiros referenciados com os devidos créditos. Repositórios públicos seguem as licenças declaradas em cada projeto no GitHub.</p>
+            <p data-lang="en">Copy, visual identity, and code in this portfolio belong to the author, except third-party trademarks, icons, and referenced projects credited accordingly. Public repositories follow the license stated in each GitHub project.</p>
+
+            <h2><span data-lang="pt">3. Conteúdo e links externos</span><span data-lang="en">3. External content and links</span></h2>
+            <p data-lang="pt">O site contém links para serviços externos (como GitHub, LinkedIn e documentação técnica). A disponibilidade e o conteúdo desses destinos são de responsabilidade de seus respectivos mantenedores.</p>
+            <p data-lang="en">This site links to external services (such as GitHub, LinkedIn, and technical docs). Their availability and content are the responsibility of their respective maintainers.</p>
+
+            <h2><span data-lang="pt">4. Contato</span><span data-lang="en">4. Contact</span></h2>
+            <p data-lang="pt">Dúvidas ou solicitações podem ser enviadas para <a href="mailto:contato@johnathanpereira.com.br">contato@johnathanpereira.com.br</a>.</p>
+            <p data-lang="en">Questions or requests can be sent to <a href="mailto:contato@johnathanpereira.com.br">contato@johnathanpereira.com.br</a>.</p>
+        </article>
+        <footer>
+            <a href="privacidade.html"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a> • © 2026 Johnathan Wellington Pereira
+        </footer>
+    </main>
+    <script>
+        function toggleLang() {
+            const en = document.body.classList.toggle('lang-en');
+            document.body.classList.toggle('lang-pt', !en);
+            document.documentElement.lang = en ? 'en' : 'pt-BR';
+            document.getElementById('lang-btn').textContent = en ? 'PT' : 'EN';
+        }
+    </script>
+</body>
+</html>
