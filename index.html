@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Johnathan Pereira | TI &amp; Desenvolvimento de Sistemas</title>
-    <meta name="description" content="Portfólio técnico de Johnathan Wellington Pereira: desenvolvimento de software, automação e IA aplicada com Python, PHP/MySQL e JavaScript. Graduando em TI (UNIVESP) e Técnico em Desenvolvimento de Sistemas (ETEC).">
-    <meta property="og:title" content="Johnathan Pereira | TI &amp; Desenvolvimento de Sistemas">
-    <meta property="og:description" content="Projetos práticos em Python, PHP/MySQL e JavaScript, formação em TI e experiência em suporte técnico.">
+    <title>Johnathan Pereira | Desenvolvimento de Software &amp; Automação</title>
+    <meta name="description" content="Portfólio técnico de Johnathan Wellington Pereira: desenvolvimento de software, automação e engenharia orquestrada com IA. Python, PHP/MySQL, JavaScript, testes automatizados e Cloudflare.">
+    <meta property="og:title" content="Johnathan Pereira | Desenvolvimento de Software &amp; Automação">
+    <meta property="og:description" content="20+ projetos públicos em Python, PHP/MySQL e JavaScript, sistema pessoal orquestrado com IA, TCC em equipe e infraestrutura própria.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://johnathanpereira.com.br/">
     <meta property="og:image" content="https://johnathanpereira.com.br/images/cover.png">
     <link rel="canonical" href="https://johnathanpereira.com.br/">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Johnathan Pereira | TI &amp; Desenvolvimento de Sistemas">
-    <meta name="twitter:description" content="Projetos práticos em Python, PHP/MySQL e JavaScript, formação em TI e experiência em suporte técnico.">
+    <meta name="twitter:title" content="Johnathan Pereira | Desenvolvimento de Software &amp; Automação">
+    <meta name="twitter:description" content="20+ projetos públicos em Python, PHP/MySQL e JavaScript com testes automatizados e engenharia assistida por IA.">
     <meta name="twitter:image" content="https://johnathanpereira.com.br/images/cover.png">
     <script type="application/ld+json">
     {
@@ -21,7 +21,8 @@
       "@type": "Person",
       "name": "Johnathan Wellington Pereira",
       "url": "https://johnathanpereira.com.br/",
-      "jobTitle": "Software Development & Automation (Python, PHP/MySQL, JavaScript)",
+      "email": "mailto:contato@johnathanpereira.com.br",
+      "jobTitle": "Software Development, Automation and AI-Assisted Engineering",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Pirassununga",
@@ -45,27 +46,28 @@
             --bg-main: #f3f6fc;
             --bg-card: #ffffff;
             --bg-subtle: #eef2f9;
-            --nav-bg: rgba(255, 255, 255, 0.88);
+            --nav-bg: rgba(255, 255, 255, 0.9);
             --text-main: #0f172a;
             --text-muted: #475569;
             --accent: #0044ff;
             --accent-2: #00b86b;
-            --accent-gradient: linear-gradient(135deg, #0044ff 0%, #00c853 100%);
-            --border: #dfe6f2;
+            --accent-gradient: linear-gradient(135deg, #0044ff 0%, #00b86b 100%);
+            --border: #d8e1ef;
             --pill-bg: #e8efff;
-            --pill-text: #0044ff;
-            --shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+            --pill-text: #003ad1;
+            --shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+            --shadow-hover: 0 18px 40px rgba(0, 68, 255, 0.14);
             --muse-brand: #0C65E0;
-            --hero-stat-accent: #008248;
+            --hero-stat-accent: #007541;
             --hero-stat-meta: #334155;
-            --container-max: 1120px;
+            --container-max: 1140px;
             --grid-gap: 18px;
             --card-radius: 14px;
             --card-pad: 20px;
-            --text-section: 1.5rem;
-            --text-card-title: 1.05rem;
-            --text-kicker: 0.82rem;
-            --text-body: 0.875rem;
+            --text-section: 1.55rem;
+            --text-card-title: 1.06rem;
+            --text-kicker: 0.8rem;
+            --text-body: 0.89rem;
             --text-badge: 0.75rem;
         }
 
@@ -73,17 +75,18 @@
             --bg-main: #020521;
             --bg-card: #070d26;
             --bg-subtle: #0c1438;
-            --nav-bg: rgba(5, 10, 34, 0.88);
+            --nav-bg: rgba(5, 10, 34, 0.9);
             --text-main: #f8fafc;
-            --text-muted: #9aa7bd;
+            --text-muted: #a6b3c9;
             --accent: #00ff66;
             --accent-2: #38bdf8;
-            --border: #192550;
-            --pill-bg: rgba(0, 255, 102, 0.12);
+            --border: #1b2856;
+            --pill-bg: rgba(0, 255, 102, 0.14);
             --pill-text: #00ff66;
-            --shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+            --shadow: 0 14px 36px rgba(0, 0, 0, 0.48);
+            --shadow-hover: 0 18px 44px rgba(0, 255, 102, 0.14);
             --muse-brand: #0088FF;
-            --hero-stat-accent: var(--accent);
+            --hero-stat-accent: #00ff66;
             --hero-stat-meta: #cbd5e1;
         }
 
@@ -95,19 +98,37 @@
             background-color: var(--bg-main);
             color: var(--text-main);
             line-height: 1.6;
-            transition: background-color 0.3s ease, color 0.3s ease;
+            transition: background-color 0.25s ease, color 0.25s ease;
             overflow-x: hidden;
         }
 
         body.lang-en [data-lang="pt"] { display: none !important; }
         body.lang-pt [data-lang="en"] { display: none !important; }
 
+        .nowrap { white-space: nowrap; }
+
+        a:focus-visible, button:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            width: 0%;
+            background: var(--accent-gradient);
+            z-index: 300;
+            transition: width 0.08s linear;
+        }
+
         .top-nav {
             position: sticky;
             top: 0;
             z-index: 200;
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
             background: var(--nav-bg);
             border-bottom: 1px solid var(--border);
         }
@@ -115,11 +136,11 @@
         .nav-inner {
             max-width: var(--container-max);
             margin: 0 auto;
-            padding: 12px 24px;
+            padding: 10px 24px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 16px;
+            gap: 14px;
             flex-wrap: wrap;
         }
 
@@ -131,13 +152,21 @@
             color: var(--text-main);
             font-weight: 700;
             font-size: 1rem;
+            min-height: 40px;
         }
-        .brand img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; }
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            object-fit: cover;
+            transition: transform 0.22s ease;
+        }
+        .brand:hover img { transform: scale(1.06) rotate(-4deg); }
 
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 18px;
+            gap: 16px;
             flex-wrap: wrap;
         }
         .nav-links a {
@@ -145,11 +174,29 @@
             color: var(--text-muted);
             font-size: 0.88rem;
             font-weight: 600;
-            transition: color 0.2s;
+            padding: 8px 4px;
+            min-height: 40px;
+            display: inline-flex;
+            align-items: center;
+            position: relative;
+            transition: color 0.18s ease;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 6px;
+            height: 2px;
+            background: var(--accent-gradient);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.2s ease;
         }
         .nav-links a:hover { color: var(--accent); }
+        .nav-links a:hover::after { transform: scaleX(1); }
 
-        .nav-controls { display: flex; align-items: center; gap: 12px; }
+        .nav-controls { display: flex; align-items: center; gap: 10px; }
 
         .lang-group {
             display: flex;
@@ -162,11 +209,13 @@
             background: transparent;
             color: var(--text-main);
             border: none;
-            padding: 6px 11px;
+            padding: 8px 13px;
+            min-height: 40px;
             cursor: pointer;
             font-family: inherit;
-            font-weight: 600;
-            font-size: 0.78rem;
+            font-weight: 700;
+            font-size: 0.8rem;
+            transition: background-color 0.2s ease, color 0.2s ease;
         }
         .lang-btn.active { background: var(--accent-gradient); color: #ffffff; }
 
@@ -175,15 +224,19 @@
             border: 1px solid var(--border);
             color: var(--text-main);
             border-radius: 8px;
-            padding: 6px 10px;
+            padding: 8px 11px;
+            min-width: 40px;
+            min-height: 40px;
             cursor: pointer;
-            font-size: 0.9rem;
+            font-size: 0.95rem;
+            transition: transform 0.18s ease, border-color 0.18s ease;
         }
+        .theme-btn:hover { transform: scale(1.06); border-color: var(--accent); }
 
         .container {
             max-width: var(--container-max);
             margin: 0 auto;
-            padding: 32px 24px 64px;
+            padding: 32px 24px 72px;
         }
 
         .hero-split {
@@ -191,9 +244,9 @@
             grid-template-columns: 1.15fr 1fr;
             gap: 28px;
             align-items: center;
-            margin-bottom: 36px;
+            margin-bottom: 34px;
         }
-        @media (max-width: 900px) {
+        @media (max-width: 960px) {
             .hero-split { grid-template-columns: 1fr; }
         }
 
@@ -201,27 +254,39 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            font-size: 0.82rem;
+            font-size: 0.81rem;
             font-weight: 600;
             background: var(--pill-bg);
             color: var(--pill-text);
             padding: 6px 14px;
             border-radius: 999px;
             margin-bottom: 16px;
+            max-width: 100%;
+            line-height: 1.3;
+            border: 1px solid color-mix(in srgb, var(--pill-text) 20%, transparent);
+        }
+        @media (min-width: 961px) {
+            .live-pill { white-space: nowrap; }
         }
         .live-dot {
             width: 8px;
             height: 8px;
             border-radius: 50%;
             background: var(--accent-2);
-            box-shadow: 0 0 0 4px rgba(0, 200, 83, 0.2);
+            box-shadow: 0 0 0 0 rgba(0, 184, 107, 0.55);
+            animation: pulseDot 2.2s infinite;
             flex-shrink: 0;
+        }
+        @keyframes pulseDot {
+            0% { box-shadow: 0 0 0 0 rgba(0, 184, 107, 0.55); }
+            70% { box-shadow: 0 0 0 7px rgba(0, 184, 107, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 184, 107, 0); }
         }
 
         .hero-title {
-            font-size: clamp(1.95rem, 3.4vw, 2.65rem);
+            font-size: clamp(1.9rem, 3.25vw, 2.6rem);
             font-weight: 800;
-            line-height: 1.18;
+            line-height: 1.16;
             margin-bottom: 12px;
         }
         .gradient-text {
@@ -232,22 +297,20 @@
         }
 
         .hero-lead {
-            font-size: 0.98rem;
+            font-size: 0.97rem;
             color: var(--text-muted);
             margin-bottom: 22px;
-            max-width: 560px;
+            max-width: 580px;
         }
 
-        .cta-row {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
+        .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
         .btn {
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 8px;
             padding: 10px 18px;
+            min-height: 42px;
             border-radius: 10px;
             font-size: 0.88rem;
             font-weight: 600;
@@ -265,15 +328,10 @@
             border-color: transparent;
         }
         @media (hover: hover) {
-            .btn:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08); }
-            .btn.primary:hover { border-color: transparent; box-shadow: 0 8px 20px rgba(0, 68, 255, 0.25); }
+            .btn:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1); }
+            .btn.primary:hover { border-color: transparent; box-shadow: 0 10px 24px rgba(0, 68, 255, 0.28); }
         }
-        .btn:focus-visible {
-            outline: 2px solid var(--accent);
-            outline-offset: 2px;
-            border-color: var(--accent);
-        }
-        .btn:active { transform: translateY(0) scale(0.985); }
+        .btn:active { transform: translateY(0) scale(0.98); }
 
         .profile-showcase {
             background: var(--bg-card);
@@ -281,11 +339,15 @@
             border-radius: var(--card-radius);
             overflow: visible;
             box-shadow: var(--shadow);
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+        @media (hover: hover) {
+            .profile-showcase:hover { box-shadow: var(--shadow-hover); }
         }
 
         .profile-cover {
             position: relative;
-            height: 128px;
+            height: 122px;
             border-radius: var(--card-radius) var(--card-radius) 0 0;
             overflow: hidden;
             background-image: url('images/cover.webp');
@@ -297,30 +359,29 @@
             padding: 14px 18px;
         }
         .cover-mark {
-            width: 62px;
-            height: 62px;
+            width: 58px;
+            height: 58px;
             border-radius: 50%;
             padding: 3px;
             border: 1.5px solid rgba(0, 68, 255, 0.35);
-            background: rgba(255, 255, 255, 0.92);
+            background: rgba(255, 255, 255, 0.94);
             box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
             object-fit: cover;
-            transition: background-color 0.3s ease, border-color 0.3s ease;
         }
         .dark-mode .cover-mark {
-            background: rgba(2, 5, 33, 0.78);
+            background: rgba(2, 5, 33, 0.82);
             border-color: rgba(0, 255, 102, 0.45);
         }
 
         .profile-body {
             padding: 0 22px 22px;
-            margin-top: -46px;
+            margin-top: -44px;
             position: relative;
             z-index: 2;
         }
         .profile-avatar {
-            width: 92px;
-            height: 92px;
+            width: 88px;
+            height: 88px;
             border-radius: 50%;
             border: 4px solid var(--bg-card);
             background-image: url('images/profile_web.webp');
@@ -328,73 +389,45 @@
             background-position: center;
             margin-bottom: 10px;
         }
-        .profile-body h2 { font-size: 1.18rem; margin-bottom: 3px; }
-        .profile-body .loc {
-            font-size: 0.84rem;
-            color: var(--text-muted);
-            margin-bottom: 4px;
-        }
-        .profile-focus {
-            font-size: 0.82rem;
-            font-weight: 600;
-            color: var(--text-main);
-            margin-bottom: 10px;
-        }
+        .profile-body h2 { font-size: 1.16rem; margin-bottom: 3px; }
+        .profile-body .loc { font-size: 0.84rem; color: var(--text-muted); margin-bottom: 4px; }
+        .profile-focus { font-size: 0.83rem; font-weight: 600; color: var(--text-main); margin-bottom: 10px; }
+
         .profile-shortcuts {
             display: flex;
             flex-wrap: wrap;
             gap: 8px;
             margin-bottom: 14px;
         }
-        .profile-wa {
+        .profile-wa, .profile-mail {
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            padding: 5px 10px;
+            padding: 7px 11px;
+            min-height: 40px;
             border-radius: 8px;
-            background: rgba(22, 163, 74, 0.1);
-            border: 1px solid rgba(22, 163, 74, 0.3);
-            color: #15803d;
             font-size: 0.8rem;
             font-weight: 600;
             text-decoration: none;
-            transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+            transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+        }
+        .profile-wa {
+            background: rgba(22, 163, 74, 0.1);
+            border: 1px solid rgba(22, 163, 74, 0.32);
+            color: #14532d;
         }
         .dark-mode .profile-wa {
             background: rgba(37, 211, 102, 0.12);
             border-color: rgba(37, 211, 102, 0.32);
-            color: #25d366;
-        }
-        .profile-wa:hover {
-            transform: translateY(-1px);
-            background: rgba(37, 211, 102, 0.2);
-        }
-        .profile-wa:focus-visible, .profile-mail:focus-visible {
-            outline: 2px solid var(--accent);
-            outline-offset: 2px;
-        }
-        .profile-wa:active, .profile-mail:active {
-            transform: translateY(0) scale(0.985);
+            color: #4ade80;
         }
         .profile-mail {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 5px 10px;
-            border-radius: 8px;
             background: var(--bg-subtle);
             border: 1px solid var(--border);
             color: var(--text-main);
-            font-size: 0.8rem;
-            font-weight: 600;
-            text-decoration: none;
-            transition: transform 0.15s ease, border-color 0.15s ease;
+            overflow-wrap: anywhere;
         }
-        .profile-mail:hover {
-            transform: translateY(-1px);
-            border-color: var(--accent);
-            color: var(--accent);
-        }
+        .profile-wa:hover, .profile-mail:hover { transform: translateY(-1px); border-color: var(--accent); }
 
         .mini-stats {
             display: grid;
@@ -420,38 +453,12 @@
             text-decoration: none;
             color: inherit;
             cursor: pointer;
-            transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+            transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
         }
-        .mini-stat-top {
-            display: flex;
-            align-items: flex-start;
-            justify-content: space-between;
-            gap: 8px;
-            min-width: 0;
-        }
-        .mini-stat strong {
-            display: block;
-            font-size: 0.9rem;
-            line-height: 1.3;
-            font-weight: 700;
-            color: var(--hero-stat-accent);
-            min-width: 0;
-            overflow-wrap: break-word;
-        }
-        .mini-stat-arrow {
-            flex-shrink: 0;
-            font-size: 0.88rem;
-            font-weight: 700;
-            line-height: 1.2;
-            color: var(--hero-stat-accent);
-            transition: transform 0.16s ease;
-        }
-        .mini-stat-meta {
-            display: block;
-            font-size: 0.76rem;
-            line-height: 1.35;
-            color: var(--hero-stat-meta);
-        }
+        .mini-stat-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+        .mini-stat strong { font-size: 0.9rem; line-height: 1.3; font-weight: 700; color: var(--hero-stat-accent); }
+        .mini-stat-arrow { flex-shrink: 0; font-size: 0.88rem; font-weight: 700; color: var(--hero-stat-accent); transition: transform 0.18s ease; }
+        .mini-stat-meta { font-size: 0.77rem; line-height: 1.35; color: var(--hero-stat-meta); }
         .mini-stat-tip {
             position: absolute;
             bottom: calc(100% + 8px);
@@ -461,89 +468,24 @@
             color: var(--bg-card);
             font-size: 0.72rem;
             font-weight: 600;
-            line-height: 1.2;
             padding: 5px 9px;
             border-radius: 7px;
             white-space: nowrap;
             pointer-events: none;
             opacity: 0;
             z-index: 25;
-            box-shadow: 0 6px 16px rgba(2, 5, 33, 0.24);
             transition: opacity 0.14s ease, transform 0.14s ease;
         }
         @media (hover: hover) {
-            .mini-stat:hover {
-                transform: translateY(-2px);
-                border-color: var(--hero-stat-accent);
-                box-shadow: 0 8px 18px rgba(0, 130, 72, 0.14);
-            }
-            .dark-mode .mini-stat:hover {
-                box-shadow: 0 8px 18px rgba(0, 255, 102, 0.12);
-            }
-            .mini-stat:hover .mini-stat-arrow {
-                transform: translate(2px, -2px);
-            }
-            .mini-stat:hover .mini-stat-arrow.is-down {
-                transform: translateY(2px);
-            }
-            .mini-stat:hover .mini-stat-tip {
-                opacity: 1;
-                transform: translateX(-50%) translateY(0);
-            }
+            .mini-stat:hover { transform: translateY(-3px); border-color: var(--hero-stat-accent); box-shadow: 0 8px 20px rgba(0, 117, 65, 0.16); }
+            .dark-mode .mini-stat:hover { box-shadow: 0 8px 20px rgba(0, 255, 102, 0.14); }
+            .mini-stat:hover .mini-stat-arrow { transform: translate(2px, -2px); }
+            .mini-stat:hover .mini-stat-arrow.is-down { transform: translateY(2px); }
+            .mini-stat:hover .mini-stat-tip { opacity: 1; transform: translateX(-50%) translateY(0); }
         }
-        .mini-stat:focus-visible {
-            outline: 2px solid var(--hero-stat-accent);
-            outline-offset: 2px;
-            border-color: var(--hero-stat-accent);
-            box-shadow: 0 8px 18px rgba(0, 130, 72, 0.16);
-        }
-        .dark-mode .mini-stat:focus-visible {
-            box-shadow: 0 8px 18px rgba(0, 255, 102, 0.14);
-        }
-        .mini-stat:focus-visible .mini-stat-tip {
-            opacity: 1;
-            transform: translateX(-50%) translateY(0);
-        }
-        .mini-stat:active {
-            transform: translateY(0) scale(0.985);
-            border-color: var(--hero-stat-accent);
-            background: rgba(0, 130, 72, 0.08);
-        }
-        .dark-mode .mini-stat:active {
-            background: rgba(0, 255, 102, 0.1);
-        }
+        .mini-stat:focus-visible .mini-stat-tip { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-        .bento-3 {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: var(--grid-gap);
-            align-items: stretch;
-            margin-bottom: 40px;
-        }
-        @media (max-width: 760px) {
-            .bento-3 { grid-template-columns: 1fr; }
-        }
-        .bento-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: var(--card-radius);
-            padding: var(--card-pad);
-            box-shadow: var(--shadow);
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-        }
-        .bento-card .step-num {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: var(--text-badge);
-            font-weight: 600;
-            color: var(--accent);
-            margin-bottom: 6px;
-        }
-        .bento-card h3 { font-size: var(--text-card-title); margin-bottom: 6px; }
-        .bento-card p { font-size: var(--text-body); line-height: 1.5; color: var(--text-muted); }
-
-        .section-block { margin-bottom: 42px; }
+        .section-block { margin-bottom: 48px; }
         .section-header {
             display: flex;
             justify-content: space-between;
@@ -552,8 +494,156 @@
             flex-wrap: wrap;
             margin-bottom: 18px;
         }
-        .section-header h2 { font-size: var(--text-section); font-weight: 700; }
-        .section-header p { font-size: 0.88rem; color: var(--text-muted); }
+        .section-header h2 { font-size: var(--text-section); font-weight: 800; }
+        .section-header p { font-size: 0.91rem; color: var(--text-muted); }
+
+        /* FLAGSHIP 3-AI ORCHESTRATED SYSTEM SHOWCASE */
+        .ai-flagship {
+            position: relative;
+            background: var(--bg-card);
+            border: 1px solid color-mix(in srgb, var(--accent) 42%, var(--border));
+            border-radius: 18px;
+            padding: 26px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: box-shadow 0.25s ease;
+        }
+        .ai-flagship::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--accent-gradient);
+        }
+        @media (hover: hover) {
+            .ai-flagship:hover { box-shadow: var(--shadow-hover); }
+        }
+        .ai-flagship-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 18px;
+        }
+        .ai-flagship-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.74rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+            margin-bottom: 6px;
+        }
+        .ai-flagship-head h2 { font-size: 1.48rem; font-weight: 800; margin-bottom: 4px; }
+        .ai-flagship-head p { font-size: 0.91rem; color: var(--text-muted); max-width: 760px; }
+
+        .ai-flow-steps {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 16px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+        .ai-step-pill {
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 5px 11px;
+            border-radius: 8px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            transition: transform 0.16s ease, border-color 0.16s ease;
+        }
+        .ai-step-pill:hover { transform: translateY(-2px); border-color: var(--accent); }
+        .ai-step-arrow { color: var(--accent); font-weight: 700; font-size: 0.88rem; }
+
+        .ai-trio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+            align-items: stretch;
+            margin-bottom: 18px;
+        }
+        @media (max-width: 880px) {
+            .ai-trio-grid { grid-template-columns: 1fr; }
+        }
+        .ai-tool-card {
+            --brand: var(--accent);
+            background: var(--bg-subtle);
+            border: 1px solid color-mix(in srgb, var(--brand) 36%, var(--border));
+            border-top: 3px solid var(--brand);
+            border-radius: 14px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            gap: 10px;
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        @media (hover: hover) {
+            .ai-tool-card:hover {
+                transform: translateY(-4px);
+                border-color: var(--brand);
+                box-shadow: 0 12px 26px color-mix(in srgb, var(--brand) 20%, transparent);
+            }
+        }
+        .ai-tool-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            font-size: 0.86rem;
+            line-height: 1.48;
+            color: var(--text-muted);
+        }
+        .ai-tool-list strong { color: var(--text-main); }
+
+        .ai-gov-row {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+            margin-bottom: 16px;
+            align-items: stretch;
+        }
+        @media (max-width: 880px) {
+            .ai-gov-row { grid-template-columns: 1fr; }
+        }
+        .ai-gov-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            height: 100%;
+        }
+        .ai-gov-card h4 { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-main); }
+        .ai-gov-card p { font-size: 0.85rem; line-height: 1.48; color: var(--text-muted); }
+
+        .ai-proof-bar {
+            background: var(--pill-bg);
+            border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--border));
+            border-radius: 12px;
+            padding: 14px 18px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px 18px;
+            font-size: 0.89rem;
+        }
+        .ai-proof-bar strong { color: var(--text-main); }
 
         .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; }
         .filter-btn {
@@ -561,24 +651,24 @@
             color: var(--text-main);
             border: 1px solid var(--border);
             border-radius: 999px;
-            padding: 6px 14px;
+            padding: 8px 14px;
+            min-height: 40px;
             font-family: inherit;
             font-size: 0.82rem;
             font-weight: 600;
             cursor: pointer;
+            transition: transform 0.15s ease, border-color 0.15s ease;
         }
-        .filter-btn.active {
-            background: var(--accent-gradient);
-            color: #ffffff;
-            border-color: transparent;
-        }
+        .filter-btn:hover { transform: translateY(-1px); border-color: var(--accent); }
+        .filter-btn.active { background: var(--accent-gradient); color: #ffffff; border-color: transparent; }
 
         .projects-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: var(--grid-gap);
+            align-items: stretch;
         }
-        @media (max-width: 760px) {
+        @media (max-width: 780px) {
             .projects-grid { grid-template-columns: 1fr; }
         }
         .project-card {
@@ -589,113 +679,16 @@
             box-shadow: var(--shadow);
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
-            gap: 14px;
-            transition: transform 0.2s, border-color 0.2s;
-        }
-        .project-card:hover { transform: translateY(-3px); border-color: var(--accent); }
-        .project-card.hidden { display: none; }
-        .other-projects { margin-top: 22px; }
-        .other-projects-title {
-            font-size: var(--text-kicker);
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--text-muted);
-            margin-bottom: 4px;
-        }
-        .other-projects-note {
-            font-size: 0.82rem;
-            color: var(--text-muted);
-            margin-bottom: 12px;
-        }
-        .other-projects-note a {
-            color: var(--accent);
-            text-decoration: none;
-            font-weight: 600;
-        }
-        .other-projects-note a:hover { text-decoration: underline; }
-        .other-projects-grid {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 12px;
-        }
-        @media (max-width: 900px) {
-            .other-projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        }
-        @media (max-width: 520px) {
-            .other-projects-grid { grid-template-columns: 1fr; }
-        }
-        .mini-proj {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 4px;
-            padding: 10px 12px;
-            border-radius: 10px;
-            background: var(--bg-card);
-            border: 1px solid color-mix(in srgb, var(--brand, var(--accent)) 36%, var(--border));
-            text-decoration: none;
-            color: var(--text-main);
             height: 100%;
-            transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+            gap: 14px;
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
         }
-        .mini-proj:hover {
-            transform: translateY(-2px);
-            border-color: var(--brand, var(--accent));
-            background: color-mix(in srgb, var(--brand, var(--accent)) 10%, var(--bg-card));
+        @media (hover: hover) {
+            .project-card:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: var(--shadow-hover); }
         }
-        .mini-proj-head {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 0.84rem;
-            font-weight: 700;
-        }
-        .mini-proj-desc {
-            font-size: 0.77rem;
-            color: var(--text-muted);
-            line-height: 1.38;
-        }
-        .tcc-spotlight {
-            margin-top: 22px;
-            background: var(--bg-card);
-            border: 1px solid color-mix(in srgb, #B20000 32%, var(--border));
-            border-left: 4px solid #B20000;
-            border-radius: var(--card-radius);
-            padding: var(--card-pad);
-            box-shadow: var(--shadow);
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 14px 20px;
-        }
-        .tcc-spotlight-body {
-            flex: 1 1 420px;
-            min-width: 0;
-        }
-        .tcc-spotlight-head {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 8px 10px;
-            margin-bottom: 6px;
-        }
-        .tcc-spotlight-head h3 {
-            font-size: var(--text-card-title);
-            color: var(--text-main);
-        }
-        .tcc-spotlight-desc {
-            font-size: var(--text-body);
-            color: var(--text-muted);
-            line-height: 1.5;
-        }
-        .tcc-spotlight-action {
-            flex-shrink: 0;
-        }
+        .project-card.hidden { display: none; }
 
-        .tag-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+        .tag-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
         .domain-tag {
             font-size: var(--text-badge);
             font-weight: 700;
@@ -706,7 +699,7 @@
             padding: 3px 10px;
             border-radius: 999px;
         }
-        .origin-tag { font-size: 0.74rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace; }
+        .origin-tag { font-size: 0.76rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace; }
         .project-card h3 { font-size: var(--text-card-title); margin-bottom: 6px; }
         .project-card p { font-size: var(--text-body); line-height: 1.5; color: var(--text-muted); }
 
@@ -715,9 +708,9 @@
             display: inline-flex;
             align-items: center;
             gap: 5px;
-            font-size: 0.74rem;
+            font-size: 0.75rem;
             font-weight: 600;
-            padding: 3px 9px;
+            padding: 4px 9px;
             border-radius: 6px;
             background: var(--bg-subtle);
             border: 1px solid var(--border);
@@ -727,35 +720,16 @@
             --brand: var(--accent);
             text-decoration: none;
             border-color: color-mix(in srgb, var(--brand) 38%, var(--border));
-            transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+            transition: transform 0.14s ease, border-color 0.14s ease;
         }
-        a.stack-pill.tech-link:hover {
-            transform: translateY(-1px);
-            border-color: var(--brand);
-            background: color-mix(in srgb, var(--brand) 14%, var(--bg-subtle));
-        }
-        .tech-icon {
-            width: 14px;
-            height: 14px;
-            object-fit: contain;
-            flex-shrink: 0;
-        }
-        .stack-pill .tech-icon {
-            width: 12px;
-            height: 12px;
-        }
-        .brand-dot {
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: var(--brand);
-            flex-shrink: 0;
-        }
-        .dark-mode .tech-chip[data-dark-invert="true"] .tech-icon {
-            filter: invert(1);
-        }
+        a.stack-pill.tech-link:hover { transform: translateY(-1px); border-color: var(--brand); }
+        .tech-icon { width: 15px; height: 15px; object-fit: contain; flex-shrink: 0; }
+        .stack-pill .tech-icon { width: 12px; height: 12px; }
+        .brand-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--brand, var(--accent)); flex-shrink: 0; }
+        .dark-mode .tech-chip[data-dark-invert="true"] .tech-icon { filter: invert(1); }
 
         .card-actions {
+            margin-top: auto;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -768,20 +742,127 @@
             color: var(--text-main);
             border: 1px solid var(--border);
             border-radius: 8px;
-            padding: 6px 12px;
+            padding: 8px 12px;
+            min-height: 40px;
             font-family: inherit;
-            font-size: 0.8rem;
+            font-size: 0.82rem;
             font-weight: 600;
             cursor: pointer;
+            transition: transform 0.14s ease, border-color 0.14s ease, color 0.14s ease;
         }
-        .xray-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .xray-btn:hover { transform: translateY(-1px); border-color: var(--accent); color: var(--accent); }
         .code-link {
             color: var(--accent);
             text-decoration: none;
-            font-size: 0.84rem;
-            font-weight: 600;
+            font-size: 0.85rem;
+            font-weight: 700;
+            min-height: 40px;
+            display: inline-flex;
+            align-items: center;
+            transition: transform 0.14s ease;
         }
-        .code-link:hover { text-decoration: underline; }
+        .code-link:hover { text-decoration: underline; transform: translateX(2px); }
+
+        /* ENHANCED TCC SPOTLIGHT */
+        .tcc-spotlight {
+            margin-top: 22px;
+            background: var(--bg-card);
+            border: 1px solid color-mix(in srgb, #B20000 38%, var(--border));
+            border-left: 4px solid #B20000;
+            border-radius: var(--card-radius);
+            padding: 22px;
+            box-shadow: var(--shadow);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        @media (hover: hover) {
+            .tcc-spotlight:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(178, 0, 0, 0.12); }
+        }
+        .tcc-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px 20px;
+            margin-bottom: 12px;
+        }
+        .tcc-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-bottom: 6px; }
+        .tcc-head h3 { font-size: 1.15rem; }
+        .tcc-desc { font-size: var(--text-body); color: var(--text-muted); line-height: 1.5; max-width: 780px; }
+        .tcc-team-grid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 10px;
+            padding-top: 12px;
+            border-top: 1px dashed var(--border);
+        }
+        @media (max-width: 960px) {
+            .tcc-team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 520px) {
+            .tcc-team-grid { grid-template-columns: 1fr; }
+        }
+        .tcc-member {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 10px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        .tcc-member.is-lead {
+            background: var(--pill-bg);
+            border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+        }
+        .tcc-member strong { font-size: 0.85rem; color: var(--text-main); }
+        .tcc-member span { font-size: 0.77rem; line-height: 1.35; color: var(--text-muted); }
+        .tcc-member.is-lead strong { color: var(--accent); }
+
+        .other-projects { margin-top: 24px; }
+        .other-projects-title {
+            font-size: var(--text-kicker);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+        .other-projects-note { font-size: 0.84rem; color: var(--text-muted); margin-bottom: 12px; }
+        .other-projects-note a { color: var(--accent); text-decoration: none; font-weight: 600; }
+        .other-projects-note a:hover { text-decoration: underline; }
+
+        .other-projects-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+            align-items: stretch;
+        }
+        @media (max-width: 960px) {
+            .other-projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 520px) {
+            .other-projects-grid { grid-template-columns: 1fr; }
+        }
+        .mini-proj {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 5px;
+            padding: 13px 14px;
+            border-radius: 10px;
+            background: var(--bg-card);
+            border: 1px solid color-mix(in srgb, var(--brand, var(--accent)) 36%, var(--border));
+            text-decoration: none;
+            color: var(--text-main);
+            height: 100%;
+            min-height: 82px;
+            transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+        }
+        @media (hover: hover) {
+            .mini-proj:hover { transform: translateY(-3px); border-color: var(--brand, var(--accent)); box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08); }
+        }
+        .mini-proj-head { display: flex; align-items: center; gap: 7px; font-size: 0.87rem; font-weight: 700; }
+        .mini-proj-desc { font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; }
 
         .stack-matrix {
             display: grid;
@@ -791,118 +872,6 @@
         }
         @media (max-width: 860px) {
             .stack-matrix { grid-template-columns: 1fr; }
-        }
-        .stack-ai-strip {
-            margin-top: var(--grid-gap);
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: var(--card-radius);
-            padding: var(--card-pad);
-            box-shadow: var(--shadow);
-        }
-        .stack-ai-strip h3 {
-            font-size: var(--text-kicker);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--text-muted);
-            margin-bottom: 12px;
-        }
-        .ai-flow-steps {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 6px;
-            padding-bottom: 14px;
-            margin-bottom: 16px;
-            border-bottom: 1px dashed var(--border);
-        }
-        .ai-step-pill {
-            font-size: 0.78rem;
-            font-weight: 600;
-            padding: 4px 9px;
-            border-radius: 8px;
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            color: var(--text-main);
-            white-space: nowrap;
-        }
-        @media (max-width: 860px) {
-            .ai-step-pill { white-space: normal; }
-            .tech-chips { flex-wrap: wrap; }
-        }
-        .ai-step-arrow {
-            color: var(--text-muted);
-            font-size: 0.8rem;
-        }
-        .ai-spec-list {
-            list-style: none;
-            margin-top: 10px;
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-            font-size: var(--text-body);
-            line-height: 1.48;
-            color: var(--text-muted);
-        }
-        .ai-spec-list strong {
-            color: var(--text-main);
-            font-weight: 600;
-        }
-        .stack-ai-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 0;
-        }
-        .stack-ai-item {
-            padding: 0 18px;
-            border-right: 1px dashed var(--border);
-            display: flex;
-            flex-direction: column;
-        }
-        .stack-ai-item:first-child { padding-left: 0; }
-        .stack-ai-item:last-child { padding-right: 0; border-right: none; }
-        @media (max-width: 860px) {
-            .stack-ai-grid { grid-template-columns: 1fr; }
-            .stack-ai-item {
-                padding: 12px 0;
-                border-right: none;
-                border-bottom: 1px dashed var(--border);
-            }
-            .stack-ai-item:first-child { padding-top: 0; }
-            .stack-ai-item:last-child { padding-bottom: 0; border-bottom: none; }
-        }
-        .ai-governance-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 14px;
-            margin-top: 18px;
-            padding-top: 16px;
-            border-top: 1px dashed var(--border);
-        }
-        .ai-gov-card {
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 14px 16px;
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-            height: 100%;
-        }
-        .ai-gov-card h4 {
-            font-size: var(--text-badge);
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-            color: var(--text-main);
-        }
-        .ai-gov-card p {
-            font-size: var(--text-body);
-            line-height: 1.48;
-            color: var(--text-muted);
-        }
-        @media (max-width: 860px) {
-            .ai-governance-grid { grid-template-columns: 1fr; }
         }
         .stack-box {
             background: var(--bg-card);
@@ -921,30 +890,34 @@
             color: var(--text-muted);
             margin-bottom: 12px;
         }
+        .stack-list { display: flex; flex-direction: column; gap: 12px; }
+        .stack-entry { padding-bottom: 12px; border-bottom: 1px dashed var(--border); }
+        .stack-entry:last-child { padding-bottom: 0; border-bottom: none; }
         .tech-chips { display: flex; flex-wrap: wrap; gap: 8px; }
         .tech-chip {
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            font-size: 0.84rem;
+            font-size: 0.85rem;
             font-weight: 600;
             padding: 6px 12px;
+            min-height: 36px;
             border-radius: 8px;
             background: var(--bg-subtle);
             border: 1px solid var(--border);
             color: var(--text-main);
             text-decoration: none;
+            transition: transform 0.15s ease, border-color 0.15s ease;
         }
         a.tech-chip {
             --brand: var(--accent);
             border-color: color-mix(in srgb, var(--brand) 38%, var(--border));
-            transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
         }
-        a.tech-chip:hover {
-            transform: translateY(-1px);
-            border-color: var(--brand);
-            background: color-mix(in srgb, var(--brand) 14%, var(--bg-subtle));
-        }
+        a.tech-chip:hover { transform: translateY(-2px); border-color: var(--brand); }
+        .stack-usage { margin-top: 6px; font-size: var(--text-body); color: var(--text-muted); line-height: 1.5; }
+        .stack-anchor-row { margin-top: 5px; font-size: 0.8rem; color: var(--text-muted); }
+        .stack-anchor { font-weight: 600; color: var(--accent); text-decoration: none; }
+        .stack-anchor:hover { text-decoration: underline; }
 
         .edu-primary-grid {
             display: grid;
@@ -953,34 +926,14 @@
             align-items: stretch;
             margin-bottom: var(--grid-gap);
         }
-        .edu-primary-grid > .timeline-box {
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-        }
         .edu-secondary-grid {
             display: grid;
             grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
             gap: var(--grid-gap);
             align-items: stretch;
         }
-        .edu-secondary-grid > .timeline-box {
-            display: flex;
-            flex-direction: column;
-            height: 100%;
-        }
-        .edu-side-stack {
-            display: flex;
-            flex-direction: column;
-            gap: var(--grid-gap);
-            height: 100%;
-        }
-        .edu-side-stack > .timeline-box:last-child {
-            flex: 1;
-        }
         @media (max-width: 860px) {
-            .edu-primary-grid { grid-template-columns: 1fr; }
-            .edu-secondary-grid { grid-template-columns: 1fr; }
+            .edu-primary-grid, .edu-secondary-grid { grid-template-columns: 1fr; }
         }
         .timeline-box {
             background: var(--bg-card);
@@ -988,35 +941,18 @@
             border-radius: var(--card-radius);
             padding: var(--card-pad);
             box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
         }
-        .edu-compact-box { padding: var(--card-pad); }
         .timeline-box h3 { font-size: var(--text-card-title); margin-bottom: 12px; }
-        .edu-degree-title {
-            font-size: 1.12rem;
-            font-weight: 700;
-            color: var(--text-main);
-            line-height: 1.3;
-        }
-        .t-item {
-            padding-bottom: 12px;
-            margin-bottom: 12px;
-            border-bottom: 1px dashed var(--border);
-        }
+        .edu-degree-title { font-size: 1.1rem; font-weight: 700; line-height: 1.3; }
+        .edu-side-stack { display: flex; flex-direction: column; gap: var(--grid-gap); height: 100%; }
+        .edu-side-stack > .timeline-box:last-child { flex: 1; }
+        .t-item { padding-bottom: 11px; margin-bottom: 11px; border-bottom: 1px dashed var(--border); }
         .t-item:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: none; }
-        .edu-short-certs {
-            margin-top: 12px;
-            padding-top: 10px;
-            border-top: 1px dashed var(--border);
-        }
-        .edu-short-certs .edu-pillar-label {
-            margin: 0 0 6px;
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-        }
         .t-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-        .t-head strong { font-size: 0.94rem; }
+        .t-head strong { font-size: 0.93rem; }
         .t-badge {
             font-size: var(--text-badge);
             font-weight: 600;
@@ -1025,24 +961,13 @@
             background: var(--pill-bg);
             color: var(--pill-text);
             white-space: nowrap;
-            line-height: 1.35;
         }
         .t-meta { font-size: 0.82rem; color: var(--text-muted); margin: 3px 0 6px; }
         .t-desc { font-size: var(--text-body); color: var(--text-muted); line-height: 1.5; }
-        .edu-pillar-label {
-            font-size: 0.875rem;
-            font-weight: 700;
-            color: var(--text-main);
-            margin: 14px 0 7px;
-        }
-        .edu-tags {
-            list-style: none;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 7px;
-        }
+        .edu-pillar-label { font-size: 0.8rem; font-weight: 700; color: var(--text-main); margin: 12px 0 6px; text-transform: uppercase; letter-spacing: 0.04em; }
+        .edu-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; }
         .edu-tag {
-            font-size: 0.875rem;
+            font-size: 0.83rem;
             line-height: 1.35;
             padding: 4px 10px;
             border-radius: 8px;
@@ -1050,19 +975,6 @@
             border: 1px solid var(--border);
             color: var(--text-main);
         }
-        .edu-tag-upcoming {
-            border-style: dashed;
-            color: var(--text-muted);
-        }
-
-        .extra-courses {
-            margin-top: 14px;
-            padding-top: 12px;
-            border-top: 1px solid var(--border);
-            font-size: 0.8rem;
-            color: var(--text-muted);
-        }
-        .extra-courses strong { color: var(--text-main); }
 
         .exp-list {
             display: grid;
@@ -1070,7 +982,7 @@
             gap: var(--grid-gap);
             align-items: stretch;
         }
-        @media (max-width: 760px) {
+        @media (max-width: 780px) {
             .exp-list { grid-template-columns: 1fr; }
         }
         .exp-card {
@@ -1082,24 +994,23 @@
             display: flex;
             flex-direction: column;
             height: 100%;
+            transition: transform 0.18s ease, border-color 0.18s ease;
+        }
+        @media (hover: hover) {
+            .exp-card:hover { transform: translateY(-2px); border-color: var(--accent); }
         }
         .exp-card h3 { font-size: var(--text-card-title); margin-bottom: 4px; }
-        .exp-card .exp-meta {
+        .exp-meta {
             display: flex;
             justify-content: space-between;
             align-items: center;
             gap: 8px;
             flex-wrap: wrap;
-            font-size: 0.8rem;
+            font-size: 0.81rem;
             color: var(--text-muted);
             margin-bottom: 10px;
         }
-        .exp-card ul {
-            padding-left: 18px;
-            font-size: var(--text-body);
-            line-height: 1.5;
-            color: var(--text-muted);
-        }
+        .exp-card ul { padding-left: 18px; font-size: var(--text-body); line-height: 1.5; color: var(--text-muted); }
         .exp-card li { margin-bottom: 6px; }
 
         .stats-wrap {
@@ -1111,9 +1022,8 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 14px;
+            gap: 12px;
         }
-        .stats-wrap img { max-width: 100%; height: auto; border-radius: 8px; }
         .stats-heading {
             font-size: var(--text-kicker);
             font-weight: 700;
@@ -1123,66 +1033,13 @@
             width: 100%;
             text-align: center;
         }
-        .stats-links {
-            width: 100%;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 10px;
-            padding-top: 8px;
-            border-top: 1px dashed var(--border);
-        }
-        .ai-note {
-            margin-top: 10px;
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            line-height: 1.45;
-        }
-        .stack-list {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-        .stack-entry {
-            padding-bottom: 12px;
-            border-bottom: 1px dashed var(--border);
-        }
-        .stack-entry:last-child {
-            padding-bottom: 0;
-            border-bottom: none;
-        }
-        .stack-usage {
-            margin-top: 6px;
-            font-size: var(--text-body);
-            color: var(--text-muted);
-            line-height: 1.5;
-        }
-        .stack-anchor-row {
-            margin-top: 5px;
-            font-size: 0.78rem;
-            color: var(--text-muted);
-            line-height: 1.4;
-        }
-        .stack-anchor {
-            font-weight: 600;
-            color: var(--accent);
-            text-decoration: none;
-            white-space: nowrap;
-        }
-        .stack-anchor:hover { text-decoration: underline; }
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            *, *::before, *::after {
-                transition-duration: 0.01ms !important;
-                animation-duration: 0.01ms !important;
-            }
-        }
+        .stats-links { width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding-top: 6px; }
 
         .contact-panel {
             background: var(--bg-card);
             border: 1px solid var(--border);
             border-radius: var(--card-radius);
-            padding: var(--card-pad);
+            padding: 24px;
             box-shadow: var(--shadow);
             display: flex;
             justify-content: space-between;
@@ -1190,13 +1047,34 @@
             flex-wrap: wrap;
             gap: var(--grid-gap);
         }
+        .contact-mail { color: var(--accent); font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+        .contact-mail:hover { text-decoration: underline; }
 
-        footer {
-            text-align: center;
-            padding: 24px 0 8px;
-            font-size: 0.84rem;
-            color: var(--text-muted);
+        footer { text-align: center; padding: 24px 0 8px; font-size: 0.84rem; color: var(--text-muted); }
+        footer a { color: var(--text-muted); text-decoration: underline; }
+
+        #back-to-top {
+            position: fixed;
+            bottom: 22px;
+            left: 22px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid var(--border);
+            background: var(--bg-card);
+            color: var(--text-main);
+            box-shadow: var(--shadow);
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(10px);
+            transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+            z-index: 250;
         }
+        #back-to-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
+        #back-to-top:hover { border-color: var(--accent); color: var(--accent); }
 
         .modal-backdrop {
             position: fixed;
@@ -1218,23 +1096,19 @@
             padding: 24px;
             box-shadow: var(--shadow);
         }
-        .modal-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 12px;
-        }
+        .modal-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 12px; }
         .modal-close {
             background: var(--bg-subtle);
             border: 1px solid var(--border);
             color: var(--text-main);
             border-radius: 8px;
-            padding: 4px 10px;
+            min-width: 40px;
+            min-height: 40px;
             cursor: pointer;
             font-weight: 700;
         }
-        .modal-card h4 { font-size: 0.82rem; text-transform: uppercase; color: var(--text-muted); margin: 14px 0 6px; }
-        .modal-card ul { padding-left: 18px; font-size: 0.88rem; color: var(--text-muted); }
+        .modal-card h4 { font-size: 0.8rem; text-transform: uppercase; color: var(--text-muted); margin: 14px 0 6px; }
+        .modal-card ul { padding-left: 18px; font-size: 0.89rem; color: var(--text-muted); }
         .modal-card li { margin-bottom: 6px; }
         .cmd-row {
             display: flex;
@@ -1247,16 +1121,12 @@
             padding: 8px 12px;
             margin-top: 6px;
         }
-        .cmd-box {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.79rem;
-            overflow-x: auto;
-        }
+        .cmd-box { font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; overflow-x: auto; }
 
         .toast {
             position: fixed;
-            bottom: 20px;
-            right: 20px;
+            bottom: 22px;
+            right: 22px;
             background: var(--accent-gradient);
             color: #ffffff;
             padding: 10px 16px;
@@ -1269,9 +1139,16 @@
             z-index: 500;
         }
         .toast.show { opacity: 1; }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+        }
     </style>
 </head>
 <body class="lang-pt">
+
+    <div id="scroll-progress" aria-hidden="true"></div>
 
     <header class="top-nav">
         <div class="nav-inner">
@@ -1279,7 +1156,8 @@
                 <img id="nav-logo" src="images/logo-default.webp" width="38" height="38" decoding="async" fetchpriority="high" alt="Johnathan Pereira">
                 <span>Johnathan Pereira</span>
             </a>
-            <nav class="nav-links">
+            <nav class="nav-links" aria-label="Navegação principal" data-aria-pt="Navegação principal" data-aria-en="Primary navigation">
+                <a href="#ai-system"><span data-lang="pt">Sistema IA</span><span data-lang="en">AI System</span></a>
                 <a href="#projects"><span data-lang="pt">Projetos</span><span data-lang="en">Projects</span></a>
                 <a href="#stack"><span data-lang="pt">Stack</span><span data-lang="en">Stack</span></a>
                 <a href="#education"><span data-lang="pt">Formação</span><span data-lang="en">Education</span></a>
@@ -1287,11 +1165,11 @@
                 <a href="#contact"><span data-lang="pt">Contato</span><span data-lang="en">Contact</span></a>
             </nav>
             <div class="nav-controls">
-                <div class="lang-group">
-                    <button id="btn-pt" class="lang-btn active" onclick="setLanguage('pt')">PT</button>
-                    <button id="btn-en" class="lang-btn" onclick="setLanguage('en')">EN</button>
+                <div class="lang-group" role="group" aria-label="Idioma" data-aria-pt="Idioma" data-aria-en="Language">
+                    <button id="btn-pt" class="lang-btn active" onclick="setLanguage('pt')" aria-pressed="true">PT</button>
+                    <button id="btn-en" class="lang-btn" onclick="setLanguage('en')" aria-pressed="false">EN</button>
                 </div>
-                <button id="theme-btn" class="theme-btn" onclick="toggleTheme()" aria-label="Alternar tema">🌙</button>
+                <button id="theme-btn" class="theme-btn" onclick="toggleTheme()" aria-label="Alternar tema claro ou escuro" data-aria-pt="Alternar tema claro ou escuro" data-aria-en="Toggle light or dark theme">🌙</button>
             </div>
         </div>
     </header>
@@ -1300,18 +1178,19 @@
         <section class="hero-split">
             <div>
                 <div class="live-pill">
-                    <span class="live-dot"></span>
+                    <span class="live-dot" aria-hidden="true"></span>
                     <span data-lang="pt">Desenvolvimento de Software &amp; Automação • Remoto ou Pirassununga/SP e região</span>
                     <span data-lang="en">Software Development &amp; Automation • Remote or Pirassununga/SP Region</span>
                 </div>
                 <h1 class="hero-title">
-                    <span data-lang="pt">Desenvolvimento Back-end, Automação e <span class="gradient-text">Engenharia Assistida por IA</span>.</span>
-                    <span data-lang="en">Back-end Development, Automation &amp; <span class="gradient-text">AI-Assisted Engineering</span>.</span>
+                    <span data-lang="pt">Desenvolvimento <span class="nowrap">Back-end</span>, Automação e <span class="gradient-text">Engenharia Assistida <span class="nowrap">por IA</span></span>.</span>
+                    <span data-lang="en"><span class="nowrap">Back-end</span> Development, Automation &amp; <span class="gradient-text"><span class="nowrap">AI-Assisted</span> Engineering</span>.</span>
                 </h1>
-                <p class="hero-lead" data-lang="pt">Construo CLIs, scripts de automação e aplicações web em Python, PHP/MySQL e JavaScript com suítes <code>unittest</code>, engenharia assistida por IA e publicação própria na Cloudflare.</p>
-                <p class="hero-lead" data-lang="en">I build CLIs, automation scripts, and web apps in Python, PHP/MySQL, and JavaScript with <code>unittest</code> suites, AI-assisted engineering, and self-managed Cloudflare deployment.</p>
+                <p class="hero-lead" data-lang="pt">Construo CLIs, automações e aplicações web em Python, PHP/MySQL e JavaScript com suítes <code>unittest</code>, um sistema pessoal orquestrado com 3 IAs e publicação própria na Cloudflare e Vercel.</p>
+                <p class="hero-lead" data-lang="en">I build CLIs, automations, and web apps in Python, PHP/MySQL, and JavaScript with <code>unittest</code> suites, a personal 3-AI orchestrated workflow, and self-managed Cloudflare and Vercel hosting.</p>
                 <div class="cta-row">
-                    <a class="btn primary" href="#projects"><span data-lang="pt">Ver Projetos ↓</span><span data-lang="en">View Projects ↓</span></a>
+                    <a class="btn primary" href="#ai-system"><span data-lang="pt">Ver Sistema IA ↓</span><span data-lang="en">Explore AI System ↓</span></a>
+                    <a class="btn" href="#projects"><span data-lang="pt">Projetos</span><span data-lang="en">Projects</span></a>
                     <a class="btn" href="https://github.com/JohnathanWellPer" target="_blank" rel="noopener noreferrer">GitHub</a>
                     <a class="btn" href="https://www.linkedin.com/in/johnathanwellper/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     <button class="btn" onclick="copyEmail()"><span data-lang="pt">Copiar E-mail</span><span data-lang="en">Copy Email</span></button>
@@ -1320,10 +1199,10 @@
 
             <aside class="profile-showcase">
                 <div class="profile-cover">
-                    <img id="cover-logo" class="cover-mark" src="images/logo-default.webp" width="62" height="62" decoding="async" fetchpriority="high" alt="Marca Johnathan Pereira">
+                    <img id="cover-logo" class="cover-mark" src="images/logo-default.webp" width="58" height="58" decoding="async" fetchpriority="high" alt="Logo Johnathan Pereira">
                 </div>
                 <div class="profile-body">
-                    <div class="profile-avatar"></div>
+                    <div class="profile-avatar" role="img" aria-label="Foto de perfil de Johnathan Pereira" data-aria-pt="Foto de perfil de Johnathan Pereira" data-aria-en="Profile photo of Johnathan Pereira"></div>
                     <h2>Johnathan Wellington Pereira</h2>
                     <div class="loc">
                         Pirassununga, SP •
@@ -1335,19 +1214,14 @@
                         <span data-lang="en">Focus on Back-end &amp; Automation • Grounded in L1/L2 Support</span>
                     </div>
                     <div class="profile-shortcuts">
-                        <a class="profile-wa" href="https://wa.me/5519999871108" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp (19) 99987-1108">
+                        <a class="profile-wa" href="https://wa.me/5519999871108" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp (19) 99987-1108" data-aria-pt="Conversar no WhatsApp (19) 99987-1108" data-aria-en="Chat on WhatsApp (19) 99987-1108">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                 <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.86 11.86 0 0 0 5.76 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.43zm-8.46 18.33h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.46-4.44 9.9-9.9 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
                             </svg>
                             <span>(19) 99987-1108</span>
                         </a>
-                        <a class="profile-mail" href="mailto:contato@johnathanpereira.com.br" aria-label="Enviar e-mail para contato@johnathanpereira.com.br">
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                            </svg>
-                            <span data-lang="pt">E-mail</span>
-                            <span data-lang="en">Email</span>
+                        <a class="profile-mail" href="mailto:contato@johnathanpereira.com.br" aria-label="Enviar e-mail para contato@johnathanpereira.com.br" data-aria-pt="Enviar e-mail para contato@johnathanpereira.com.br" data-aria-en="Send email to contato@johnathanpereira.com.br">
+                            <span>contato@johnathanpereira.com.br</span>
                         </a>
                     </div>
                     <div class="mini-stats">
@@ -1357,7 +1231,7 @@
                                 <strong><span data-lang="pt">Bacharelado em Tecnologia da Informação</span><span data-lang="en">B.S. in Information Technology</span></strong>
                                 <span class="mini-stat-arrow" aria-hidden="true">↗</span>
                             </span>
-                            <span class="mini-stat-meta">UNIVESP • 2025–2028</span>
+                            <span class="mini-stat-meta"><span data-lang="pt">UNIVESP • 2025 a 2028</span><span data-lang="en">UNIVESP • 2025 - 2028</span></span>
                         </a>
                         <a class="mini-stat" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas" target="_blank" rel="noopener noreferrer" aria-label="Técnico em Desenvolvimento de Sistemas, ETEC (abrir repositório)" data-aria-pt="Técnico em Desenvolvimento de Sistemas, ETEC (abrir repositório)" data-aria-en="Systems Development Technician, ETEC (open repository)">
                             <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Abrir repositório ETEC</span><span data-lang="en">Open ETEC repository</span></span>
@@ -1365,44 +1239,138 @@
                                 <strong><span data-lang="pt">Técnico em Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Technician</span></strong>
                                 <span class="mini-stat-arrow" aria-hidden="true">↗</span>
                             </span>
-                            <span class="mini-stat-meta">ETEC • 2026–2027</span>
+                            <span class="mini-stat-meta"><span data-lang="pt">ETEC • 2026 a 2027</span><span data-lang="en">ETEC • 2026 - 2027</span></span>
                         </a>
-                        <a class="mini-stat" href="https://github.com/JohnathanWellPer" target="_blank" rel="noopener noreferrer" aria-label="20+ Projetos no GitHub (abrir perfil)" data-aria-pt="20+ Projetos no GitHub (abrir perfil)" data-aria-en="20+ Projects on GitHub (open profile)">
+                        <a class="mini-stat" href="https://github.com/JohnathanWellPer" target="_blank" rel="noopener noreferrer" aria-label="20+ Projetos públicos no GitHub (abrir perfil)" data-aria-pt="20+ Projetos públicos no GitHub (abrir perfil)" data-aria-en="20+ Public projects on GitHub (open profile)">
                             <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Abrir perfil GitHub</span><span data-lang="en">Open GitHub profile</span></span>
                             <span class="mini-stat-top">
                                 <strong><span data-lang="pt">20+ Projetos</span><span data-lang="en">20+ Projects</span></strong>
                                 <span class="mini-stat-arrow" aria-hidden="true">↗</span>
                             </span>
-                            <span class="mini-stat-meta"><span data-lang="pt">GitHub • Portfólio e TCC</span><span data-lang="en">GitHub • Portfolio &amp; Capstone</span></span>
+                            <span class="mini-stat-meta"><span data-lang="pt">GitHub • Portfólio, Labs e TCC</span><span data-lang="en">GitHub • Portfolio, Labs &amp; Capstone</span></span>
                         </a>
-                        <a class="mini-stat" href="#education" aria-label="10+ Certificações (ir para formações e certificados)" data-aria-pt="10+ Certificações (ir para formações e certificados)" data-aria-en="10+ Certificates (jump to education and certificates)">
+                        <a class="mini-stat" href="#education" aria-label="10+ Certificações e qualificações (ir para formação)" data-aria-pt="10+ Certificações e qualificações (ir para formação)" data-aria-en="10+ Certificates and qualifications (jump to education)">
                             <span class="mini-stat-tip" aria-hidden="true"><span data-lang="pt">Ir para formações e certificados</span><span data-lang="en">Jump to education &amp; certificates</span></span>
                             <span class="mini-stat-top">
                                 <strong><span data-lang="pt">10+ Certificações</span><span data-lang="en">10+ Certificates</span></strong>
                                 <span class="mini-stat-arrow is-down" aria-hidden="true">↓</span>
                             </span>
-                            <span class="mini-stat-meta"><span data-lang="pt">ETEC, Cloud e IA Generativa</span><span data-lang="en">ETEC, Cloud &amp; Generative AI</span></span>
+                            <span class="mini-stat-meta"><span data-lang="pt">ETEC, Cloud, IA e Cursos</span><span data-lang="en">ETEC, Cloud, AI &amp; Courses</span></span>
                         </a>
                     </div>
                 </div>
             </aside>
         </section>
 
-        <section class="bento-3">
-            <div class="bento-card">
-                <div class="step-num">01 / <span data-lang="pt">ESCOPO &amp; ARQUITETURA</span><span data-lang="en">SCOPE &amp; ARCHITECTURE</span></div>
-                <h3><span data-lang="pt">Decisão Técnica</span><span data-lang="en">Technical Decisions</span></h3>
-                <p><span data-lang="pt">Transformo demandas em especificação, modelagem de dados e critérios de aceite antes de escrever código.</span><span data-lang="en">I translate requirements into specs, data models, and acceptance criteria before writing code.</span></p>
-            </div>
-            <div class="bento-card">
-                <div class="step-num">02 / <span data-lang="pt">ENGENHARIA COM IA</span><span data-lang="en">AI-ASSISTED ENGINEERING</span></div>
-                <h3><span data-lang="pt">Engenharia Assistida por IA</span><span data-lang="en">AI-Assisted Engineering</span></h3>
-                <p><span data-lang="pt">Decomponho requisitos em especificação, contratos de entrada e saída e critérios de aceite; executo código com testes automatizados (<code>unittest</code>), revisão de diff e validação independente antes do deploy.</span><span data-lang="en">I break requirements into specs, input/output contracts, and acceptance criteria; I run assisted implementation with automated tests (<code>unittest</code>), diff review, and independent verification before release.</span></p>
-            </div>
-            <div class="bento-card">
-                <div class="step-num">03 / <span data-lang="pt">ENTREGA &amp; INFRA</span><span data-lang="en">DELIVERY &amp; INFRA</span></div>
-                <h3><span data-lang="pt">Publicação &amp; Rastreabilidade</span><span data-lang="en">Deploy &amp; Traceability</span></h3>
-                <p><span data-lang="pt">Histórico auditável em Conventional Commits, documentação bilíngue e infraestrutura própria com DNSSEC, HTTP/3 e DMARC na Cloudflare.</span><span data-lang="en">Auditable Conventional Commits history, bilingual docs, and self-managed Cloudflare infra with DNSSEC, HTTP/3, and DMARC.</span></p>
+        <section id="ai-system" class="section-block">
+            <div class="ai-flagship">
+                <div class="ai-flagship-head">
+                    <div>
+                        <div class="ai-flagship-kicker">
+                            <span>●</span>
+                            <span data-lang="pt">Projeto Arquitetural Mais Forte • Engenharia Orquestrada</span>
+                            <span data-lang="en">Flagship Architecture • Orchestrated Engineering</span>
+                        </div>
+                        <h2><span data-lang="pt">Sistema Pessoal Orquestrado de Engenharia com IA</span><span data-lang="en">Personal Orchestrated AI Engineering System</span></h2>
+                        <p data-lang="pt">Em vez de usar IA de forma improvisada, opero um fluxo estruturado com três agentes especializados, fonte única versionada em Git, testes automatizados, revisão independente sem autoaprovação e rollback limpo antes de qualquer publicação.</p>
+                        <p data-lang="en">Instead of ad-hoc prompting, I run a structured workflow across three specialized AI agents, a single Git-versioned source of truth, automated tests, independent review without self-approval, and clean rollback before every release.</p>
+                    </div>
+                </div>
+
+                <div class="ai-flow-steps" data-lang="pt">
+                    <span class="ai-step-pill">1. Fonte Única Versionada</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">2. Especificação e Aceite</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">3. Execução + Testes</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">4. Revisão Independente (QA)</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">5. Evidência, Monitoramento e Rollback</span>
+                </div>
+                <div class="ai-flow-steps" data-lang="en">
+                    <span class="ai-step-pill">1. Single Versioned Source</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">2. Spec &amp; Acceptance</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">3. Build + Automated Tests</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">4. Independent QA Review</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">5. Evidence, Monitoring &amp; Rollback</span>
+                </div>
+
+                <div class="ai-trio-grid">
+                    <article class="ai-tool-card" style="--brand:#00B86B">
+                        <div class="tech-chips">
+                            <a class="tech-chip" style="--brand:#00B86B" href="https://antigravity.google/" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#00B86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 20l8-4 8 4Z"/></svg><span>Antigravity</span></a>
+                        </div>
+                        <ul class="ai-tool-list" data-lang="pt">
+                            <li><strong>Papel:</strong> único escritor local de código, testes, documentação e Git.</li>
+                            <li><strong>Entrada:</strong> especificação aprovada, arquivos reais do repositório e critérios de aceite.</li>
+                            <li><strong>Saída:</strong> implementação funcional, <code>unittest</code> e <code>node --check</code> verdes, <code>git show --stat</code> e commits em inglês.</li>
+                            <li><strong>Evidência:</strong> histórico versionado, integridade SHA-256 e reversão exata via <code>git revert</code>.</li>
+                        </ul>
+                        <ul class="ai-tool-list" data-lang="en">
+                            <li><strong>Role:</strong> sole local writer for code, tests, docs, and Git.</li>
+                            <li><strong>Input:</strong> approved spec, real repo files, and acceptance criteria.</li>
+                            <li><strong>Output:</strong> working build, passing <code>unittest</code> and <code>node --check</code>, <code>git show --stat</code>, and English commits.</li>
+                            <li><strong>Evidence:</strong> versioned history, SHA-256 checks, and clean <code>git revert</code> rollback.</li>
+                        </ul>
+                    </article>
+
+                    <article class="ai-tool-card" style="--brand:#8E75B2">
+                        <div class="tech-chips">
+                            <a class="tech-chip" style="--brand:#8E75B2" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Google Gemini</span></a>
+                        </div>
+                        <ul class="ai-tool-list" data-lang="pt">
+                            <li><strong>Papel:</strong> arquitetura, crítica técnica e definição de padrões de governança.</li>
+                            <li><strong>Entrada:</strong> problema real, restrições de ambiente e auditorias de qualidade.</li>
+                            <li><strong>Saída:</strong> trade-offs comparados, checklist de riscos e critérios objetivos de parada.</li>
+                            <li><strong>Evidência:</strong> padrões bilíngues de README, Conventional Commits e separação de papéis.</li>
+                        </ul>
+                        <ul class="ai-tool-list" data-lang="en">
+                            <li><strong>Role:</strong> architecture, technical critique, and governance standards.</li>
+                            <li><strong>Input:</strong> real problem statement, constraints, and quality audits.</li>
+                            <li><strong>Output:</strong> compared trade-offs, risk checklist, and objective stop criteria.</li>
+                            <li><strong>Evidence:</strong> bilingual README standards, Conventional Commits, and role separation.</li>
+                        </ul>
+                    </article>
+
+                    <article class="ai-tool-card" style="--brand:var(--muse-brand)">
+                        <div class="tech-chips">
+                            <a class="tech-chip" style="--brand:var(--muse-brand)" href="https://muse.ai" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="var(--muse-brand)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 18.5V6.5c0-1.2 1.4-1.8 2.3-1L12 12l6.2-6.5c.9-.8 2.3-.2 2.3 1v12"/></svg><span>Muse</span></a>
+                        </div>
+                        <ul class="ai-tool-list" data-lang="pt">
+                            <li><strong>Papel:</strong> coordenação operacional, triagem, auditoria visual e QA independente.</li>
+                            <li><strong>Entrada:</strong> preview local, estado dos fluxos e contrato de entrega.</li>
+                            <li><strong>Saída:</strong> relatório objetivo de inconsistências, testes de responsividade e fila priorizada.</li>
+                            <li><strong>Evidência:</strong> conferência independente em desktop e mobile antes de qualquer publicação.</li>
+                        </ul>
+                        <ul class="ai-tool-list" data-lang="en">
+                            <li><strong>Role:</strong> operational coordination, triage, visual audits, and independent QA.</li>
+                            <li><strong>Input:</strong> local preview, workflow status, and delivery contract.</li>
+                            <li><strong>Output:</strong> objective issue reports, responsive checks, and prioritized action queue.</li>
+                            <li><strong>Evidence:</strong> independent desktop and mobile verification before any release.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="ai-gov-row">
+                    <div class="ai-gov-card">
+                        <h4><span data-lang="pt">Aceite e Testes Reais</span><span data-lang="en">Acceptance &amp; Real Tests</span></h4>
+                        <p data-lang="pt">Nenhuma entrega é dada como pronta apenas por hash de commit: exige diff resumido, testes automatizados verdes e validação em navegador.</p>
+                        <p data-lang="en">No commit hash alone counts as proof: every release requires diff stats, passing automated tests, and browser validation.</p>
+                    </div>
+                    <div class="ai-gov-card">
+                        <h4><span data-lang="pt">Rollback e Monitoramento</span><span data-lang="en">Rollback &amp; Monitoring</span></h4>
+                        <p data-lang="pt">Reversão planejada via <code>git revert</code> (sem reescrever histórico) e auditorias periódicas de saúde, links e conformidade.</p>
+                        <p data-lang="en">Planned rollback via <code>git revert</code> (never rewriting history) plus recurring health, link, and compliance audits.</p>
+                    </div>
+                    <div class="ai-gov-card">
+                        <h4><span data-lang="pt">Fonte Única e Segurança</span><span data-lang="en">Single Source &amp; Security</span></h4>
+                        <p data-lang="pt">Regras, decisões e histórico vivem em uma fonte única versionada em Markdown (Obsidian), com credenciais sempre fora de Git e prompts.</p>
+                        <p data-lang="en">Rules, decisions, and history live in a single Markdown (Obsidian) versioned source, keeping secrets out of Git and prompts.</p>
+                    </div>
+                </div>
+
+                <div class="ai-proof-bar">
+                    <span data-lang="pt"><strong>Prova prática em código:</strong> <code>Policy Logic Verifier</code> (parser formal, 7/7 testes <code>unittest</code>, CLI e higiene automática do README).</span>
+                    <span data-lang="en"><strong>Live code proof:</strong> <code>Policy Logic Verifier</code> (formal parser, 7/7 <code>unittest</code> cases, CLI, and automated README hygiene).</span>
+                    <a class="code-link" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/fundamentos_matematicos_para_computacao/semana_1/policy_logic_verifier" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Abrir código e testes ↗</span><span data-lang="en">Open code &amp; tests ↗</span></a>
+                </div>
             </div>
         </section>
 
@@ -1410,17 +1378,35 @@
             <div class="section-header">
                 <div>
                     <h2><span data-lang="pt">Projetos em Destaque</span><span data-lang="en">Featured Projects</span></h2>
-                    <p><span data-lang="pt">Abra o "Raio-X Técnico" para ver regras aplicadas e comando de execução.</span><span data-lang="en">Open "Tech X-Ray" for applied rules and local run commands.</span></p>
+                    <p><span data-lang="pt">Abra o "Raio-X Técnico" para ver regras aplicadas, testes e comando de execução local.</span><span data-lang="en">Open "Tech X-Ray" for applied rules, tests, and local run commands.</span></p>
                 </div>
                 <div class="filter-bar">
                     <button class="filter-btn active" onclick="filterProjects('all', this)"><span data-lang="pt">Todos (8)</span><span data-lang="en">All (8)</span></button>
-                    <button class="filter-btn" onclick="filterProjects('python', this)">Python (4)</button>
+                    <button class="filter-btn" onclick="filterProjects('python', this)">Python (5)</button>
                     <button class="filter-btn" onclick="filterProjects('php', this)">PHP / MySQL (2)</button>
-                    <button class="filter-btn" onclick="filterProjects('js', this)">JavaScript (2)</button>
+                    <button class="filter-btn" onclick="filterProjects('js', this)">JavaScript (1)</button>
                 </div>
             </div>
 
             <div class="projects-grid">
+                <article class="project-card" data-stack="python">
+                    <div>
+                        <div class="tag-row"><span class="domain-tag"><span data-lang="pt">Lógica &amp; Testes</span><span data-lang="en">Logic &amp; Tests</span></span><span class="origin-tag"><span data-lang="pt">7 testes unittest</span><span data-lang="en">7 unittest cases</span></span></div>
+                        <h3>Policy Logic Verifier</h3>
+                        <p data-lang="pt">Problema: evitar regras de acesso redundantes, condições mortas e brechas lógicas. Decisão: parser recursivo em Python puro para tabelas-verdade, equivalências e quantificadores com contraexemplo automático. Resultado: CLI e 7 testes <code>unittest</code> verdes.</p>
+                        <p data-lang="en">Problem: prevent redundant access rules, dead conditions, and logical gaps. Decision: pure-Python recursive parser for truth tables, equivalences, and quantifiers with automatic counterexamples. Result: CLI with 7 passing <code>unittest</code> cases.</p>
+                        <div class="stack-pills">
+                            <a class="stack-pill tech-link" style="--brand:#3776AB" href="https://docs.python.org/3/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/python/3776AB" alt="" onerror="this.style.display='none'"><span>Python</span></a>
+                            <a class="stack-pill tech-link" style="--brand:#00B86B" href="https://docs.python.org/3/library/unittest.html" target="_blank" rel="noopener noreferrer"><span class="brand-dot"></span><span>unittest</span></a>
+                            <span class="stack-pill">CLI</span>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="xray-btn" onclick="openXray('policy')"><span data-lang="pt">Raio-X Técnico</span><span data-lang="en">Tech X-Ray</span></button>
+                        <a class="code-link" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/fundamentos_matematicos_para_computacao/semana_1/policy_logic_verifier" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Código no GitHub ↗</span><span data-lang="en">GitHub Code ↗</span></a>
+                    </div>
+                </article>
+
                 <article class="project-card" data-stack="python">
                     <div>
                         <div class="tag-row"><span class="domain-tag"><span data-lang="pt">POO &amp; Testes</span><span data-lang="en">OOP &amp; Tests</span></span><span class="origin-tag"><span data-lang="pt">6 testes unittest</span><span data-lang="en">6 unittest cases</span></span></div>
@@ -1513,117 +1499,126 @@
 
                 <article class="project-card" data-stack="python">
                     <div>
-                        <div class="tag-row"><span class="domain-tag"><span data-lang="pt">Suporte &amp; Lógica</span><span data-lang="en">Support</span></span><span class="origin-tag"><span data-lang="pt">CLI • Triagem</span><span data-lang="en">CLI • Triage</span></span></div>
-                        <h3>Diagnostic CLI</h3>
-                        <p data-lang="pt">Problema: padronizar triagem inicial de falhas em TI. Decisão: árvore de decisão determinística com normalização de entradas em Python. Resultado: fluxo guiado para hardware, rede e sistema operacional.</p>
-                        <p data-lang="en">Problem: standardize initial IT fault triage. Decision: deterministic Python decision tree with input normalization. Result: guided troubleshooting across hardware, network, and OS.</p>
+                        <div class="tag-row"><span class="domain-tag"><span data-lang="pt">Triagem &amp; QA</span><span data-lang="en">Triage &amp; QA</span></span><span class="origin-tag"><span data-lang="pt">4 testes unittest</span><span data-lang="en">4 unittest cases</span></span></div>
+                        <h3>Abstraction Layer Auditor</h3>
+                        <p data-lang="pt">Problema: investigar falhas na camada errada (ex.: culpar código por travamento de disco). Decisão: classificador determinístico nas 6 camadas da computação. Resultado: 4 testes <code>unittest</code> e saída terminal/JSON.</p>
+                        <p data-lang="en">Problem: debugging faults at the wrong layer (e.g., blaming app code for disk locks). Decision: deterministic classifier across the 6 computing layers. Result: 4 passing <code>unittest</code> cases and terminal/JSON output.</p>
                         <div class="stack-pills">
                             <a class="stack-pill tech-link" style="--brand:#3776AB" href="https://docs.python.org/3/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Python</span></a>
-                            <span class="stack-pill">CLI</span>
-                            <span class="stack-pill">Troubleshooting</span>
+                            <a class="stack-pill tech-link" style="--brand:#00B86B" href="https://docs.python.org/3/library/unittest.html" target="_blank" rel="noopener noreferrer"><span class="brand-dot"></span><span>unittest</span></a>
+                            <span class="stack-pill">JSON</span>
                         </div>
                     </div>
                     <div class="card-actions">
-                        <button class="xray-btn" onclick="openXray('diag')"><span data-lang="pt">Raio-X Técnico</span><span data-lang="en">Tech X-Ray</span></button>
-                        <a class="code-link" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/algoritmos_e_programacao_de_computadores_1/semana_1/diagnostic_cli" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Código no GitHub ↗</span><span data-lang="en">GitHub Code ↗</span></a>
+                        <button class="xray-btn" onclick="openXray('abstraction')"><span data-lang="pt">Raio-X Técnico</span><span data-lang="en">Tech X-Ray</span></button>
+                        <a class="code-link" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/introducao_a_conceitos_de_computacao/semana_1/abstraction_layer_auditor" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Código no GitHub ↗</span><span data-lang="en">GitHub Code ↗</span></a>
                     </div>
                 </article>
 
                 <article class="project-card" data-stack="python">
                     <div>
-                        <div class="tag-row"><span class="domain-tag"><span data-lang="pt">Redes</span><span data-lang="en">Networking</span></span><span class="origin-tag"><span data-lang="pt">4 Camadas TCP/IP</span><span data-lang="en">4-Layer TCP/IP</span></span></div>
-                        <h3>TCP/IP Encapsulator</h3>
-                        <p data-lang="pt">Problema: visualizar cada etapa do tráfego na pilha TCP/IP. Decisão: simulador CLI em Python que empilha e remove cabeçalhos HTTP, TCP, IP e Frame. Resultado: inspeção determinística de encapsulamento e desmultiplexagem.</p>
-                        <p data-lang="en">Problem: inspect each step along the TCP/IP stack. Decision: Python CLI simulator wrapping and stripping HTTP, TCP, IP, and Frame headers. Result: deterministic encapsulation and demultiplexing trace.</p>
+                        <div class="tag-row"><span class="domain-tag"><span data-lang="pt">Integridade</span><span data-lang="en">Integrity</span></span><span class="origin-tag"><span data-lang="pt">4 testes unittest</span><span data-lang="en">4 unittest cases</span></span></div>
+                        <h3>Aliasing Guard</h3>
+                        <p data-lang="pt">Problema: mutação acidental de listas e dicionários por referência compartilhada. Decisão: travas de cópia defensiva e validação de identidade de objeto. Resultado: 4 testes <code>unittest</code> garantindo isolamento de estado.</p>
+                        <p data-lang="en">Problem: accidental mutation of lists and dicts via shared references. Decision: defensive copy guardrails and object-identity assertions. Result: 4 passing <code>unittest</code> cases confirming state isolation.</p>
                         <div class="stack-pills">
                             <a class="stack-pill tech-link" style="--brand:#3776AB" href="https://docs.python.org/3/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Python</span></a>
-                            <span class="stack-pill">TCP/IP</span>
-                            <span class="stack-pill">CLI</span>
+                            <a class="stack-pill tech-link" style="--brand:#00B86B" href="https://docs.python.org/3/library/unittest.html" target="_blank" rel="noopener noreferrer"><span class="brand-dot"></span><span>unittest</span></a>
+                            <span class="stack-pill"><span data-lang="pt">Mutabilidade</span><span data-lang="en">Mutability</span></span>
                         </div>
                     </div>
                     <div class="card-actions">
-                        <button class="xray-btn" onclick="openXray('tcp')"><span data-lang="pt">Raio-X Técnico</span><span data-lang="en">Tech X-Ray</span></button>
-                        <a class="code-link" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/fundamentos_de_internet_e_web/semana_1/tcp_ip_encapsulator" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Código no GitHub ↗</span><span data-lang="en">GitHub Code ↗</span></a>
-                    </div>
-                </article>
-
-                <article class="project-card" data-stack="js">
-                    <div>
-                        <div class="tag-row"><span class="domain-tag"><span data-lang="pt">Frontend &amp; IA</span><span data-lang="en">Frontend &amp; AI</span></span><span class="origin-tag">SPA • Prompt Builder</span></div>
-                        <h3>PromptCraft Pro</h3>
-                        <p data-lang="pt">Problema: evitar prompts vagos e respostas inconsistentes de LLMs. Decisão: SPA em JS puro que exige Persona, Objetivo, Contexto e Formato antes de gerar saída. Resultado: padronização reutilizável de briefings técnicos para IA.</p>
-                        <p data-lang="en">Problem: eliminate vague prompts and inconsistent LLM outputs. Decision: Vanilla JS SPA requiring Persona, Objective, Context, and Format before generation. Result: reusable template for structured AI briefings.</p>
-                        <div class="stack-pills">
-                            <a class="stack-pill tech-link" style="--brand:#E34F26" href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/html5/E34F26" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>HTML5</span></a>
-                            <a class="stack-pill tech-link" style="--brand:#1572B6" href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="#1572B6" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg><span>CSS3</span></a>
-                            <a class="stack-pill tech-link" style="--brand:#EAB308" href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>JavaScript</span></a>
-                        </div>
-                    </div>
-                    <div class="card-actions">
-                        <button class="xray-btn" onclick="openXray('prompt')"><span data-lang="pt">Raio-X Técnico</span><span data-lang="en">Tech X-Ray</span></button>
-                        <a class="code-link" href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud/tree/main/prompt_craft" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Código no GitHub ↗</span><span data-lang="en">GitHub Code ↗</span></a>
+                        <button class="xray-btn" onclick="openXray('aliasing')"><span data-lang="pt">Raio-X Técnico</span><span data-lang="en">Tech X-Ray</span></button>
+                        <a class="code-link" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/algoritmos_e_programacao_de_computadores_2/semana_1/aliasing_guard" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Código no GitHub ↗</span><span data-lang="en">GitHub Code ↗</span></a>
                     </div>
                 </article>
             </div>
 
             <article class="tcc-spotlight">
-                <div class="tcc-spotlight-body">
-                    <div class="tcc-spotlight-head">
-                        <h3>Diário de Humor</h3>
-                        <span class="t-badge"><span data-lang="pt">TCC em Equipe • ETEC DS</span><span data-lang="en">Team Capstone • ETEC DS</span></span>
+                <div class="tcc-top">
+                    <div>
+                        <div class="tcc-head">
+                            <h3>Diário de Humor</h3>
+                            <span class="t-badge"><span data-lang="pt">TCC em Equipe • ETEC DS • Grupo 05</span><span data-lang="en">Team Capstone • ETEC DS • Group 05</span></span>
+                        </div>
+                        <p class="tcc-desc" data-lang="pt">Aplicação web responsiva de registro diário de humor (ODS 3), com login, tags, dashboard, apoio CVV/SUS e exportação PDF. Minha atuação lidera produto, organização técnica e testes.</p>
+                        <p class="tcc-desc" data-lang="en">Responsive mood-journal web app (SDG 3) with authentication, tags, dashboard, support links, and PDF export. My role leads product ownership, technical organization, and testing.</p>
                     </div>
-                    <p class="tcc-spotlight-desc" data-lang="pt">Aplicação web responsiva de registro diário de humor (ODS 3) em equipe de 5 integrantes. Entregas conduzidas: Product Ownership, especificação de RF/RNF, histórias de usuário (US01 a US06), modelagem, organização DevOps e testes em PHP.</p>
-                    <p class="tcc-spotlight-desc" data-lang="en">Responsive mood-journal web application (SDG 3) in a 5-member team. Deliverables: Product Ownership, FR/NFR specification, user stories (US01 to US06), modeling, DevOps organization, and PHP tests.</p>
-                </div>
-                <div class="tcc-spotlight-action">
                     <a class="code-link" href="https://github.com/ARTHURGOP3/DIARIO-DE-HUMOR" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Ver repositório do TCC ↗</span><span data-lang="en">View Capstone Repo ↗</span></a>
+                </div>
+                <div class="tcc-team-grid">
+                    <div class="tcc-member is-lead">
+                        <strong>Johnathan Pereira ★</strong>
+                        <span data-lang="pt">Product Owner (PO), DevOps e testes em PHP</span>
+                        <span data-lang="en">Product Owner (PO), DevOps &amp; PHP tests</span>
+                    </div>
+                    <div class="tcc-member">
+                        <strong>Arthur</strong>
+                        <span data-lang="pt">Scrum Master, back-end e repo</span>
+                        <span data-lang="en">Scrum Master, back-end &amp; repo</span>
+                    </div>
+                    <div class="tcc-member">
+                        <strong>Eduardo</strong>
+                        <span data-lang="pt">Desenvolvimento back-end</span>
+                        <span data-lang="en">Back-end development</span>
+                    </div>
+                    <div class="tcc-member">
+                        <strong>Isabelly</strong>
+                        <span data-lang="pt">Design e front-end</span>
+                        <span data-lang="en">Design &amp; front-end</span>
+                    </div>
+                    <div class="tcc-member">
+                        <strong>Adrielle</strong>
+                        <span data-lang="pt">UI/UX e experiência</span>
+                        <span data-lang="en">UI/UX &amp; experience</span>
+                    </div>
                 </div>
             </article>
 
             <div class="other-projects">
                 <div class="other-projects-title"><span data-lang="pt">Outros projetos no GitHub</span><span data-lang="en">Other GitHub projects</span></div>
-                <p class="other-projects-note" data-lang="pt">Seleção curada por relevância técnica. O acervo completo está nos repositórios da <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao" target="_blank" rel="noopener noreferrer">UNIVESP</a>, <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas" target="_blank" rel="noopener noreferrer">ETEC</a>, <a href="https://github.com/ARTHURGOP3/DIARIO-DE-HUMOR" target="_blank" rel="noopener noreferrer">TCC (Diário de Humor)</a> (coautoria) e <a href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud" target="_blank" rel="noopener noreferrer">SENAI</a>.</p>
-                <p class="other-projects-note" data-lang="en">Curated selection by technical relevance. The complete catalog is available across <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao" target="_blank" rel="noopener noreferrer">UNIVESP</a>, <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas" target="_blank" rel="noopener noreferrer">ETEC</a>, <a href="https://github.com/ARTHURGOP3/DIARIO-DE-HUMOR" target="_blank" rel="noopener noreferrer">TCC (Diário de Humor)</a> (co-authored), and <a href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud" target="_blank" rel="noopener noreferrer">SENAI</a>.</p>
+                <p class="other-projects-note" data-lang="pt">Seleção curada. Acervo completo nos repositórios da <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao" target="_blank" rel="noopener noreferrer">UNIVESP</a>, <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas" target="_blank" rel="noopener noreferrer">ETEC</a>, <a href="https://github.com/ARTHURGOP3/DIARIO-DE-HUMOR" target="_blank" rel="noopener noreferrer">TCC (Diário de Humor)</a> e <a href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud" target="_blank" rel="noopener noreferrer">SENAI</a>.</p>
+                <p class="other-projects-note" data-lang="en">Curated selection. Complete catalog across <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao" target="_blank" rel="noopener noreferrer">UNIVESP</a>, <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas" target="_blank" rel="noopener noreferrer">ETEC</a>, <a href="https://github.com/ARTHURGOP3/DIARIO-DE-HUMOR" target="_blank" rel="noopener noreferrer">Capstone (Diário de Humor)</a>, and <a href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud" target="_blank" rel="noopener noreferrer">SENAI</a>.</p>
                 <div class="other-projects-grid">
-                    <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/algoritmos_e_programacao_de_computadores_2/semana_1/aliasing_guard" target="_blank" rel="noopener noreferrer">
-                        <span class="mini-proj-head"><span class="brand-dot"></span><span>Aliasing Guard</span></span>
-                        <span class="mini-proj-desc" data-lang="pt">Python • Travas de mutabilidade com 4 testes unittest.</span>
-                        <span class="mini-proj-desc" data-lang="en">Python • Mutability guardrails with 4 unittest cases.</span>
+                    <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/algoritmos_e_programacao_de_computadores_1/semana_1/diagnostic_cli" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-proj-head"><span class="brand-dot"></span><span>Diagnostic CLI</span></span>
+                        <span class="mini-proj-desc" data-lang="pt">Python • Árvore de decisão para triagem de TI.</span>
+                        <span class="mini-proj-desc" data-lang="en">Python • Decision tree for IT fault triage.</span>
                     </a>
-                    <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/fundamentos_matematicos_para_computacao/semana_1/truth_table_classifier" target="_blank" rel="noopener noreferrer">
-                        <span class="mini-proj-head"><span class="brand-dot"></span><span>Truth Table Classifier</span></span>
-                        <span class="mini-proj-desc" data-lang="pt">Python • Classificador lógico (tautologia, contradição, contingência).</span>
-                        <span class="mini-proj-desc" data-lang="en">Python • Propositional logic table classifier CLI.</span>
+                    <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/fundamentos_de_internet_e_web/semana_1/tcp_ip_encapsulator" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-proj-head"><span class="brand-dot"></span><span>TCP/IP Encapsulator</span></span>
+                        <span class="mini-proj-desc" data-lang="pt">Python • Simulador CLI das 4 camadas TCP/IP.</span>
+                        <span class="mini-proj-desc" data-lang="en">Python • 4-layer TCP/IP stack CLI simulator.</span>
+                    </a>
+                    <a class="mini-proj" style="--brand:#EAB308" href="https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud/tree/main/prompt_craft" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-proj-head"><span class="brand-dot"></span><span>PromptCraft Pro</span></span>
+                        <span class="mini-proj-desc" data-lang="pt">JavaScript • Construtor estruturado de prompts.</span>
+                        <span class="mini-proj-desc" data-lang="en">JavaScript • Structured AI prompt builder.</span>
                     </a>
                     <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/calculo_1/semana_1/margin_boundary_optimizer" target="_blank" rel="noopener noreferrer">
                         <span class="mini-proj-head"><span class="brand-dot"></span><span>Margin Boundary Optimizer</span></span>
-                        <span class="mini-proj-desc" data-lang="pt">Python + NumPy • Auditor de precificação e fronteira de domínio.</span>
-                        <span class="mini-proj-desc" data-lang="en">Python + NumPy • Pricing optimization &amp; domain boundary auditor.</span>
-                    </a>
-                    <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/introducao_a_conceitos_de_computacao/semana_1/abstraction_layer_auditor" target="_blank" rel="noopener noreferrer">
-                        <span class="mini-proj-head"><span class="brand-dot"></span><span>Abstraction Layer Auditor</span></span>
-                        <span class="mini-proj-desc" data-lang="pt">Python • Triagem de incidentes nas 6 camadas da computação.</span>
-                        <span class="mini-proj-desc" data-lang="en">Python • Six-layer computing incident triage auditor.</span>
+                        <span class="mini-proj-desc" data-lang="pt">Python + NumPy • Auditor de precificação.</span>
+                        <span class="mini-proj-desc" data-lang="en">Python + NumPy • Pricing boundary auditor.</span>
                     </a>
                     <a class="mini-proj" style="--brand:#3776AB" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_1/leitura_e_producao_de_textos/semana_1/text_democratizer_nlp_readability_analyzer" target="_blank" rel="noopener noreferrer">
                         <span class="mini-proj-head"><span class="brand-dot"></span><span>Text Democratizer NLP</span></span>
-                        <span class="mini-proj-desc" data-lang="pt">Python • Análise de legibilidade Flesch em português.</span>
-                        <span class="mini-proj-desc" data-lang="en">Python • Portuguese Flesch readability analyzer CLI.</span>
+                        <span class="mini-proj-desc" data-lang="pt">Python • Legibilidade Flesch em português.</span>
+                        <span class="mini-proj-desc" data-lang="en">Python • Portuguese Flesch readability CLI.</span>
                     </a>
                     <a class="mini-proj" style="--brand:#777BB4" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_2/ingles_instrumental/agenda_1/corporate_mailer" target="_blank" rel="noopener noreferrer">
                         <span class="mini-proj-head"><span class="brand-dot"></span><span>Corporate Mailer</span></span>
-                        <span class="mini-proj-desc" data-lang="pt">PHP • Gerador bilíngue de e-mails com escape seguro.</span>
-                        <span class="mini-proj-desc" data-lang="en">PHP • Bilingual email composer with safe escaping.</span>
+                        <span class="mini-proj-desc" data-lang="pt">PHP • E-mails bilíngues com escape seguro.</span>
+                        <span class="mini-proj-desc" data-lang="en">PHP • Bilingual mailer with safe escaping.</span>
                     </a>
                     <a class="mini-proj" style="--brand:#EAB308" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_1/desenvolvimento_de_sistemas_1/agenda_1/logical_inventory_control_system" target="_blank" rel="noopener noreferrer">
                         <span class="mini-proj-head"><span class="brand-dot"></span><span>Logical Inventory Control</span></span>
-                        <span class="mini-proj-desc" data-lang="pt">JavaScript • Travas de saldo negativo em estoque.</span>
-                        <span class="mini-proj-desc" data-lang="en">JavaScript • Real-time negative stock guardrails.</span>
+                        <span class="mini-proj-desc" data-lang="pt">JavaScript • Travas de saldo negativo.</span>
+                        <span class="mini-proj-desc" data-lang="en">JavaScript • Negative stock guardrails.</span>
                     </a>
                     <a class="mini-proj" style="--brand:#64748B" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_2/planejamento_do_trabalho_de_conclusao_de_curso/agenda_1/techrecycle_vision" target="_blank" rel="noopener noreferrer">
                         <span class="mini-proj-head"><span class="brand-dot"></span><span>TechRecycle Vision</span></span>
-                        <span class="mini-proj-desc" data-lang="pt">Documento de Visão • Especificação de MVP de logística reversa.</span>
-                        <span class="mini-proj-desc" data-lang="en">Vision Spec • Reverse-logistics MVP specification.</span>
+                        <span class="mini-proj-desc" data-lang="pt">Visão • Especificação de logística reversa.</span>
+                        <span class="mini-proj-desc" data-lang="en">Spec • Reverse-logistics MVP vision.</span>
                     </a>
                 </div>
             </div>
@@ -1633,7 +1628,7 @@
             <div class="section-header">
                 <div>
                     <h2><span data-lang="pt">Stack Técnica Curada</span><span data-lang="en">Curated Tech Stack</span></h2>
-                    <p><span data-lang="pt">Ferramentas usadas no desenvolvimento, automação, testes locais e infraestrutura publicada.</span><span data-lang="en">Tools used across software development, automation, local testing, and live infrastructure.</span></p>
+                    <p><span data-lang="pt">Ferramentas com uso real em projetos públicos, automação e infraestrutura publicada.</span><span data-lang="en">Tools with real usage across public projects, automation, and live infrastructure.</span></p>
                 </div>
             </div>
             <div class="stack-matrix">
@@ -1644,9 +1639,9 @@
                             <div class="tech-chips">
                                 <a class="tech-chip" style="--brand:#3776AB" href="https://docs.python.org/3/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Python</span></a>
                             </div>
-                            <p class="stack-usage" data-lang="pt">CLIs de automação, triagem, anonimização LGPD em CSV, regex, OOP e suítes <code>unittest</code>.</p>
-                            <p class="stack-usage" data-lang="en">Automation CLIs, triage, CSV LGPD anonymization, regex, OOP, and <code>unittest</code> suites.</p>
-                            <p class="stack-anchor-row"><span data-lang="pt">Provas:</span><span data-lang="en">Proofs:</span> <a class="stack-anchor" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_3/programacao_orientada_a_objetos/semana_1/lab_equipment_borrower" target="_blank" rel="noopener noreferrer">Lab Equipment Borrower ↗</a> • <a class="stack-anchor" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_1/etica_cidadania_e_sociedade/semana_1/lgpd_data_anonymizer" target="_blank" rel="noopener noreferrer">LGPD Anonymizer ↗</a></p>
+                            <p class="stack-usage" data-lang="pt">CLIs, lógica formal, anonimização LGPD em CSV, POO e suítes <code>unittest</code>.</p>
+                            <p class="stack-usage" data-lang="en">CLIs, formal logic, CSV LGPD anonymization, OOP, and <code>unittest</code> suites.</p>
+                            <p class="stack-anchor-row"><span data-lang="pt">Provas:</span><span data-lang="en">Proofs:</span> <a class="stack-anchor" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/fundamentos_matematicos_para_computacao/semana_1/policy_logic_verifier" target="_blank" rel="noopener noreferrer">Policy Logic Verifier ↗</a> • <a class="stack-anchor" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_3/programacao_orientada_a_objetos/semana_1/lab_equipment_borrower" target="_blank" rel="noopener noreferrer">Lab Equipment Borrower ↗</a></p>
                         </div>
                         <div class="stack-entry">
                             <div class="tech-chips">
@@ -1654,8 +1649,8 @@
                                 <a class="tech-chip" style="--brand:#4479A1" href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/mysql/4479A1" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>SQL / MySQL (XAMPP)</span></a>
                                 <a class="tech-chip" style="--brand:#D22128" href="https://httpd.apache.org/docs/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/apache/D22128" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Apache</span></a>
                             </div>
-                            <p class="stack-usage" data-lang="pt">Back-end PHP em Apache/XAMPP, modelagem relacional, DDL automatizado e escape XSS em formulários POST.</p>
-                            <p class="stack-usage" data-lang="en">PHP back-end on Apache/XAMPP, relational modeling, automated DDL, and XSS escaping on POST forms.</p>
+                            <p class="stack-usage" data-lang="pt">Back-end PHP em ambiente local Apache/XAMPP, modelagem relacional, DDL automatizado e escape XSS em formulários POST.</p>
+                            <p class="stack-usage" data-lang="en">PHP back-end on local Apache/XAMPP, relational modeling, automated DDL, and XSS escaping on POST forms.</p>
                             <p class="stack-anchor-row"><span data-lang="pt">Provas:</span><span data-lang="en">Proofs:</span> <a class="stack-anchor" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_2/tecnologia_da_informacao_2/agenda_1/db_setup_wizard" target="_blank" rel="noopener noreferrer">DB Setup Wizard ↗</a> • <a class="stack-anchor" href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_2/desenvolvimento_de_sistemas_2/agenda_1/corporate_badge_generator" target="_blank" rel="noopener noreferrer">Badge Generator ↗</a></p>
                         </div>
                         <div class="stack-entry">
@@ -1664,23 +1659,21 @@
                                 <a class="tech-chip" style="--brand:#1572B6" href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="#1572B6" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg><span>CSS3</span></a>
                                 <a class="tech-chip" style="--brand:#EAB308" href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>JavaScript</span></a>
                             </div>
-                            <p class="stack-usage" data-lang="pt">Interfaces responsivas com temas claro/escuro, validação no navegador e consumo assíncrono de APIs REST via <code>fetch()</code>.</p>
-                            <p class="stack-usage" data-lang="en">Responsive interfaces with light/dark themes, browser verification, and async REST API consumption via <code>fetch()</code>.</p>
-                            <p class="stack-anchor-row"><span data-lang="pt">Provas:</span><span data-lang="en">Proofs:</span> <a class="stack-anchor" href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_1/ingles_-equivalente_ao_sia001_ingles_academico-/semana_1/lexicore_dictionary" target="_blank" rel="noopener noreferrer">LexiCore Dictionary ↗</a> • <a class="stack-anchor" href="https://github.com/JohnathanWellPer/johnathanpereira.com.br" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Este portfólio ↗</span><span data-lang="en">This portfolio ↗</span></a></p>
+                            <p class="stack-usage" data-lang="pt">Interfaces responsivas bilíngues, temas claro/escuro, acessibilidade e consumo assíncrono de APIs REST via <code>fetch()</code>.</p>
+                            <p class="stack-usage" data-lang="en">Responsive bilingual interfaces, light/dark themes, accessibility, and async REST API calls via <code>fetch()</code>.</p>
                         </div>
                     </div>
                 </div>
                 <div class="stack-box">
-                    <h3><span data-lang="pt">Infraestrutura, Automação &amp; Versionamento</span><span data-lang="en">Infrastructure, Automation &amp; Version Control</span></h3>
+                    <h3><span data-lang="pt">Cloud, Versionamento &amp; Terminal</span><span data-lang="en">Cloud, Version Control &amp; Terminal</span></h3>
                     <div class="stack-list">
                         <div class="stack-entry">
                             <div class="tech-chips">
                                 <a class="tech-chip" style="--brand:#F38020" href="https://developers.cloudflare.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/cloudflare/F38020" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Cloudflare</span></a>
                                 <a class="tech-chip" style="--brand:#64748B" data-dark-invert="true" href="https://vercel.com/docs" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/vercel/000000" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Vercel</span></a>
                             </div>
-                            <p class="stack-usage" data-lang="pt">Publicação ponta a ponta: DNSSEC, cache longo, HTTP/3, headers de segurança, e-mail com DMARC em domínio próprio e instância de métricas na Vercel.</p>
-                            <p class="stack-usage" data-lang="en">End-to-end hosting: DNSSEC, long-lived caching, HTTP/3, security headers, DMARC-backed domain email, and GitHub stats instance on Vercel.</p>
-                            <p class="stack-anchor-row"><span data-lang="pt">Prova:</span><span data-lang="en">Proof:</span> <a class="stack-anchor" href="https://johnathanpereira.com.br/" target="_blank" rel="noopener noreferrer">johnathanpereira.com.br ↗</a></p>
+                            <p class="stack-usage" data-lang="pt">Publicação ponta a ponta: DNSSEC, cache longo, HTTP/3, headers de segurança, DMARC em domínio próprio (Cloudflare) e instância própria de métricas GitHub (Vercel).</p>
+                            <p class="stack-usage" data-lang="en">End-to-end hosting: DNSSEC, long caching, HTTP/3, security headers, DMARC domain email (Cloudflare), and self-hosted GitHub stats instance (Vercel).</p>
                         </div>
                         <div class="stack-entry">
                             <div class="tech-chips">
@@ -1688,9 +1681,8 @@
                                 <a class="tech-chip" style="--brand:#64748B" data-dark-invert="true" href="https://docs.github.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/github/181717" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>GitHub</span></a>
                                 <a class="tech-chip" style="--brand:#64748B" data-dark-invert="true" href="https://cli.github.com/manual/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/github/181717" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>GitHub CLI</span></a>
                             </div>
-                            <p class="stack-usage" data-lang="pt">Histórico auditável com Conventional Commits, automação via <code>gh</code> e documentação bilíngue em mais de 20 projetos públicos.</p>
-                            <p class="stack-usage" data-lang="en">Auditable Conventional Commits history, <code>gh</code> CLI automation, and bilingual docs across 20+ public projects.</p>
-                            <p class="stack-anchor-row"><span data-lang="pt">Prova:</span><span data-lang="en">Proof:</span> <a class="stack-anchor" href="https://github.com/JohnathanWellPer" target="_blank" rel="noopener noreferrer"><span data-lang="pt">Perfil GitHub ↗</span><span data-lang="en">GitHub Profile ↗</span></a></p>
+                            <p class="stack-usage" data-lang="pt">Histórico auditável em Conventional Commits, documentação bilíngue e automação via <code>gh</code> em 20+ projetos públicos.</p>
+                            <p class="stack-usage" data-lang="en">Auditable Conventional Commits history, bilingual docs, and <code>gh</code> CLI automation across 20+ public projects.</p>
                         </div>
                         <div class="stack-entry">
                             <div class="tech-chips">
@@ -1698,96 +1690,9 @@
                                 <a class="tech-chip" style="--brand:#5391FE" href="https://learn.microsoft.com/powershell/" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="#5391FE" aria-hidden="true"><path d="M2.5 3.5h19a1.5 1.5 0 0 1 1.46 1.85l-3.1 13.3A1.5 1.5 0 0 1 18.4 19.8H2.5A1.5 1.5 0 0 1 1.04 17.95l3.1-13.3A1.5 1.5 0 0 1 2.5 3.5zm5.2 4.6a1 1 0 0 0-.65 1.76l4.05 3.44-4.78 2.86a1 1 0 1 0 1.02 1.72l6.1-3.65a1 1 0 0 0 .12-1.64l-5.2-4.4a1 1 0 0 0-.66-.09zm5.9 8.7h4.2a1 1 0 1 0 0-2h-4.2a1 1 0 1 0 0 2z"/></svg><span>PowerShell</span></a>
                                 <a class="tech-chip" style="--brand:#4EAA25" href="https://www.gnu.org/software/bash/manual/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Bash</span></a>
                             </div>
-                            <p class="stack-usage" data-lang="pt">Scripts de automação, diagnóstico local, execução isolada de testes e operação via linha de comando.</p>
-                            <p class="stack-usage" data-lang="en">Automation scripts, local diagnostics, isolated test runs, and command-line operations.</p>
+                            <p class="stack-usage" data-lang="pt">Scripts de automação, diagnóstico local, validação por hash SHA-256 e execução isolada de testes.</p>
+                            <p class="stack-usage" data-lang="en">Automation scripts, local diagnostics, SHA-256 integrity checks, and isolated test runs.</p>
                         </div>
-                    </div>
-                </div>
-            </div>
-            <div class="stack-ai-strip">
-                <h3><span data-lang="pt">Engenharia Assistida por IA • Fluxo Técnico</span><span data-lang="en">AI-Assisted Engineering • Technical Workflow</span></h3>
-                <div class="ai-flow-steps" data-lang="pt">
-                    <span class="ai-step-pill">1. Especificação e aceite</span><span class="ai-step-arrow">→</span>
-                    <span class="ai-step-pill">2. Contratos e restrições</span><span class="ai-step-arrow">→</span>
-                    <span class="ai-step-pill">3. Implementação e testes</span><span class="ai-step-arrow">→</span>
-                    <span class="ai-step-pill">4. Revisão de diff e QA</span><span class="ai-step-arrow">→</span>
-                    <span class="ai-step-pill">5. Versionamento e release</span>
-                </div>
-                <div class="ai-flow-steps" data-lang="en">
-                    <span class="ai-step-pill">1. Spec &amp; acceptance</span><span class="ai-step-arrow">→</span>
-                    <span class="ai-step-pill">2. Contracts &amp; constraints</span><span class="ai-step-arrow">→</span>
-                    <span class="ai-step-pill">3. Build &amp; automated tests</span><span class="ai-step-arrow">→</span>
-                    <span class="ai-step-pill">4. Diff review &amp; QA</span><span class="ai-step-arrow">→</span>
-                    <span class="ai-step-pill">5. Versioning &amp; release</span>
-                </div>
-                <div class="stack-ai-grid">
-                    <div class="stack-ai-item">
-                        <div class="tech-chips">
-                            <a class="tech-chip" style="--brand:#00B86B" href="https://antigravity.google/" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="#00B86B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 20l8-4 8 4Z"/></svg><span>Antigravity</span></a>
-                        </div>
-                        <ul class="ai-spec-list" data-lang="pt">
-                            <li><strong>Função:</strong> execução local em repositório, refatoração sob restrições, testes automatizados e versionamento Git.</li>
-                            <li><strong>Entrada:</strong> especificação técnica, arquivos do repositório e critérios de aceite.</li>
-                            <li><strong>Saída:</strong> implementação funcional, testes <code>unittest</code> e <code>node --check</code> aprovados e commits em Conventional Commits.</li>
-                            <li><strong>Evidência:</strong> refatoração, validação estática e histórico versionado deste portfólio.</li>
-                        </ul>
-                        <ul class="ai-spec-list" data-lang="en">
-                            <li><strong>Function:</strong> local repository execution, constrained refactoring, automated testing, and Git versioning.</li>
-                            <li><strong>Input:</strong> technical specification, repository files, and acceptance criteria.</li>
-                            <li><strong>Output:</strong> working implementation, passing <code>unittest</code> and <code>node --check</code> checks, and Conventional Commits.</li>
-                            <li><strong>Evidence:</strong> refactoring, static validation, and versioned commit history of this portfolio.</li>
-                        </ul>
-                    </div>
-                    <div class="stack-ai-item">
-                        <div class="tech-chips">
-                            <a class="tech-chip" style="--brand:#8E75B2" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"><img class="tech-icon" src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span>Google Gemini</span></a>
-                        </div>
-                        <ul class="ai-spec-list" data-lang="pt">
-                            <li><strong>Função:</strong> decomposição de requisitos, análise de trade-offs arquiteturais e revisão crítica de padrões.</li>
-                            <li><strong>Entrada:</strong> problema técnico, restrições de ambiente e contexto documental.</li>
-                            <li><strong>Saída:</strong> comparativo de alternativas, checklist de riscos e especificação com critérios de aceite.</li>
-                            <li><strong>Evidência:</strong> padronização arquitetural, documentação técnica bilíngue e critérios de Conventional Commits nos repositórios públicos.</li>
-                        </ul>
-                        <ul class="ai-spec-list" data-lang="en">
-                            <li><strong>Function:</strong> requirements decomposition, architectural trade-off analysis, and critical standards review.</li>
-                            <li><strong>Input:</strong> technical problem, environment constraints, and documentation context.</li>
-                            <li><strong>Output:</strong> option comparison, risk checklist, and specification with acceptance criteria.</li>
-                            <li><strong>Evidence:</strong> architectural standardization, bilingual technical docs, and Conventional Commits criteria across public repositories.</li>
-                        </ul>
-                    </div>
-                    <div class="stack-ai-item">
-                        <div class="tech-chips">
-                            <a class="tech-chip" style="--brand:var(--muse-brand)" href="https://muse.ai" target="_blank" rel="noopener noreferrer"><svg class="tech-icon" viewBox="0 0 24 24" fill="none" stroke="var(--muse-brand)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 18.5V6.5c0-1.2 1.4-1.8 2.3-1L12 12l6.2-6.5c.9-.8 2.3-.2 2.3 1v12"/></svg><span>Muse</span></a>
-                        </div>
-                        <ul class="ai-spec-list" data-lang="pt">
-                            <li><strong>Função:</strong> coordenação operacional, auditoria visual em navegador e verificação independente de entregas.</li>
-                            <li><strong>Entrada:</strong> build ou preview local, contrato de entrega e critérios de qualidade.</li>
-                            <li><strong>Saída:</strong> relatório objetivo de inconsistências, checagem responsiva e lista priorizada de ajustes.</li>
-                            <li><strong>Evidência:</strong> revisão independente de layout, texto e rotas deste portfólio antes da publicação.</li>
-                        </ul>
-                        <ul class="ai-spec-list" data-lang="en">
-                            <li><strong>Function:</strong> operational coordination, browser visual audits, and independent delivery verification.</li>
-                            <li><strong>Input:</strong> local build or preview, delivery contract, and quality criteria.</li>
-                            <li><strong>Output:</strong> objective discrepancy report, responsive checks, and prioritized fix list.</li>
-                            <li><strong>Evidence:</strong> independent review of layout, copy, and routes for this portfolio prior to release.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="ai-governance-grid">
-                    <div class="ai-gov-card">
-                        <h4><span data-lang="pt">Separação entre Execução e Revisão</span><span data-lang="en">Execution &amp; Review Separation</span></h4>
-                        <p data-lang="pt">Alterações relevantes passam por revisão independente de diff, validação funcional e checagem de segurança antes de produção, evitando autoaprovação.</p>
-                        <p data-lang="en">Relevant changes go through independent diff review, functional validation, and security checks before production, avoiding self-approval.</p>
-                    </div>
-                    <div class="ai-gov-card">
-                        <h4><span data-lang="pt">Contratos, Testes e Rastreabilidade</span><span data-lang="en">Contracts, Tests &amp; Traceability</span></h4>
-                        <p data-lang="pt">Demandas complexas seguem especificação com escopo, limites, critérios de aceite e evidência exigida; histórico técnico e decisões ficam versionados em Git e organizados em Markdown (Obsidian).</p>
-                        <p data-lang="en">Complex tasks follow specs with scope, limits, acceptance criteria, and required evidence; technical history and decisions stay versioned in Git and organized in Markdown (Obsidian).</p>
-                    </div>
-                    <div class="ai-gov-card">
-                        <h4><span data-lang="pt">Segurança e Higiene Operacional</span><span data-lang="en">Security &amp; Operational Hygiene</span></h4>
-                        <p data-lang="pt">Credenciais e dados sensíveis ficam fora de código, prompts e repositórios; dependências externas seguem fixação de versão e validação local antes do deploy.</p>
-                        <p data-lang="en">Credentials and sensitive data remain outside code, prompts, and repositories; external dependencies use pinned versions and local validation before deploy.</p>
                     </div>
                 </div>
             </div>
@@ -1796,137 +1701,81 @@
         <section id="education" class="section-block">
             <div class="section-header">
                 <div>
-                    <h2><span data-lang="pt">Formações &amp; Certificados</span><span data-lang="en">Education &amp; Certificates</span></h2>
+                    <h2><span data-lang="pt">Formações, Qualificações &amp; Certificados</span><span data-lang="en">Education, Qualifications &amp; Certificates</span></h2>
                 </div>
             </div>
             <div class="edu-primary-grid">
                 <div class="timeline-box">
                     <div class="t-head"><span class="edu-degree-title"><span data-lang="pt">Bacharelado em Tecnologia da Informação</span><span data-lang="en">Bachelor of Information Technology</span></span><span class="t-badge"><span data-lang="pt">Em andamento</span><span data-lang="en">In progress</span></span></div>
-                    <div class="t-meta">UNIVESP • 2025–2028 • 2400h</div>
-                    <div class="t-desc"><span data-lang="pt">Entregas em repositório público cobrindo POO com testes unitários, anonimização LGPD em CSV, consumo de API REST, simulação TCP/IP e triagem diagnóstica.</span><span data-lang="en">Public repository deliverables covering OOP with unit tests, CSV LGPD anonymization, REST API consumption, TCP/IP simulation, and diagnostic triage.</span></div>
-                    <div class="edu-pillar-label" data-lang="pt">Competências aplicadas em projetos</div>
-                    <div class="edu-pillar-label" data-lang="en">Applied competencies</div>
+                    <div class="t-meta"><span data-lang="pt">UNIVESP • 2025 a 2028 • 2400h</span><span data-lang="en">UNIVESP • 2025 - 2028 • 2400h</span></div>
+                    <div class="t-desc"><span data-lang="pt">Projetos públicos cobrindo verificação lógica, POO com testes unitários, anonimização LGPD em CSV, API REST, simulação TCP/IP e triagem diagnóstica.</span><span data-lang="en">Public projects covering formal logic, OOP with unit tests, CSV LGPD anonymization, REST APIs, TCP/IP simulation, and diagnostic triage.</span></div>
+                    <div class="edu-pillar-label" data-lang="pt">Competências praticadas em projetos</div>
+                    <div class="edu-pillar-label" data-lang="en">Competencies practiced in projects</div>
                     <ul class="edu-tags" data-lang="pt">
-                        <li class="edu-tag">Pensamento Computacional (Scratch)</li>
                         <li class="edu-tag">Algoritmos e Programação I e II (Python)</li>
-                        <li class="edu-tag">Internet e Web (HTML, CSS, JS, DNS, HTTP/TCP-IP)</li>
+                        <li class="edu-tag">Internet e Web (HTML, CSS, JS, DNS, HTTP)</li>
                         <li class="edu-tag">Estruturas de Dados (C++)</li>
                         <li class="edu-tag">POO (Java, UML e Python)</li>
-                        <li class="edu-tag">Sistemas Computacionais (CPU, SO, MIPS/x86)</li>
-                        <li class="edu-tag">Estatística e Probabilidade (R)</li>
-                        <li class="edu-tag">Cálculo I e Matemática Discreta</li>
+                        <li class="edu-tag">Sistemas Computacionais</li>
+                        <li class="edu-tag">Matemática Discreta e Cálculo I</li>
                     </ul>
                     <ul class="edu-tags" data-lang="en">
-                        <li class="edu-tag">Computational Thinking (Scratch)</li>
-                        <li class="edu-tag">Algorithms &amp; Programming I–II (Python)</li>
-                        <li class="edu-tag">Internet &amp; Web (HTML, CSS, JS, DNS, HTTP/TCP-IP)</li>
+                        <li class="edu-tag">Algorithms &amp; Programming I-II (Python)</li>
+                        <li class="edu-tag">Internet &amp; Web (HTML, CSS, JS, DNS, HTTP)</li>
                         <li class="edu-tag">Data Structures (C++)</li>
                         <li class="edu-tag">OOP (Java, UML &amp; Python)</li>
-                        <li class="edu-tag">Computer Systems (CPU, OS, MIPS/x86)</li>
-                        <li class="edu-tag">Statistics &amp; Probability (R)</li>
-                        <li class="edu-tag">Calculus I &amp; Discrete Math</li>
-                    </ul>
-                    <div class="edu-pillar-label" data-lang="pt">Na grade do curso</div>
-                    <div class="edu-pillar-label" data-lang="en">Upcoming curriculum</div>
-                    <ul class="edu-tags" data-lang="pt">
-                        <li class="edu-tag edu-tag-upcoming">Banco de Dados (SGBDs, ER)</li>
-                        <li class="edu-tag edu-tag-upcoming">Infraestrutura (TCP/IP, nuvem, Docker)</li>
-                        <li class="edu-tag edu-tag-upcoming">Desenvolvimento Web (MVC, REST)</li>
-                        <li class="edu-tag edu-tag-upcoming">IHC e Engenharia de Software</li>
-                        <li class="edu-tag edu-tag-upcoming">Segurança da Informação (CID, POSIX)</li>
-                        <li class="edu-tag edu-tag-upcoming">Aprendizado de Máquina e Mobile</li>
-                        <li class="edu-tag edu-tag-upcoming">Qualidade de Software (Git avançado)</li>
-                        <li class="edu-tag edu-tag-upcoming">Computação Escalável (profiling)</li>
-                    </ul>
-                    <ul class="edu-tags" data-lang="en">
-                        <li class="edu-tag edu-tag-upcoming">Databases (DBMS, ER modeling)</li>
-                        <li class="edu-tag edu-tag-upcoming">Infrastructure (TCP/IP, cloud, Docker)</li>
-                        <li class="edu-tag edu-tag-upcoming">Web Dev (MVC, REST)</li>
-                        <li class="edu-tag edu-tag-upcoming">HCI &amp; Software Engineering</li>
-                        <li class="edu-tag edu-tag-upcoming">Information Security (CIA, POSIX)</li>
-                        <li class="edu-tag edu-tag-upcoming">Machine Learning &amp; Mobile</li>
-                        <li class="edu-tag edu-tag-upcoming">Software Quality (advanced Git)</li>
-                        <li class="edu-tag edu-tag-upcoming">Scalable Computing (profiling)</li>
+                        <li class="edu-tag">Computer Systems</li>
+                        <li class="edu-tag">Discrete Math &amp; Calculus I</li>
                     </ul>
                 </div>
 
                 <div class="timeline-box">
                     <div class="t-head"><span class="edu-degree-title"><span data-lang="pt">Técnico em Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Technician</span></span><span class="t-badge"><span data-lang="pt">Em andamento</span><span data-lang="en">In progress</span></span></div>
-                    <div class="t-meta">ETEC • 2026–2027 • 1200h</div>
-                    <div class="t-desc"><span data-lang="pt">Entregas práticas em PHP/MySQL no XAMPP (provisionamento DDL e escape XSS), controle lógico em JavaScript, e-mail bilíngue e TCC em equipe (Diário de Humor).</span><span data-lang="en">Hands-on PHP/MySQL builds on XAMPP (DDL provisioning and XSS escaping), JS inventory guardrails, bilingual mailer, and team capstone (Diário de Humor).</span></div>
-                    <div class="edu-pillar-label" data-lang="pt">Competências aplicadas em projetos</div>
-                    <div class="edu-pillar-label" data-lang="en">Applied competencies</div>
+                    <div class="t-meta"><span data-lang="pt">ETEC • 2026 a 2027 • 1200h</span><span data-lang="en">ETEC • 2026 - 2027 • 1200h</span></div>
+                    <div class="t-desc"><span data-lang="pt">Entregas em PHP/MySQL no XAMPP (ambiente local de estudo), controle lógico em JavaScript, e-mail bilíngue e TCC em equipe (Diário de Humor).</span><span data-lang="en">PHP/MySQL builds on XAMPP (local study environment), JS inventory guardrails, bilingual mailer, and team capstone (Diário de Humor).</span></div>
+                    <div class="edu-pillar-label" data-lang="pt">Competências praticadas em módulos concluídos</div>
+                    <div class="edu-pillar-label" data-lang="en">Competencies practiced in completed modules</div>
                     <ul class="edu-tags" data-lang="pt">
-                        <li class="edu-tag">Comunicação e Inglês Instrumental</li>
-                        <li class="edu-tag">Desenvolvimento de Sistemas I e II (DS1, DS2)</li>
-                        <li class="edu-tag">Tecnologia da Informação I e II (TI1, TI2)</li>
+                        <li class="edu-tag">Desenvolvimento de Sistemas I e II</li>
+                        <li class="edu-tag">Tecnologia da Informação I e II</li>
                         <li class="edu-tag">Planejamento de TCC (PTCC)</li>
-                        <li class="edu-tag">HTML, CSS, W3.CSS, Bootstrap e JS</li>
                         <li class="edu-tag">PHP, SQL/MySQL (XAMPP) e escape XSS</li>
-                        <li class="edu-tag">Python, Java e Git</li>
-                        <li class="edu-tag">C# / .NET MAUI (Visual Studio, Android)</li>
+                        <li class="edu-tag">HTML, CSS, JavaScript e Git</li>
                     </ul>
                     <ul class="edu-tags" data-lang="en">
-                        <li class="edu-tag">Communication &amp; Technical English</li>
-                        <li class="edu-tag">Systems Development I–II (DS1, DS2)</li>
-                        <li class="edu-tag">Information Technology I–II (TI1, TI2)</li>
+                        <li class="edu-tag">Systems Development I-II</li>
+                        <li class="edu-tag">Information Technology I-II</li>
                         <li class="edu-tag">Capstone Planning (PTCC)</li>
-                        <li class="edu-tag">HTML, CSS, W3.CSS, Bootstrap &amp; JS</li>
                         <li class="edu-tag">PHP, SQL/MySQL (XAMPP) &amp; XSS escaping</li>
-                        <li class="edu-tag">Python, Java &amp; Git</li>
-                        <li class="edu-tag">C# / .NET MAUI (Visual Studio, Android)</li>
-                    </ul>
-                    <div class="edu-pillar-label" data-lang="pt">Na grade do curso</div>
-                    <div class="edu-pillar-label" data-lang="en">Upcoming curriculum</div>
-                    <ul class="edu-tags" data-lang="pt">
-                        <li class="edu-tag edu-tag-upcoming">Desenvolvimento de Sistemas III (DS3)</li>
-                        <li class="edu-tag edu-tag-upcoming">Tecnologia da Informação III (TI3)</li>
-                        <li class="edu-tag edu-tag-upcoming">Desenvolvimento de TCC (DTCC)</li>
-                        <li class="edu-tag edu-tag-upcoming">Frameworks Web e APIs</li>
-                        <li class="edu-tag edu-tag-upcoming">Segurança da Informação e Testes</li>
-                        <li class="edu-tag edu-tag-upcoming">Sistemas Embarcados (Arduino)</li>
-                    </ul>
-                    <ul class="edu-tags" data-lang="en">
-                        <li class="edu-tag edu-tag-upcoming">Systems Development III (DS3)</li>
-                        <li class="edu-tag edu-tag-upcoming">Information Technology III (TI3)</li>
-                        <li class="edu-tag edu-tag-upcoming">Capstone Development (DTCC)</li>
-                        <li class="edu-tag edu-tag-upcoming">Web Frameworks &amp; APIs</li>
-                        <li class="edu-tag edu-tag-upcoming">Information Security &amp; Testing</li>
-                        <li class="edu-tag edu-tag-upcoming">Embedded Systems (Arduino)</li>
+                        <li class="edu-tag">HTML, CSS, JavaScript &amp; Git</li>
                     </ul>
                 </div>
             </div>
 
             <div class="edu-secondary-grid">
                 <div class="timeline-box">
-                    <h3><span data-lang="pt">Qualificações &amp; Certificados (TI &amp; IA)</span><span data-lang="en">Qualifications &amp; Certificates (IT &amp; AI)</span></h3>
+                    <h3><span data-lang="pt">Qualificações Técnicas &amp; Certificados</span><span data-lang="en">Technical Qualifications &amp; Certificates</span></h3>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Auxiliar de Desenvolvimento de Sistemas</span><span data-lang="en">Systems Development Assistant</span></strong><span class="t-badge">ETEC • 400h • Jul/2026</span></div>
-                        <div class="t-desc"><span data-lang="pt">Qualificação Profissional Técnica emitida: habilita a elaborar projetos lógicos/físicos de software, interfaces gráficas, modelagem de banco de dados e documentação técnica.</span><span data-lang="en">Issued Technical Qualification: qualifies to create logical/physical software designs, graphical interfaces, database models, and technical documentation.</span></div>
+                        <div class="t-desc"><span data-lang="pt">Qualificação emitida: projetos lógicos/físicos de software, interfaces, modelagem de banco e documentação técnica.</span><span data-lang="en">Issued qualification: logical/physical software design, interfaces, database modeling, and technical documentation.</span></div>
                     </div>
                     <div class="t-item">
-                        <div class="t-head"><strong><span data-lang="pt">Programador de Computadores</span><span data-lang="en">Computer Programmer</span></strong><span class="t-badge"><span data-lang="pt">ETEC • 800h • Qualificação intermediária</span><span data-lang="en">ETEC • 800h • Intermediate qualification</span></span></div>
-                        <div class="t-desc"><span data-lang="pt">Qualificação Profissional Técnica intermediária: habilita a projetar, codificar e depurar sistemas, implementar bancos de dados e planejar aplicações web/mobile.</span><span data-lang="en">Intermediate Technical Qualification: qualifies to design, code, and debug systems, implement databases, and plan web/mobile apps.</span></div>
+                        <div class="t-head"><strong><span data-lang="pt">Programador de Computadores</span><span data-lang="en">Computer Programmer</span></strong><span class="t-badge"><span data-lang="pt">ETEC • 800h • Intermediária</span><span data-lang="en">ETEC • 800h • Intermediate</span></span></div>
+                        <div class="t-desc"><span data-lang="pt">Qualificação técnica intermediária: codificação, depuração, bancos de dados e planejamento web/mobile.</span><span data-lang="en">Intermediate technical qualification: coding, debugging, databases, and web/mobile planning.</span></div>
                     </div>
+                    <div class="edu-pillar-label" data-lang="pt">Cursos e Capacitações (IA, Python, Web &amp; Negócios)</div>
+                    <div class="edu-pillar-label" data-lang="en">Courses &amp; Training (AI, Python, Web &amp; Business)</div>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Fundamentos de IA Generativa (Google Cloud)</span><span data-lang="en">Generative AI Fundamentals (Google Cloud)</span></strong><span class="t-badge">SENAI • 20h • Mar/2026</span></div>
-                        <div class="t-desc"><span data-lang="pt">Conceitos de LLMs e prototipação prática de prompts no Google Cloud / Agent Studio.</span><span data-lang="en">LLM fundamentals and hands-on prompt prototyping in Google Cloud / Agent Studio.</span></div>
                     </div>
                     <div class="t-item">
                         <div class="t-head"><strong><span data-lang="pt">Educathon 2026: IA e Criação de Prompts</span><span data-lang="en">Educathon 2026: AI &amp; Prompt Engineering</span></strong><span class="t-badge">IBM / Eldorado • 20h • <span data-lang="pt">Out/2026</span><span data-lang="en">Oct/2026</span></span></div>
-                        <div class="t-desc"><span data-lang="pt">Capacitação prática em IA generativa aplicada ao desenvolvimento de software e engenharia de prompts (Instituto Eldorado / IBM SkillsBuild).</span><span data-lang="en">Hands-on training in generative AI for software development and prompt engineering (Instituto Eldorado / IBM SkillsBuild).</span></div>
                     </div>
-                    <div class="edu-short-certs">
-                        <div class="edu-pillar-label" data-lang="pt">Cursos Técnicos Curtos</div>
-                        <div class="edu-pillar-label" data-lang="en">Short Technical Courses</div>
-                        <div class="t-item">
-                            <div class="t-head"><strong><span data-lang="pt">Python: Formação Básica</span><span data-lang="en">Python Essential Training</span></strong><span class="t-badge">LinkedIn Learning • 2h34</span></div>
-                            <div class="t-desc"><span data-lang="pt">Base da linguagem aplicada a automações CLI, manipulação de arquivos e scripts de validação.</span><span data-lang="en">Language foundations applied to CLI automation, file handling, and validation scripts.</span></div>
-                        </div>
-                        <div class="t-item">
-                            <div class="t-head"><strong><span data-lang="pt">Excel 2024: Formação Básica</span><span data-lang="en">Excel 2024 Essential Training</span></strong><span class="t-badge">LinkedIn Learning • 1h53</span></div>
-                            <div class="t-desc"><span data-lang="pt">Estruturação de planilhas de controle, fórmulas de auditoria e painéis de acompanhamento.</span><span data-lang="en">Tracking spreadsheets, auditing formulas, and operational dashboards.</span></div>
-                        </div>
+                    <div class="t-item">
+                        <div class="t-head"><strong><span data-lang="pt">Python e Excel 2024 (Formação Básica)</span><span data-lang="en">Python &amp; Excel 2024 Essential Training</span></strong><span class="t-badge">LinkedIn Learning • 2h34 + 1h53</span></div>
+                    </div>
+                    <div class="t-item">
+                        <div class="t-head"><strong><span data-lang="pt">Modelagem, Web, Pixel e Planejamento</span><span data-lang="en">Modeling, Web, Tracking &amp; Planning</span></strong><span class="t-badge">CPS MOOC 10h + Web/Métricas</span></div>
                     </div>
                 </div>
 
@@ -1935,41 +1784,7 @@
                         <h3><span data-lang="pt">Formação Técnica Concluída</span><span data-lang="en">Completed Technical Degree</span></h3>
                         <div class="t-head"><strong><span data-lang="pt">Técnico em Comércio</span><span data-lang="en">Commerce Technician</span></strong><span class="t-badge"><span data-lang="pt">Concluído</span><span data-lang="en">Completed</span></span></div>
                         <div class="t-meta">ETEC • Jul/2026 • 1000 h/a + 80h TCC</div>
-                        <div class="t-desc"><span data-lang="pt">Processos comerciais, qualidade em serviços e atendimento aplicados ao suporte técnico em TI, leitura de escopo e organização operacional.</span><span data-lang="en">Commercial processes, service quality, and customer operations applied to IT technical support, scoping, and operational organization.</span></div>
-                        <ul class="edu-tags" style="margin-top:10px" data-lang="pt">
-                            <li class="edu-tag">Aplicativos Informatizados</li>
-                            <li class="edu-tag">Qualidade em Serviços</li>
-                            <li class="edu-tag">Processos Comerciais</li>
-                            <li class="edu-tag">Modelagem e Geração de Negócios (grade)</li>
-                            <li class="edu-tag">Marketing Digital e E-commerce</li>
-                        </ul>
-                        <ul class="edu-tags" style="margin-top:10px" data-lang="en">
-                            <li class="edu-tag">Business Software</li>
-                            <li class="edu-tag">Service Quality</li>
-                            <li class="edu-tag">Commercial Processes</li>
-                            <li class="edu-tag">Business Modeling &amp; Creation (curriculum)</li>
-                            <li class="edu-tag">Digital Marketing &amp; E-commerce</li>
-                        </ul>
-                    </div>
-
-                    <div class="timeline-box edu-compact-box">
-                        <h3><span data-lang="pt">Cursos Complementares (Web &amp; Negócios)</span><span data-lang="en">Complementary Courses (Web &amp; Business)</span></h3>
-                        <div class="t-item">
-                            <div class="t-head"><strong><span data-lang="pt">Modelagem de Negócios</span><span data-lang="en">Business Modeling</span></strong><span class="t-badge">CPS MOOC • 10h</span></div>
-                            <div class="t-desc"><span data-lang="pt">Curso livre do Centro Paula Souza (CPS MOOC) focado em definição de escopo, mapeamento de processos e critérios de entrega.</span><span data-lang="en">Standalone Centro Paula Souza (CPS MOOC) course focused on scope definition, process mapping, and delivery criteria.</span></div>
-                        </div>
-                        <div class="t-item">
-                            <div class="t-head"><strong><span data-lang="pt">Desenvolvimento Web &amp; No-Code</span><span data-lang="en">Web Development &amp; No-Code</span></strong><span class="t-badge"><span data-lang="pt">2 cursos • 6h</span><span data-lang="en">2 courses • 6h</span></span></div>
-                            <div class="t-desc"><span data-lang="pt">Prototipação rápida de interfaces e publicação de páginas web (Profissão Web Developer e Programador sem Código).</span><span data-lang="en">Rapid interface prototyping and web page publishing (Web Developer Track and No-Code Web Dev).</span></div>
-                        </div>
-                        <div class="t-item">
-                            <div class="t-head"><strong><span data-lang="pt">Pixel &amp; Rastreamento Web</span><span data-lang="en">Pixel &amp; Web Tracking</span></strong><span class="t-badge"><span data-lang="pt">Métricas Web • 2h</span><span data-lang="en">Web Metrics • 2h</span></span></div>
-                            <div class="t-desc"><span data-lang="pt">Configuração de eventos front-end e validação de disparos de pixel para auditoria de tráfego e conversões.</span><span data-lang="en">Front-end event configuration and pixel trigger validation for traffic and conversion auditing.</span></div>
-                        </div>
-                        <div class="t-item">
-                            <div class="t-head"><strong><span data-lang="pt">Planejamento Estratégico</span><span data-lang="en">Strategic Planning</span></strong><span class="t-badge"><span data-lang="pt">Negócios • 2h</span><span data-lang="en">Business • 2h</span></span></div>
-                            <div class="t-desc"><span data-lang="pt">Priorização de backlog, quebra de metas em entregas mensuráveis e organização de escopo.</span><span data-lang="en">Backlog prioritization, breaking goals into measurable deliverables, and scope organization.</span></div>
-                        </div>
+                        <div class="t-desc"><span data-lang="pt">Processos comerciais, qualidade em serviços e organização operacional aplicados a suporte técnico em TI e levantamento de escopo.</span><span data-lang="en">Commercial processes, service quality, and operational organization applied to IT support and scoping.</span></div>
                     </div>
                 </div>
             </div>
@@ -1979,73 +1794,73 @@
             <div class="section-header">
                 <div>
                     <h2><span data-lang="pt">Experiências Profissionais</span><span data-lang="en">Professional Experience</span></h2>
-                    <p><span data-lang="pt">Projetos próprios e acadêmicos em desenvolvimento e automação, credenciamento sob demanda em field service, suporte técnico autônomo e entregas digitais.</span><span data-lang="en">Personal and academic builds in development and automation, on-demand field-service accreditation, freelance IT support, and digital operations.</span></p>
+                    <p><span data-lang="pt">Projetos públicos em back-end e automação, contrato sob demanda em field service, suporte técnico autônomo e experiência anterior em marketing digital.</span><span data-lang="en">Public back-end and automation builds, on-demand field-service contract, freelance IT support, and prior digital marketing work.</span></p>
                 </div>
             </div>
             <div class="exp-list">
                 <article class="exp-card">
                     <h3><span data-lang="pt">Desenvolvimento Back-end &amp; Automação</span><span data-lang="en">Back-end Development &amp; Automation</span></h3>
                     <div class="exp-meta">
-                        <span><span data-lang="pt">Set/2026 – Atual</span><span data-lang="en">Sep/2026 – Present</span></span>
-                        <span class="t-badge"><span data-lang="pt">Direção Atual • Portfólio Público</span><span data-lang="en">Current Focus • Public Portfolio</span></span>
+                        <span><span data-lang="pt">Set/2026 a Atual</span><span data-lang="en">Sep/2026 - Present</span></span>
+                        <span class="t-badge"><span data-lang="pt">Portfólio Público</span><span data-lang="en">Public Portfolio</span></span>
                     </div>
                     <ul data-lang="pt">
-                        <li>20+ projetos públicos em Python, PHP/MySQL e JavaScript (anonimização LGPD, OOP, APIs REST e DDL no XAMPP).</li>
-                        <li>Engenharia assistida por IA (Antigravity, Gemini e Muse) com especificação, revisão independente de diff, suítes <code>unittest</code>, documentação em Markdown (Obsidian) e Conventional Commits.</li>
-                        <li>Infraestrutura web própria publicada na Cloudflare (DNSSEC, cache, HTTP/3 e DMARC) e estatísticas GitHub na Vercel.</li>
+                        <li>20+ projetos públicos em Python, PHP/MySQL e JavaScript com suítes <code>unittest</code> e documentação bilíngue.</li>
+                        <li>Sistema pessoal orquestrado com 3 IAs (Antigravity, Gemini e Muse): especificação, testes, revisão independente e rollback em Git.</li>
+                        <li>Infraestrutura própria na Cloudflare (DNSSEC, HTTP/3, DMARC) e instância de métricas GitHub na Vercel.</li>
                     </ul>
                     <ul data-lang="en">
-                        <li>20+ public projects in Python, PHP/MySQL, and JavaScript (LGPD anonymization, OOP, REST APIs, and XAMPP DDL).</li>
-                        <li>AI-assisted engineering (Antigravity, Gemini, and Muse) with specs, independent diff review, <code>unittest</code> suites, Markdown documentation (Obsidian), and Conventional Commits.</li>
-                        <li>Self-managed web infrastructure on Cloudflare (DNSSEC, caching, HTTP/3, DMARC) and GitHub stats on Vercel.</li>
+                        <li>20+ public projects in Python, PHP/MySQL, and JavaScript with <code>unittest</code> suites and bilingual docs.</li>
+                        <li>Personal 3-AI orchestrated workflow (Antigravity, Gemini, and Muse): specs, testing, independent review, and Git rollback.</li>
+                        <li>Self-managed Cloudflare infra (DNSSEC, HTTP/3, DMARC) and self-hosted GitHub stats on Vercel.</li>
                     </ul>
                 </article>
 
                 <article class="exp-card">
-                    <h3>3AM IT Services: <span data-lang="pt">Prestador Autônomo Credenciado (Field Service)</span><span data-lang="en">Accredited Independent Contractor (Field Service)</span></h3>
+                    <h3>3AM IT Services: <span data-lang="pt">Prestador Autônomo (Field Service)</span><span data-lang="en">Independent Contractor (Field Service)</span></h3>
                     <div class="exp-meta">
-                        <span><span data-lang="pt">Abr/2026 – Atual</span><span data-lang="en">Apr/2026 – Present</span></span>
-                        <span class="t-badge"><span data-lang="pt">Sob demanda • Ordem de Serviço</span><span data-lang="en">On-demand • Work Order</span></span>
+                        <span><span data-lang="pt">Abr/2026 a Atual</span><span data-lang="en">Apr/2026 - Present</span></span>
+                        <span class="t-badge"><span data-lang="pt">Sob demanda • OS</span><span data-lang="en">On-demand • WO</span></span>
                     </div>
                     <ul data-lang="pt">
-                        <li>Contrato vigente como prestador autônomo credenciado para acionamento sob demanda mediante Ordem de Serviço (OS).</li>
-                        <li>Escopo contratual: field service N1/N2, suporte técnico presencial, troca de componentes e infraestrutura conforme OS emitida.</li>
+                        <li>Contrato vigente como prestador autônomo credenciado mediante Ordem de Serviço (OS).</li>
+                        <li>Escopo: field service N1/N2, suporte técnico presencial e troca de componentes.</li>
                     </ul>
                     <ul data-lang="en">
-                        <li>Active contract as an accredited independent contractor operating on-demand upon Work Order issuance.</li>
-                        <li>Contractual scope: L1/L2 field service, on-site technical support, component replacement, and infrastructure per issued Work Order.</li>
+                        <li>Active contract as an accredited independent contractor operating via Work Order (WO).</li>
+                        <li>Scope: L1/L2 field service, on-site technical support, and component replacement.</li>
                     </ul>
                 </article>
 
                 <article class="exp-card">
                     <h3><span data-lang="pt">Suporte Técnico em TI</span><span data-lang="en">IT Technical Support</span></h3>
                     <div class="exp-meta">
-                        <span>Jul/2025 – <span data-lang="pt">Atual</span><span data-lang="en">Present</span></span>
-                        <span class="t-badge"><span data-lang="pt">Autônomo • Sob demanda</span><span data-lang="en">Freelance • On-demand</span></span>
+                        <span><span data-lang="pt">Jul/2025 a Atual</span><span data-lang="en">Jul/2025 - Present</span></span>
+                        <span class="t-badge"><span data-lang="pt">Autônomo</span><span data-lang="en">Freelance</span></span>
                     </div>
                     <ul data-lang="pt">
                         <li>Diagnóstico de hardware, armazenamento e sistema operacional Windows em PCs e notebooks.</li>
-                        <li>Manutenção preventiva/corretiva, upgrades e resolução de gargalos de desempenho local.</li>
+                        <li>Manutenção preventiva/corretiva e upgrades sob demanda.</li>
                     </ul>
                     <ul data-lang="en">
-                        <li>Hardware, storage, and Windows OS fault diagnosis on PCs and laptops.</li>
-                        <li>Preventive/corrective maintenance, upgrades, and local performance bottleneck resolution.</li>
+                        <li>Hardware, storage, and Windows OS diagnosis on PCs and laptops.</li>
+                        <li>Preventive/corrective maintenance and on-demand upgrades.</li>
                     </ul>
                 </article>
 
                 <article class="exp-card">
-                    <h3><span data-lang="pt">Marketing Digital &amp; Apoio Operacional</span><span data-lang="en">Digital Marketing &amp; Operations Support</span></h3>
+                    <h3><span data-lang="pt">Marketing Digital (Freelancer)</span><span data-lang="en">Digital Marketing (Freelance)</span></h3>
                     <div class="exp-meta">
-                        <span>Jul/2024 – Jun/2025</span>
-                        <span class="t-badge"><span data-lang="pt">Freelancer</span><span data-lang="en">Freelance</span></span>
+                        <span><span data-lang="pt">Jul/2024 a Jun/2025 (12 meses)</span><span data-lang="en">Jul/2024 - Jun/2025 (12 months)</span></span>
+                        <span class="t-badge"><span data-lang="pt">Experiência anterior</span><span data-lang="en">Prior role</span></span>
                     </div>
                     <ul data-lang="pt">
-                        <li>Contrato híbrido de 4 meses apoiando equipe comercial na reorganização de entregas atrasadas e criação de páginas web com IA.</li>
-                        <li>Configuração de eventos de rastreamento e análise de métricas de acesso para negócios locais.</li>
+                        <li>Atuação autônoma por 12 meses com páginas web, eventos de rastreamento e organização de demandas para negócios locais.</li>
+                        <li>Dentro desse período, contrato híbrido de 4 meses apoiando equipe comercial na reorganização de entregas atrasadas.</li>
                     </ul>
                     <ul data-lang="en">
-                        <li>4-month hybrid contract supporting a sales team with overdue delivery reorganization and AI-assisted web pages.</li>
-                        <li>Tracking event setup and web traffic analytics for local businesses.</li>
+                        <li>12-month freelance work covering web pages, tracking events, and task organization for local businesses.</li>
+                        <li>Within that period, a 4-month hybrid contract supporting a sales team with overdue delivery reorganization.</li>
                     </ul>
                 </article>
             </div>
@@ -2065,9 +1880,9 @@
         <section id="contact" class="contact-panel">
             <div>
                 <h2><span data-lang="pt">Contato</span><span data-lang="en">Contact</span></h2>
-                <p style="color: var(--text-main); font-size: 0.92rem; margin: 4px 0;"><span data-lang="pt">Cargo alvo: Estágio ou Desenvolvedor Júnior em Back-end (Python / PHP) e Automação com IA.</span><span data-lang="en">Target role: Internship or Junior Back-end Developer (Python / PHP) &amp; AI Automation.</span></p>
-                <p style="color: var(--text-muted); font-size: 0.88rem; margin: 2px 0;"><span data-lang="pt">Aberto a oportunidades • Remoto (Brasil) ou presencial/híbrido em Pirassununga, Leme e Porto Ferreira/SP.</span><span data-lang="en">Open to opportunities • Remote (Brazil) or on-site/hybrid in Pirassununga, Leme &amp; Porto Ferreira/SP.</span></p>
-                <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 4px;"><span data-lang="pt">Próximo passo: envie a vaga ou agende uma conversa técnica por e-mail, LinkedIn ou WhatsApp.</span><span data-lang="en">Next step: share the role or schedule a technical chat via email, LinkedIn, or WhatsApp.</span></p>
+                <p style="color: var(--text-main); font-size: 0.92rem; margin: 4px 0;"><span data-lang="pt">Aberto a oportunidades em Desenvolvimento Back-end, Automação e Engenharia com IA.</span><span data-lang="en">Open to opportunities in Back-end Development, Automation &amp; AI Engineering.</span></p>
+                <p style="color: var(--text-muted); font-size: 0.88rem; margin: 2px 0;"><span data-lang="pt">Remoto (Brasil) ou Pirassununga/SP e região.</span><span data-lang="en">Remote (Brazil) or Pirassununga/SP region.</span></p>
+                <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 4px;"><span data-lang="pt">E-mail direto: </span><span data-lang="en">Direct email: </span><a class="contact-mail" href="mailto:contato@johnathanpereira.com.br">contato@johnathanpereira.com.br</a></p>
             </div>
             <div class="cta-row">
                 <button class="btn primary" onclick="copyEmail()"><span data-lang="pt">Copiar E-mail</span><span data-lang="en">Copy Email</span></button>
@@ -2078,16 +1893,18 @@
 
         <footer>
             © 2026 Johnathan Wellington Pereira • Pirassununga, SP •
-            <a href="privacidade.html" style="color: var(--text-muted); text-decoration: underline;"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a> •
-            <a href="termos.html" style="color: var(--text-muted); text-decoration: underline;"><span data-lang="pt">Termos</span><span data-lang="en">Terms</span></a>
+            <a href="privacidade.html"><span data-lang="pt">Privacidade</span><span data-lang="en">Privacy</span></a> •
+            <a href="termos.html"><span data-lang="pt">Termos</span><span data-lang="en">Terms</span></a>
         </footer>
     </main>
 
-    <div id="xray-modal" class="modal-backdrop" onclick="if (event.target === this) closeXray()">
+    <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo" data-aria-pt="Voltar ao topo" data-aria-en="Back to top">↑</button>
+
+    <div id="xray-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="xray-title" onclick="if (event.target === this) closeXray()">
         <div class="modal-card">
             <div class="modal-top">
                 <h3 id="xray-title">Raio-X Técnico</h3>
-                <button class="modal-close" onclick="closeXray()">✕</button>
+                <button id="modal-close-btn" class="modal-close" onclick="closeXray()" aria-label="Fechar janela" data-aria-pt="Fechar janela" data-aria-en="Close dialog">✕</button>
             </div>
             <p id="xray-summary" style="font-size: 0.9rem; color: var(--text-muted);"></p>
             <h4><span data-lang="pt">Regras Aplicadas</span><span data-lang="en">Applied Rules</span></h4>
@@ -2100,27 +1917,52 @@
         </div>
     </div>
 
-    <div id="toast" class="toast">Copiado!</div>
+    <div id="toast" class="toast" role="status" aria-live="polite">Copiado!</div>
 
     <script>
         let currentLang = 'pt';
         let currentCmd = '';
 
+        const TITLES = {
+            pt: 'Johnathan Pereira | Desenvolvimento de Software & Automação',
+            en: 'Johnathan Pereira | Software Development & Automation'
+        };
+
         const XRAY_DATA = {
+            policy: {
+                title: 'Policy Logic Verifier (UNIVESP • COM150)',
+                pt: {
+                    summary: 'Motor em Python puro para verificar políticas de acesso com lógica proposicional, deduções e quantificadores finitos.',
+                    rules: [
+                        'Parser recursivo com precedência formal (NOT, AND, OR, IMPLIES, IFF) e ValueError em sintaxe inválida.',
+                        'Gera tabelas-verdade 2^n, valida equivalências (De Morgan, Contrapositiva) e expõe contraexemplos em falácias.',
+                        '7 testes unittest aprovados, incluindo higiene automática do README bilíngue.'
+                    ]
+                },
+                en: {
+                    summary: 'Pure-Python engine verifying access policies with propositional logic, deductions, and finite quantifiers.',
+                    rules: [
+                        'Recursive parser with formal precedence (NOT, AND, OR, IMPLIES, IFF) raising ValueError on invalid syntax.',
+                        'Generates 2^n truth tables, checks equivalences (De Morgan, Contrapositive), and returns fallacy counterexamples.',
+                        '7 passing unittest cases, including automated bilingual README hygiene checks.'
+                    ]
+                },
+                cmd: 'python -m unittest discover -s tests -v; python verifier.py'
+            },
             lab: {
                 title: 'Lab Equipment Borrower (UNIVESP • COM230)',
                 pt: {
                     summary: 'Biblioteca OOP e CLI para controle de empréstimos de equipamentos técnicos sem corrupção direta de estado.',
                     rules: [
-                        'Atributos internos (_asset_code, _available, _borrower, _condition) protegidos por @property.',
+                        'Atributos internos protegidos por @property.',
                         'Setter validado de condition (ok, maintenance, damaged) com bloqueio via ValueError.',
-                        '6 testes unitários em unittest cobrindo criação, empréstimo duplicado, devolução e list_all().'
+                        '6 testes unittest cobrindo criação, empréstimo duplicado, devolução e list_all().'
                     ]
                 },
                 en: {
                     summary: 'Python OOP library and CLI managing technical asset loans without direct state corruption.',
                     rules: [
-                        'Internal attributes (_asset_code, _available, _borrower, _condition) protected via @property.',
+                        'Internal attributes protected via @property.',
                         'Validated condition setter (ok, maintenance, damaged) raising ValueError on invalid states.',
                         '6 unittest cases covering creation, double-checkout blocking, return, and list_all().'
                     ]
@@ -2145,53 +1987,35 @@
                 },
                 cmd: 'python anonymizer.py'
             },
-            tcp: {
-                title: 'TCP/IP Encapsulator (UNIVESP • COM130)',
+            lexicore: {
+                title: 'LexiCore Dictionary (UNIVESP • LET100)',
                 pt: {
-                    summary: 'Simulador CLI que demonstra encapsulamento progressivo e desmultiplexagem na pilha TCP/IP.',
+                    summary: 'SPA em JavaScript puro para consulta assíncrona de definições, fonética e áudio em inglês técnico.',
                     rules: [
-                        'Adiciona cabeçalhos HTTP, TCP, IP e Frame na descida da pilha.',
-                        'Remove cabeçalhos na ordem inversa ao chegar no host de destino.'
+                        'Requisições assíncronas via fetch() com guarda contra consultas vazias e erro 404.',
+                        'Renderização dinâmica de significados e player nativo quando houver URL de áudio.'
                     ]
                 },
                 en: {
-                    summary: 'CLI simulator demonstrating progressive encapsulation and demultiplexing across the TCP/IP stack.',
+                    summary: 'Vanilla JavaScript SPA for async lookup of technical English definitions, phonetics, and audio.',
                     rules: [
-                        'Appends HTTP, TCP, IP, and Frame headers down the stack.',
-                        'Strips headers in reverse order at the receiving host.'
+                        'Async fetch() REST API calls with empty-input guard and graceful 404 error state.',
+                        'Dynamic meaning rendering and native audio playback when track URL is present.'
                     ]
                 },
-                cmd: 'python simulator.py'
-            },
-            diag: {
-                title: 'Diagnostic CLI (UNIVESP • COM110)',
-                pt: {
-                    summary: 'Árvore de decisão determinística em Python para triagem inicial de falhas em TI.',
-                    rules: [
-                        'Ramificação condicional estruturada para hardware, rede e sistema operacional.',
-                        'Normalização de entradas para evitar falhas de digitação.'
-                    ]
-                },
-                en: {
-                    summary: 'Deterministic Python decision tree for initial IT fault triage.',
-                    rules: [
-                        'Structured conditional branching across hardware, network, and OS checks.',
-                        'Input normalization to handle invalid user entries safely.'
-                    ]
-                },
-                cmd: 'python diagnostic.py'
+                cmd: 'start index.html (HTML5 / CSS3 / Vanilla JS)'
             },
             db: {
                 title: 'DB Setup Wizard (ETEC • TI2)',
                 pt: {
-                    summary: 'Interface web PHP + MySQL (XAMPP) para criação automatizada de banco via comandos DDL.',
+                    summary: 'Interface web PHP + MySQL (XAMPP local) para criação automatizada de banco via comandos DDL.',
                     rules: [
                         'Conexão MySQL com tratamento defensivo try...catch.',
                         'Separação clara entre setup de schema e retorno visual ao operador.'
                     ]
                 },
                 en: {
-                    summary: 'PHP + MySQL (XAMPP) web interface automating database setup via DDL commands.',
+                    summary: 'PHP + MySQL (local XAMPP) web interface automating database setup via DDL commands.',
                     rules: [
                         'MySQL connection guarded with defensive try...catch handling.',
                         'Clear feedback loop for local XAMPP database provisioning.'
@@ -2217,41 +2041,41 @@
                 },
                 cmd: 'php -S localhost:8000'
             },
-            lexicore: {
-                title: 'LexiCore Dictionary (UNIVESP • LET100)',
+            abstraction: {
+                title: 'Abstraction Layer Auditor (UNIVESP • COM140)',
                 pt: {
-                    summary: 'SPA em JavaScript puro para consulta assíncrona de definições, fonética e áudio em inglês técnico.',
+                    summary: 'Auditor CLI que mapeia sinais de falha para a camada correta da computação (L1 a L6).',
                     rules: [
-                        'Requisições assíncronas via fetch() com guarda contra consultas vazias e erro 404.',
-                        'Renderização dinâmica de significados e player nativo quando houver URL de áudio.'
+                        'Classificação determinística com fallback seguro para sinais desconhecidos.',
+                        '4 testes unittest cobrindo as 6 camadas e saída terminal/JSON.'
                     ]
                 },
                 en: {
-                    summary: 'Vanilla JavaScript SPA for async lookup of technical English definitions, phonetics, and audio.',
+                    summary: 'CLI auditor mapping fault signals to the proper computing abstraction layer (L1 to L6).',
                     rules: [
-                        'Async fetch() REST API calls with empty-input guard and graceful 404 error state.',
-                        'Dynamic meaning rendering and native audio playback when track URL is present.'
+                        'Deterministic classification with safe fallback for unknown signals.',
+                        '4 unittest cases covering all 6 layers and terminal/JSON output.'
                     ]
                 },
-                cmd: 'start index.html (HTML5 / CSS3 / Vanilla JS)'
+                cmd: 'python -m unittest discover -s tests -v; python auditor.py'
             },
-            prompt: {
-                title: 'PromptCraft Pro (SENAI • Cloud & AI)',
+            aliasing: {
+                title: 'Aliasing Guard (UNIVESP • COM120)',
                 pt: {
-                    summary: 'Construtor web em JavaScript puro para padronizar prompts estruturados de IA.',
+                    summary: 'Utilitário em Python para evitar mutação acidental por referência compartilhada em coleções.',
                     rules: [
-                        'Separa Persona, Objetivo, Contexto e Formato em campos validados.',
-                        'Bloqueia geração sem contexto mínimo preenchido.'
+                        'Travas de cópia defensiva para estruturas aninhadas.',
+                        '4 testes unittest verificando isolamento de estado entre cópia e original.'
                     ]
                 },
                 en: {
-                    summary: 'Vanilla JavaScript web builder to standardize structured AI prompts.',
+                    summary: 'Python utility preventing accidental mutation through shared collection references.',
                     rules: [
-                        'Separates Persona, Objective, Context, and Format into validated fields.',
-                        'Requires context input before generating final prompt output.'
+                        'Defensive copy guardrails for nested structures.',
+                        '4 unittest cases asserting state isolation between copy and original.'
                     ]
                 },
-                cmd: 'index.html (HTML5 / CSS3 / Vanilla JS)'
+                cmd: 'python -m unittest discover -s tests -v'
             }
         };
 
@@ -2265,12 +2089,16 @@
         function setLanguage(lang) {
             currentLang = lang;
             document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+            document.title = TITLES[lang];
             document.body.className = document.body.className.replace(/lang-\w+/, 'lang-' + lang);
             document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+            document.getElementById('btn-pt').setAttribute('aria-pressed', String(lang === 'pt'));
             document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-en').setAttribute('aria-pressed', String(lang === 'en'));
             document.querySelectorAll('[data-aria-pt][data-aria-en]').forEach(el => {
                 el.setAttribute('aria-label', el.getAttribute(lang === 'en' ? 'data-aria-en' : 'data-aria-pt'));
             });
+            document.getElementById('toast').textContent = lang === 'en' ? 'Copied!' : 'Copiado!';
         }
 
         function filterProjects(stack, btn) {
@@ -2283,6 +2111,7 @@
 
         function openXray(key) {
             const item = XRAY_DATA[key];
+            if (!item) return;
             const copy = item[currentLang];
             currentCmd = item.cmd;
             document.getElementById('xray-title').textContent = item.title;
@@ -2290,6 +2119,7 @@
             document.getElementById('xray-rules').innerHTML = copy.rules.map(r => `<li>${r}</li>`).join('');
             document.getElementById('xray-cmd').textContent = item.cmd;
             document.getElementById('xray-modal').classList.add('open');
+            document.getElementById('modal-close-btn').focus();
         }
 
         function closeXray() {
@@ -2323,6 +2153,14 @@
         function toggleTheme() {
             applyTheme(!document.body.classList.contains('dark-mode'));
         }
+
+        window.addEventListener('scroll', function () {
+            const doc = document.documentElement;
+            const max = doc.scrollHeight - doc.clientHeight;
+            const pct = max > 0 ? (doc.scrollTop / max) * 100 : 0;
+            document.getElementById('scroll-progress').style.width = pct + '%';
+            document.getElementById('back-to-top').classList.toggle('show', doc.scrollTop > 420);
+        }, { passive: true });
 
         document.addEventListener('keydown', function (e) {
             if (e.key === 'Escape') closeXray();
