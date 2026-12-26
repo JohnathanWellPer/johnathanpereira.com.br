@@ -564,6 +564,10 @@
             color: var(--text-main);
             transition: transform 0.16s ease, border-color 0.16s ease;
         }
+        @media (min-width: 1024px) {
+            .ai-flow-steps { flex-wrap: nowrap; justify-content: space-between; gap: 6px; padding: 12px 14px; }
+            .ai-step-pill { padding: 5px 9px; white-space: nowrap; }
+        }
         .ai-step-pill:hover { transform: translateY(-2px); border-color: var(--accent); }
         .ai-step-arrow { color: var(--accent); font-weight: 700; font-size: 0.88rem; }
 
@@ -1281,15 +1285,15 @@
                     <span class="ai-step-pill">1. Fonte Única Versionada</span><span class="ai-step-arrow" aria-hidden="true">→</span>
                     <span class="ai-step-pill">2. Especificação e Aceite</span><span class="ai-step-arrow" aria-hidden="true">→</span>
                     <span class="ai-step-pill">3. Execução + Testes</span><span class="ai-step-arrow" aria-hidden="true">→</span>
-                    <span class="ai-step-pill">4. Revisão Independente (QA)</span><span class="ai-step-arrow" aria-hidden="true">→</span>
-                    <span class="ai-step-pill">5. Evidência, Monitoramento e Rollback</span>
+                    <span class="ai-step-pill">4. Revisão e QA</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">5. Monitoramento e Rollback</span>
                 </div>
                 <div class="ai-flow-steps" data-lang="en">
                     <span class="ai-step-pill">1. Single Versioned Source</span><span class="ai-step-arrow" aria-hidden="true">→</span>
                     <span class="ai-step-pill">2. Spec &amp; Acceptance</span><span class="ai-step-arrow" aria-hidden="true">→</span>
-                    <span class="ai-step-pill">3. Build + Automated Tests</span><span class="ai-step-arrow" aria-hidden="true">→</span>
-                    <span class="ai-step-pill">4. Independent QA Review</span><span class="ai-step-arrow" aria-hidden="true">→</span>
-                    <span class="ai-step-pill">5. Evidence, Monitoring &amp; Rollback</span>
+                    <span class="ai-step-pill">3. Build + Tests</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">4. Independent QA</span><span class="ai-step-arrow" aria-hidden="true">→</span>
+                    <span class="ai-step-pill">5. Monitoring &amp; Rollback</span>
                 </div>
 
                 <div class="ai-trio-grid">
